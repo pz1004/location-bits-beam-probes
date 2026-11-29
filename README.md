@@ -18,7 +18,7 @@ Scenarios 2 and 8 each shared a receiver location with a design recording. The n
 
 ## Verify the archive offline
 
-Run from the checkout root on Linux or a POSIX system with Python 3.11. The reference numerical environment uses NumPy 2.2.6. Only installation requires network access.
+Run from the checkout root on Linux or a POSIX system with Python 3.11. The reference run used Linux, Python 3.11.18 and NumPy 2.2.6. Only installation requires network access.
 
 ```sh
 python3.11 -m venv .venv
@@ -40,7 +40,7 @@ The verifier checks original code, policy and action digests, reconstructs the t
    ```
 
 2. Save **version 1** of the native Scenario 2 ZIP as `data/scenario2.zip`, preserving its original bytes. It supplies the pass-boundary, coordinate, clock and beam-index audits. [Scenario 2 ZIP](https://www.kaggle.com/datasets/haythemkrid/deepsense6g-scenario-02/versions/1)
-3. Put the challenge index at `data/native/ml_challenge_dev_radar_pos.csv`. From the native ZIP, copy `scenario34_new/scenario34/scenario34.csv` to `data/native/34/scenario34/scenario34_dev.csv`. Copy the native `unit2/GPS_data/` and `unit1/mmWave_data/` directories beside that manifest, preserving their names. The replay verifies the manifests against the archived digests. The original fit and score source receipts document the checked mirror files. [DeepSense challenge](https://www.deepsense6g.net/challenge2022/) · [Challenge index mirror](https://www.kaggle.com/datasets/shaimaahassanen/bf-radar) · [Native Scenario 34](https://www.kaggle.com/datasets/haythemkrid/deepsense6g-scenario-34) · [Source receipts](experiments/location_crossover/scenario34_results/)
+3. Put the challenge index at `data/native/ml_challenge_dev_radar_pos.csv`. From the native ZIP, copy `scenario34_new/scenario34/scenario34.csv` to `data/native/34/scenario34/scenario34_dev.csv`. Copy the native `unit2/GPS_data/` and `unit1/mmWave_data/` directories beside that manifest, preserving their names. The replay verifies the manifests against the archived digests. The original fit and score receipts document the checked mirror files. The optional GPS mirror downloader uses the Python `requests` package. [DeepSense challenge](https://www.deepsense6g.net/challenge2022/) · [Challenge index mirror](https://www.kaggle.com/datasets/shaimaahassanen/bf-radar) · [Native Scenario 34](https://www.kaggle.com/datasets/haythemkrid/deepsense6g-scenario-34) · [Source receipts](experiments/location_crossover/scenario34_results/)
 
 With these inputs in place, run the NumPy replays from the repository root. All three paths may point to existing downloads.
 
@@ -49,7 +49,7 @@ python -m experiments.location_crossover.reproduce --measurements \
   data/position-release/Gathered_data_DEV data/native data/scenario2.zip
 ```
 
-This refits the primary encoders, registers and freezes Scenario 34 before scoring, and compares the generated scientific records with the archive. It also runs the eight-recording tracking, radio-selection, guided-pair and exhaustive fixed-pair comparisons, GPS calibration and fix-lag checks, and the few-pass coverage simulation. The blind replay generates fresh receipt times and hashes that link them. Commands, pass and sweep outcomes, and the stored interval values must reproduce. The original freeze records document the local order of operations. They have no independent public timestamp.
+This refits the primary encoders, registers and freezes Scenario 34 before scoring, and compares the generated scientific records with the archive. It also runs the eight-recording tracking, radio-selection, guided-pair and exhaustive fixed-pair comparisons, GPS calibration and fix-lag checks, and the few-pass coverage simulation. The blind replay generates fresh receipt times and hashes that link them. Commands, pass and sweep outcomes, and the stored interval values must reproduce. The registered protocol is retained at its original path because the freeze authenticates its exact bytes. The freeze records document the local order of operations. They have no independent public timestamp.
 
 To refit just the primary seven-recording comparison, use the pinned position release alone.
 
