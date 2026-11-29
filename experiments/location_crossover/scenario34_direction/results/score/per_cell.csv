@@ -1,0 +1,13 @@
+segment,direction,scored,new_misses,frozen_misses,radio_misses,changed_beam,originally_switchable,no_menu_hit,new_switchable_misses,recovered,recovered_radio_succeeded,recovered_radio_failed,originally_switchable_radio_succeeded,introduced,introduced_radio_succeeded,new_minus_frozen_count,new_minus_radio_count
+1,increasing,68,4,4,0,0,4,0,4,0,0,0,4,0,0,0,4
+1,decreasing,60,0,0,2,0,0,0,0,0,0,0,0,0,0,0,-2
+1,unknown,12,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,increasing,50,2,2,0,0,2,0,2,0,0,0,2,0,0,0,2
+2,decreasing,67,0,16,0,67,16,0,0,16,16,0,16,0,0,-16,0
+2,unknown,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+3,increasing,78,12,12,13,0,6,6,6,0,0,0,6,0,0,0,-1
+3,decreasing,63,0,7,2,63,7,0,0,7,6,1,6,0,0,-7,-2
+3,unknown,28,6,6,0,0,6,0,6,0,0,0,6,0,0,0,6
+4,increasing,82,34,18,14,82,11,7,27,11,5,6,5,27,26,16,20
+4,decreasing,35,0,5,0,35,5,0,0,5,5,0,5,0,0,-5,0
+4,unknown,267,92,92,44,0,66,26,66,0,0,0,56,0,0,0,48

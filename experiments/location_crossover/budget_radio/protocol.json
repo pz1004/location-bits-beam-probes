@@ -1,0 +1,19 @@
+{
+  "status": "Retrospective analysis of previously scored recordings. The five GPS budgets, per-pass outcomes and the validation-selected radio policies were already archived.",
+  "cohorts": [2, 3, 4, 5, 6, 7, 8],
+  "budgets": [0, 1, 2, 3, 4],
+  "primary": "Compare both original frozen GPS maps at each budget against the previously selected zero-bit two-probe receiver. Count a miss when the probed power falls more than 3 dB below the recorded sweep maximum. Each sweep receives equal weight.",
+  "inference": "Reuse the original 100000 paired whole-pass draws and seed. The joint maximum absolute centered deviation spans nine GPS-minus-selected-radio contrasts, counting the shared zero-bit action once. Use the higher quantile at 0.95 within recording and 1-0.05/7 for a result selected across seven recordings. Below eight contributing passes return the full risk-difference range. The first observed or upper limit at or below zero determines a qualifying budget, without assuming monotonicity.",
+  "sensitivity": "For each of the nine contrasts, use its own absolute centered deviation from the same paired draws, with upper quantile 1-0.05/9 within recording or 1-0.05/(9*7) across recordings. The resulting two-sided symmetric intervals allocate error probability by Bonferroni. The primary maximum-deviation bands use the joint bootstrap distribution instead.",
+  "sources_sha256": {
+    "protocol.json": "18cc91eaa3e913eaddef7d9992e12149ff8ab53ddbd30276e4423bceb5ae9253",
+    "results/policies.json": "36cba58ed13723bc4a8ec74be6a84487f13f79cd7166dae88211fc6e69979d21",
+    "results/pass_misses.csv": "c9ac6ebc85190f4dcb0c1a58e2a41cd114e947f5764c4a99866f99d42ae544ad",
+    "radio_selection/results/freeze.json": "295b54a5b196f06b629186396a480aa0ceabbf8ab2be56e89637f998b0ef2471",
+    "radio_selection/results/score/sweeps.csv": "57d532c2cb5aba82ec3fe88e8dde8c9fa65000ed0daabd04d9ca11dcb7e4c6ca",
+    "acquisition_tracking/results/freeze.json": "787c3208078d0834335345b8eff0d0d323e4e9e6adfa76dc059b3413bd47dadc",
+    "acquisition_tracking/results/score/tracker_sweeps.csv": "dcc6e535f238eac4fd172ef978433d574661adf090958d1a5a45807bfb848242",
+    "scenario34_results/freeze.json": "dc9a9983a8150ee899995679c56a53dd5c0ef604f75d4c085ef143a12c44ab08",
+    "scenario34_results/actions.csv": "10f3183051056b6083b109d352a75e513116dd83eee7a069800028809ab965ba"
+  }
+}

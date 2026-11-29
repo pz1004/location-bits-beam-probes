@@ -1,0 +1,3 @@
+scenario,contrasts,equal_frequency_observed_bits,equal_frequency_ci_low_bits,equal_frequency_ci_high_bits,learned_observed_bits,learned_ci_low_bits,learned_ci_high_bits
+3,32,3,1,>4,4,1,>4
+8,32,2,1,3,2,1,2

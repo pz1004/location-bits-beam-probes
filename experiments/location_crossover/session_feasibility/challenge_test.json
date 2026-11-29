@@ -1,0 +1,149 @@
+{
+  "public_source": "https://dl.dropboxusercontent.com/s/omofqnqnm6stcck/Radar_Position_Test.zip",
+  "central_directory_sha256": "30dde6ee20516f50f24b5d670bb8421c3e0c73f55aedc692176156378fef94aa",
+  "manifest_sha256": "791375dffa2c3352145376f6227ce1b4fd7a6a5ad7011a6ba4f7541798116790",
+  "manifest_columns": [
+    "index",
+    "unit1_radar_1",
+    "unit1_radar_2",
+    "unit1_radar_3",
+    "unit1_radar_4",
+    "unit1_radar_5",
+    "unit1_loc",
+    "unit2_loc_1",
+    "unit2_loc_2"
+  ],
+  "windows_total": 625,
+  "scenario_metadata": {
+    "31": {
+      "window_count": 300,
+      "bs_gps": [
+        33.420306176503125,
+        -111.92910821178447
+      ]
+    },
+    "32": {
+      "window_count": 54,
+      "bs_gps": [
+        33.42386618464504,
+        -111.9351729254041
+      ],
+      "dev_passes": 15,
+      "target_ids_also_in_development_native": 0,
+      "inferred_gap_passes": {
+        "9": {
+          "range": [
+            1569,
+            1689
+          ],
+          "windows": 24,
+          "segment4_first_slot": 1,
+          "segment4_second_slot": 1,
+          "segment4_either_slot": 1
+        },
+        "15": {
+          "range": [
+            2914,
+            3064
+          ],
+          "windows": 30,
+          "segment4_first_slot": 8,
+          "segment4_second_slot": 8,
+          "segment4_either_slot": 8
+        }
+      }
+    },
+    "33": {
+      "window_count": 140,
+      "bs_gps": [
+        33.42388445949631,
+        -111.93511991390396
+      ],
+      "dev_passes": 18,
+      "target_ids_also_in_development_native": 0,
+      "inferred_gap_passes": {
+        "6": {
+          "range": [
+            1156,
+            1537
+          ],
+          "windows": 76,
+          "segment4_first_slot": 11,
+          "segment4_second_slot": 12,
+          "segment4_either_slot": 12
+        },
+        "9": {
+          "range": [
+            1910,
+            2035
+          ],
+          "windows": 25,
+          "segment4_first_slot": 4,
+          "segment4_second_slot": 4,
+          "segment4_either_slot": 4
+        },
+        "15": {
+          "range": [
+            3054,
+            3249
+          ],
+          "windows": 39,
+          "segment4_first_slot": 12,
+          "segment4_second_slot": 12,
+          "segment4_either_slot": 12
+        }
+      }
+    },
+    "34": {
+      "window_count": 131,
+      "bs_gps": [
+        33.42447869305911,
+        -111.9351220646745
+      ],
+      "dev_passes": 31,
+      "target_ids_also_in_development_native": 0,
+      "inferred_gap_passes": {
+        "1": {
+          "range": [
+            1,
+            153
+          ],
+          "windows": 30,
+          "segment4_first_slot": 6,
+          "segment4_second_slot": 7,
+          "segment4_either_slot": 7
+        },
+        "6": {
+          "range": [
+            930,
+            1118
+          ],
+          "windows": 37,
+          "segment4_first_slot": 6,
+          "segment4_second_slot": 6,
+          "segment4_either_slot": 6
+        },
+        "11": {
+          "range": [
+            1670,
+            1776
+          ],
+          "windows": 21,
+          "segment4_first_slot": 10,
+          "segment4_second_slot": 10,
+          "segment4_either_slot": 10
+        },
+        "16": {
+          "range": [
+            2471,
+            2689
+          ],
+          "windows": 43,
+          "segment4_first_slot": 7,
+          "segment4_second_slot": 7,
+          "segment4_either_slot": 7
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+scenario,encoder,passes,sweeps,radio_misses,menu_misses,potential_saves,wrong_choices,gps_misses,gps_minus_radio
+2,equal_frequency,9,778,448,250,198,49,299,-149
+2,learned,9,778,448,243,205,80,323,-125
+3,equal_frequency,13,369,110,77,33,33,110,0
+3,learned,13,369,110,64,46,44,108,-2
+4,equal_frequency,18,403,127,63,64,78,141,14
+4,learned,18,403,127,67,60,63,130,3
+5,equal_frequency,8,544,311,215,96,49,264,-47
+5,learned,8,544,311,196,115,53,249,-62
+6,equal_frequency,3,186,76,49,27,6,55,-21
+6,learned,3,186,76,43,33,3,46,-30
+7,equal_frequency,16,162,32,16,16,25,41,9
+7,learned,16,162,32,10,22,28,38,6
+8,equal_frequency,21,907,367,238,129,112,350,-17
+8,learned,21,907,367,238,129,120,358,-9
+34,equal_frequency,8,810,75,37,38,131,168,93
+34,learned,8,810,75,39,36,123,162,87

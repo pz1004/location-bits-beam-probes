@@ -1,0 +1,1048 @@
+{
+  "scope": "Post-hoc, paired accounting on the archived test cohort. The availability-only control pools the frozen training hit counts. Hindsight minima are bounds for this cohort.",
+  "verified_input_sha256": {
+    "direction_freeze": "5e22ba6cdedfc07ad789a632ae657efadfdf31cc0b359aac51df232bf726a78b",
+    "direction_actions": "a649fa5aa933e58a13756e43d6332452cde09b5386382e611e26f59ba17d1a53",
+    "old_sweep_menu_outcomes": "4e712562d410a952c173a3eb459467a179bbc1a16b676dbfc3fc0fcde9a9779d",
+    "direction_score": "c322d9389458bbab8ea74c4e5a5a316ae40b8bbfe39c293b8388dad3cc5288ab"
+  },
+  "menu": [
+    40,
+    36,
+    27,
+    24
+  ],
+  "availability_control_by_segment": {
+    "1": {
+      "pooled_training_hits_in_menu_order": [
+        728,
+        478,
+        354,
+        213
+      ],
+      "known_beam": 40,
+      "unknown_beam": 40
+    },
+    "2": {
+      "pooled_training_hits_in_menu_order": [
+        251,
+        467,
+        274,
+        261
+      ],
+      "known_beam": 36,
+      "unknown_beam": 36
+    },
+    "3": {
+      "pooled_training_hits_in_menu_order": [
+        415,
+        320,
+        507,
+        258
+      ],
+      "known_beam": 27,
+      "unknown_beam": 27
+    },
+    "4": {
+      "pooled_training_hits_in_menu_order": [
+        249,
+        272,
+        307,
+        303
+      ],
+      "known_beam": 27,
+      "unknown_beam": 24
+    }
+  },
+  "all_passes": {
+    "sweeps": 810,
+    "misses": {
+      "position": 162,
+      "availability": 173,
+      "signed": 150,
+      "radio": 75
+    },
+    "comparisons": {
+      "signed_minus_position": {
+        "repaired": 39,
+        "introduced": 27,
+        "difference_count": -12,
+        "difference_pp": -1.4814814814814814
+      },
+      "availability_minus_position": {
+        "repaired": 16,
+        "introduced": 27,
+        "difference_count": 11,
+        "difference_pp": 1.3580246913580247
+      },
+      "signed_minus_availability": {
+        "repaired": 23,
+        "introduced": 0,
+        "difference_count": -23,
+        "difference_pp": -2.8395061728395063
+      },
+      "signed_minus_radio": {
+        "repaired": 33,
+        "introduced": 108,
+        "difference_count": 75,
+        "difference_pp": 9.25925925925926
+      }
+    }
+  },
+  "by_direction": {
+    "increasing": {
+      "sweeps": 278,
+      "misses": {
+        "position": 36,
+        "availability": 52,
+        "signed": 52,
+        "radio": 27
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 11,
+          "introduced": 27,
+          "difference_count": 16,
+          "difference_pp": 5.755395683453237
+        },
+        "availability_minus_position": {
+          "repaired": 11,
+          "introduced": 27,
+          "difference_count": 16,
+          "difference_pp": 5.755395683453237
+        },
+        "signed_minus_availability": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0
+        },
+        "signed_minus_radio": {
+          "repaired": 18,
+          "introduced": 43,
+          "difference_count": 25,
+          "difference_pp": 8.992805755395683
+        }
+      },
+      "pass_counts": {
+        "28": 0,
+        "29": 133,
+        "30": 0,
+        "31": 0,
+        "32": 14,
+        "33": 0,
+        "34": 131,
+        "35": 0
+      }
+    },
+    "decreasing": {
+      "sweeps": 225,
+      "misses": {
+        "position": 28,
+        "availability": 23,
+        "signed": 0,
+        "radio": 4
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 28,
+          "introduced": 0,
+          "difference_count": -28,
+          "difference_pp": -12.444444444444445
+        },
+        "availability_minus_position": {
+          "repaired": 5,
+          "introduced": 0,
+          "difference_count": -5,
+          "difference_pp": -2.2222222222222223
+        },
+        "signed_minus_availability": {
+          "repaired": 23,
+          "introduced": 0,
+          "difference_count": -23,
+          "difference_pp": -10.222222222222221
+        },
+        "signed_minus_radio": {
+          "repaired": 4,
+          "introduced": 0,
+          "difference_count": -4,
+          "difference_pp": -1.7777777777777777
+        }
+      },
+      "pass_counts": {
+        "28": 56,
+        "29": 0,
+        "30": 0,
+        "31": 60,
+        "32": 0,
+        "33": 58,
+        "34": 0,
+        "35": 51
+      }
+    },
+    "unknown": {
+      "sweeps": 307,
+      "misses": {
+        "position": 98,
+        "availability": 98,
+        "signed": 98,
+        "radio": 44
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0
+        },
+        "availability_minus_position": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0
+        },
+        "signed_minus_availability": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0
+        },
+        "signed_minus_radio": {
+          "repaired": 11,
+          "introduced": 65,
+          "difference_count": 54,
+          "difference_pp": 17.58957654723127
+        }
+      },
+      "pass_counts": {
+        "28": 11,
+        "29": 6,
+        "30": 93,
+        "31": 70,
+        "32": 56,
+        "33": 12,
+        "34": 6,
+        "35": 53
+      }
+    }
+  },
+  "by_pass": {
+    "28": {
+      "sweeps": 67,
+      "misses": {
+        "position": 13,
+        "availability": 10,
+        "signed": 1,
+        "radio": 2
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 12,
+          "introduced": 0,
+          "difference_count": -12,
+          "difference_pp": -17.91044776119403
+        },
+        "availability_minus_position": {
+          "repaired": 3,
+          "introduced": 0,
+          "difference_count": -3,
+          "difference_pp": -4.477611940298507
+        },
+        "signed_minus_availability": {
+          "repaired": 9,
+          "introduced": 0,
+          "difference_count": -9,
+          "difference_pp": -13.432835820895523
+        },
+        "signed_minus_radio": {
+          "repaired": 2,
+          "introduced": 1,
+          "difference_count": -1,
+          "difference_pp": -1.492537313432836
+        }
+      }
+    },
+    "29": {
+      "sweeps": 139,
+      "misses": {
+        "position": 28,
+        "availability": 44,
+        "signed": 44,
+        "radio": 17
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 6,
+          "introduced": 22,
+          "difference_count": 16,
+          "difference_pp": 11.510791366906474
+        },
+        "availability_minus_position": {
+          "repaired": 6,
+          "introduced": 22,
+          "difference_count": 16,
+          "difference_pp": 11.510791366906474
+        },
+        "signed_minus_availability": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0
+        },
+        "signed_minus_radio": {
+          "repaired": 10,
+          "introduced": 37,
+          "difference_count": 27,
+          "difference_pp": 19.424460431654676
+        }
+      }
+    },
+    "30": {
+      "sweeps": 93,
+      "misses": {
+        "position": 37,
+        "availability": 37,
+        "signed": 37,
+        "radio": 39
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0
+        },
+        "availability_minus_position": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0
+        },
+        "signed_minus_availability": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0
+        },
+        "signed_minus_radio": {
+          "repaired": 10,
+          "introduced": 8,
+          "difference_count": -2,
+          "difference_pp": -2.150537634408602
+        }
+      }
+    },
+    "31": {
+      "sweeps": 130,
+      "misses": {
+        "position": 33,
+        "availability": 33,
+        "signed": 28,
+        "radio": 5
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 5,
+          "introduced": 0,
+          "difference_count": -5,
+          "difference_pp": -3.8461538461538463
+        },
+        "availability_minus_position": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0
+        },
+        "signed_minus_availability": {
+          "repaired": 5,
+          "introduced": 0,
+          "difference_count": -5,
+          "difference_pp": -3.8461538461538463
+        },
+        "signed_minus_radio": {
+          "repaired": 3,
+          "introduced": 26,
+          "difference_count": 23,
+          "difference_pp": 17.692307692307693
+        }
+      }
+    },
+    "32": {
+      "sweeps": 70,
+      "misses": {
+        "position": 19,
+        "availability": 20,
+        "signed": 20,
+        "radio": 4
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 1,
+          "introduced": 2,
+          "difference_count": 1,
+          "difference_pp": 1.4285714285714286
+        },
+        "availability_minus_position": {
+          "repaired": 1,
+          "introduced": 2,
+          "difference_count": 1,
+          "difference_pp": 1.4285714285714286
+        },
+        "signed_minus_availability": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0
+        },
+        "signed_minus_radio": {
+          "repaired": 0,
+          "introduced": 16,
+          "difference_count": 16,
+          "difference_pp": 22.857142857142858
+        }
+      }
+    },
+    "33": {
+      "sweeps": 70,
+      "misses": {
+        "position": 8,
+        "availability": 6,
+        "signed": 0,
+        "radio": 0
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 8,
+          "introduced": 0,
+          "difference_count": -8,
+          "difference_pp": -11.428571428571429
+        },
+        "availability_minus_position": {
+          "repaired": 2,
+          "introduced": 0,
+          "difference_count": -2,
+          "difference_pp": -2.857142857142857
+        },
+        "signed_minus_availability": {
+          "repaired": 6,
+          "introduced": 0,
+          "difference_count": -6,
+          "difference_pp": -8.571428571428571
+        },
+        "signed_minus_radio": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0
+        }
+      }
+    },
+    "34": {
+      "sweeps": 137,
+      "misses": {
+        "position": 4,
+        "availability": 3,
+        "signed": 3,
+        "radio": 8
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 4,
+          "introduced": 3,
+          "difference_count": -1,
+          "difference_pp": -0.7299270072992701
+        },
+        "availability_minus_position": {
+          "repaired": 4,
+          "introduced": 3,
+          "difference_count": -1,
+          "difference_pp": -0.7299270072992701
+        },
+        "signed_minus_availability": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0
+        },
+        "signed_minus_radio": {
+          "repaired": 8,
+          "introduced": 3,
+          "difference_count": -5,
+          "difference_pp": -3.6496350364963503
+        }
+      }
+    },
+    "35": {
+      "sweeps": 104,
+      "misses": {
+        "position": 20,
+        "availability": 20,
+        "signed": 17,
+        "radio": 0
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 3,
+          "introduced": 0,
+          "difference_count": -3,
+          "difference_pp": -2.8846153846153846
+        },
+        "availability_minus_position": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0
+        },
+        "signed_minus_availability": {
+          "repaired": 3,
+          "introduced": 0,
+          "difference_count": -3,
+          "difference_pp": -2.8846153846153846
+        },
+        "signed_minus_radio": {
+          "repaired": 0,
+          "introduced": 17,
+          "difference_count": 17,
+          "difference_pp": 16.346153846153847
+        }
+      }
+    }
+  },
+  "leave_one_pass_out": {
+    "28": {
+      "sweeps": 743,
+      "misses": {
+        "position": 149,
+        "availability": 163,
+        "signed": 149,
+        "radio": 73
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 27,
+          "introduced": 27,
+          "difference_count": 0,
+          "difference_pp": 0.0
+        },
+        "availability_minus_position": {
+          "repaired": 13,
+          "introduced": 27,
+          "difference_count": 14,
+          "difference_pp": 1.8842530282637955
+        },
+        "signed_minus_availability": {
+          "repaired": 14,
+          "introduced": 0,
+          "difference_count": -14,
+          "difference_pp": -1.8842530282637955
+        },
+        "signed_minus_radio": {
+          "repaired": 31,
+          "introduced": 107,
+          "difference_count": 76,
+          "difference_pp": 10.228802153432031
+        }
+      }
+    },
+    "29": {
+      "sweeps": 671,
+      "misses": {
+        "position": 134,
+        "availability": 129,
+        "signed": 106,
+        "radio": 58
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 33,
+          "introduced": 5,
+          "difference_count": -28,
+          "difference_pp": -4.172876304023845
+        },
+        "availability_minus_position": {
+          "repaired": 10,
+          "introduced": 5,
+          "difference_count": -5,
+          "difference_pp": -0.7451564828614009
+        },
+        "signed_minus_availability": {
+          "repaired": 23,
+          "introduced": 0,
+          "difference_count": -23,
+          "difference_pp": -3.427719821162444
+        },
+        "signed_minus_radio": {
+          "repaired": 23,
+          "introduced": 71,
+          "difference_count": 48,
+          "difference_pp": 7.153502235469449
+        }
+      }
+    },
+    "30": {
+      "sweeps": 717,
+      "misses": {
+        "position": 125,
+        "availability": 136,
+        "signed": 113,
+        "radio": 36
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 39,
+          "introduced": 27,
+          "difference_count": -12,
+          "difference_pp": -1.6736401673640167
+        },
+        "availability_minus_position": {
+          "repaired": 16,
+          "introduced": 27,
+          "difference_count": 11,
+          "difference_pp": 1.5341701534170153
+        },
+        "signed_minus_availability": {
+          "repaired": 23,
+          "introduced": 0,
+          "difference_count": -23,
+          "difference_pp": -3.2078103207810322
+        },
+        "signed_minus_radio": {
+          "repaired": 23,
+          "introduced": 100,
+          "difference_count": 77,
+          "difference_pp": 10.739191073919107
+        }
+      }
+    },
+    "31": {
+      "sweeps": 680,
+      "misses": {
+        "position": 129,
+        "availability": 140,
+        "signed": 122,
+        "radio": 70
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 34,
+          "introduced": 27,
+          "difference_count": -7,
+          "difference_pp": -1.0294117647058822
+        },
+        "availability_minus_position": {
+          "repaired": 16,
+          "introduced": 27,
+          "difference_count": 11,
+          "difference_pp": 1.6176470588235294
+        },
+        "signed_minus_availability": {
+          "repaired": 18,
+          "introduced": 0,
+          "difference_count": -18,
+          "difference_pp": -2.6470588235294117
+        },
+        "signed_minus_radio": {
+          "repaired": 30,
+          "introduced": 82,
+          "difference_count": 52,
+          "difference_pp": 7.647058823529412
+        }
+      }
+    },
+    "32": {
+      "sweeps": 740,
+      "misses": {
+        "position": 143,
+        "availability": 153,
+        "signed": 130,
+        "radio": 71
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 38,
+          "introduced": 25,
+          "difference_count": -13,
+          "difference_pp": -1.7567567567567568
+        },
+        "availability_minus_position": {
+          "repaired": 15,
+          "introduced": 25,
+          "difference_count": 10,
+          "difference_pp": 1.3513513513513513
+        },
+        "signed_minus_availability": {
+          "repaired": 23,
+          "introduced": 0,
+          "difference_count": -23,
+          "difference_pp": -3.108108108108108
+        },
+        "signed_minus_radio": {
+          "repaired": 33,
+          "introduced": 92,
+          "difference_count": 59,
+          "difference_pp": 7.972972972972973
+        }
+      }
+    },
+    "33": {
+      "sweeps": 740,
+      "misses": {
+        "position": 154,
+        "availability": 167,
+        "signed": 150,
+        "radio": 75
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 31,
+          "introduced": 27,
+          "difference_count": -4,
+          "difference_pp": -0.5405405405405406
+        },
+        "availability_minus_position": {
+          "repaired": 14,
+          "introduced": 27,
+          "difference_count": 13,
+          "difference_pp": 1.7567567567567568
+        },
+        "signed_minus_availability": {
+          "repaired": 17,
+          "introduced": 0,
+          "difference_count": -17,
+          "difference_pp": -2.2972972972972974
+        },
+        "signed_minus_radio": {
+          "repaired": 33,
+          "introduced": 108,
+          "difference_count": 75,
+          "difference_pp": 10.135135135135135
+        }
+      }
+    },
+    "34": {
+      "sweeps": 673,
+      "misses": {
+        "position": 158,
+        "availability": 170,
+        "signed": 147,
+        "radio": 67
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 35,
+          "introduced": 24,
+          "difference_count": -11,
+          "difference_pp": -1.6344725111441307
+        },
+        "availability_minus_position": {
+          "repaired": 12,
+          "introduced": 24,
+          "difference_count": 12,
+          "difference_pp": 1.7830609212481427
+        },
+        "signed_minus_availability": {
+          "repaired": 23,
+          "introduced": 0,
+          "difference_count": -23,
+          "difference_pp": -3.4175334323922733
+        },
+        "signed_minus_radio": {
+          "repaired": 25,
+          "introduced": 105,
+          "difference_count": 80,
+          "difference_pp": 11.887072808320951
+        }
+      }
+    },
+    "35": {
+      "sweeps": 706,
+      "misses": {
+        "position": 142,
+        "availability": 153,
+        "signed": 133,
+        "radio": 75
+      },
+      "comparisons": {
+        "signed_minus_position": {
+          "repaired": 36,
+          "introduced": 27,
+          "difference_count": -9,
+          "difference_pp": -1.274787535410765
+        },
+        "availability_minus_position": {
+          "repaired": 16,
+          "introduced": 27,
+          "difference_count": 11,
+          "difference_pp": 1.5580736543909348
+        },
+        "signed_minus_availability": {
+          "repaired": 20,
+          "introduced": 0,
+          "difference_count": -20,
+          "difference_pp": -2.8328611898016995
+        },
+        "signed_minus_radio": {
+          "repaired": 33,
+          "introduced": 91,
+          "difference_count": 58,
+          "difference_pp": 8.215297450424929
+        }
+      }
+    }
+  },
+  "hindsight_minimum_total_misses": {
+    "all_cells_free": 126,
+    "unknown_keeps_original": 134,
+    "post_sweep_menu_oracle": 39
+  },
+  "hindsight_by_cell": [
+    {
+      "segment": 1,
+      "direction": "increasing",
+      "sweeps": 68,
+      "passes": [
+        29,
+        34
+      ],
+      "signed_minus_position_repaired": 0,
+      "signed_minus_position_introduced": 0,
+      "misses_in_menu_order": [
+        4,
+        5,
+        21,
+        45
+      ],
+      "all_cells_free": 4,
+      "unknown_keeps_original": 4,
+      "post_sweep_menu_oracle": 0
+    },
+    {
+      "segment": 1,
+      "direction": "decreasing",
+      "sweeps": 60,
+      "passes": [
+        28,
+        31,
+        33,
+        35
+      ],
+      "signed_minus_position_repaired": 0,
+      "signed_minus_position_introduced": 0,
+      "misses_in_menu_order": [
+        0,
+        33,
+        31,
+        31
+      ],
+      "all_cells_free": 0,
+      "unknown_keeps_original": 0,
+      "post_sweep_menu_oracle": 0
+    },
+    {
+      "segment": 1,
+      "direction": "unknown",
+      "sweeps": 12,
+      "passes": [
+        29,
+        34
+      ],
+      "signed_minus_position_repaired": 0,
+      "signed_minus_position_introduced": 0,
+      "misses_in_menu_order": [
+        0,
+        6,
+        7,
+        8
+      ],
+      "all_cells_free": 0,
+      "unknown_keeps_original": 0,
+      "post_sweep_menu_oracle": 0
+    },
+    {
+      "segment": 2,
+      "direction": "increasing",
+      "sweeps": 50,
+      "passes": [
+        29,
+        34
+      ],
+      "signed_minus_position_repaired": 0,
+      "signed_minus_position_introduced": 0,
+      "misses_in_menu_order": [
+        36,
+        2,
+        17,
+        5
+      ],
+      "all_cells_free": 2,
+      "unknown_keeps_original": 2,
+      "post_sweep_menu_oracle": 0
+    },
+    {
+      "segment": 2,
+      "direction": "decreasing",
+      "sweeps": 67,
+      "passes": [
+        28,
+        31,
+        33,
+        35
+      ],
+      "signed_minus_position_repaired": 16,
+      "signed_minus_position_introduced": 0,
+      "misses_in_menu_order": [
+        0,
+        16,
+        29,
+        59
+      ],
+      "all_cells_free": 0,
+      "unknown_keeps_original": 0,
+      "post_sweep_menu_oracle": 0
+    },
+    {
+      "segment": 2,
+      "direction": "unknown",
+      "sweeps": 0,
+      "passes": [],
+      "signed_minus_position_repaired": 0,
+      "signed_minus_position_introduced": 0,
+      "misses_in_menu_order": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "all_cells_free": 0,
+      "unknown_keeps_original": 0,
+      "post_sweep_menu_oracle": 0
+    },
+    {
+      "segment": 3,
+      "direction": "increasing",
+      "sweeps": 78,
+      "passes": [
+        29,
+        34
+      ],
+      "signed_minus_position_repaired": 0,
+      "signed_minus_position_introduced": 0,
+      "misses_in_menu_order": [
+        30,
+        52,
+        12,
+        46
+      ],
+      "all_cells_free": 12,
+      "unknown_keeps_original": 12,
+      "post_sweep_menu_oracle": 6
+    },
+    {
+      "segment": 3,
+      "direction": "decreasing",
+      "sweeps": 63,
+      "passes": [
+        28,
+        31,
+        33,
+        35
+      ],
+      "signed_minus_position_repaired": 7,
+      "signed_minus_position_introduced": 0,
+      "misses_in_menu_order": [
+        30,
+        0,
+        7,
+        33
+      ],
+      "all_cells_free": 0,
+      "unknown_keeps_original": 0,
+      "post_sweep_menu_oracle": 0
+    },
+    {
+      "segment": 3,
+      "direction": "unknown",
+      "sweeps": 28,
+      "passes": [
+        31,
+        35
+      ],
+      "signed_minus_position_repaired": 0,
+      "signed_minus_position_introduced": 0,
+      "misses_in_menu_order": [
+        17,
+        0,
+        6,
+        10
+      ],
+      "all_cells_free": 0,
+      "unknown_keeps_original": 6,
+      "post_sweep_menu_oracle": 0
+    },
+    {
+      "segment": 4,
+      "direction": "increasing",
+      "sweeps": 82,
+      "passes": [
+        29,
+        32,
+        34
+      ],
+      "signed_minus_position_repaired": 11,
+      "signed_minus_position_introduced": 27,
+      "misses_in_menu_order": [
+        54,
+        45,
+        34,
+        18
+      ],
+      "all_cells_free": 18,
+      "unknown_keeps_original": 18,
+      "post_sweep_menu_oracle": 7
+    },
+    {
+      "segment": 4,
+      "direction": "decreasing",
+      "sweeps": 35,
+      "passes": [
+        28,
+        33
+      ],
+      "signed_minus_position_repaired": 5,
+      "signed_minus_position_introduced": 0,
+      "misses_in_menu_order": [
+        5,
+        4,
+        0,
+        5
+      ],
+      "all_cells_free": 0,
+      "unknown_keeps_original": 0,
+      "post_sweep_menu_oracle": 0
+    },
+    {
+      "segment": 4,
+      "direction": "unknown",
+      "sweeps": 267,
+      "passes": [
+        28,
+        30,
+        31,
+        32,
+        33,
+        35
+      ],
+      "signed_minus_position_repaired": 0,
+      "signed_minus_position_introduced": 0,
+      "misses_in_menu_order": [
+        95,
+        90,
+        92,
+        92
+      ],
+      "all_cells_free": 90,
+      "unknown_keeps_original": 92,
+      "post_sweep_menu_oracle": 26
+    }
+  ]
+}

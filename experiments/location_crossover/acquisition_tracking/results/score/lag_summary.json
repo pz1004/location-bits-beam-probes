@@ -1,0 +1,87 @@
+{
+  "scenario": 34,
+  "original_scored": 810,
+  "totals": {
+    "sweeps": 644,
+    "radio_misses": 60,
+    "equal_frequency_switched": 26,
+    "equal_frequency_repair": 3,
+    "equal_frequency_new_miss": 3,
+    "equal_frequency_t3_miss": 135,
+    "equal_frequency_t4_miss": 135,
+    "equal_frequency_sweeps_crossing_cut": 26,
+    "equal_frequency_boundaries_crossed": 26,
+    "equal_frequency_delta_count": 0,
+    "learned_switched": 25,
+    "learned_repair": 7,
+    "learned_new_miss": 2,
+    "learned_t3_miss": 122,
+    "learned_t4_miss": 127,
+    "learned_sweeps_crossing_cut": 25,
+    "learned_boundaries_crossed": 25,
+    "learned_delta_count": -5
+  },
+  "passes": 8,
+  "original_freeze_sha256": "dc9a9983a8150ee899995679c56a53dd5c0ef604f75d4c085ef143a12c44ab08",
+  "definition": "t3_minus_t4 is the newer minus older fix. Repair and new miss describe changing t-4 to t-3.",
+  "timing_us": {
+    "t3_age_us": {
+      "min": 467824.0,
+      "p25": 568329.25,
+      "median": 572185.5,
+      "p75": 660139.75,
+      "max": 677583.0
+    },
+    "t4_age_us": {
+      "min": 656448.0,
+      "p25": 758984.5,
+      "median": 765289.5,
+      "p75": 851403.75,
+      "max": 866307.0
+    },
+    "fix_separation_us": {
+      "min": 93028.0,
+      "p25": 188398.0,
+      "median": 189976.5,
+      "p75": 192278.5,
+      "max": 291674.0
+    }
+  },
+  "signed_t3_minus_t4_along_m": {
+    "min": -2.08480105865202,
+    "p25": -0.8742022589751913,
+    "median": 0.0022632829923569797,
+    "p75": 0.4421644025320177,
+    "max": 1.544483077876515
+  },
+  "absolute_along_displacement_m": {
+    "min": 0.00018960038192667678,
+    "p25": 0.14901743007318166,
+    "median": 0.5764635583383064,
+    "p75": 1.1764007227476043,
+    "max": 2.08480105865202
+  },
+  "inference": "Paired whole-pass bootstrap, common max-deviation radius across both encoder lag contrasts; nominal 95%.",
+  "bootstrap_draws": 100000,
+  "seed": 20261155,
+  "comparisons": {
+    "equal_frequency": {
+      "t3_minus_t4_pp": 0.0,
+      "low_pp": -0.8896797153024912,
+      "high_pp": 0.8896797153024912,
+      "equal_pass_weight_pp": 0.2628547781893629,
+      "newer_pass_wins": 2,
+      "older_pass_wins": 3,
+      "tied_passes": 3
+    },
+    "learned": {
+      "t3_minus_t4_pp": -0.7763975155279503,
+      "low_pp": -1.6660772308304415,
+      "high_pp": 0.11328219977454089,
+      "equal_pass_weight_pp": -0.8470514738070917,
+      "newer_pass_wins": 4,
+      "older_pass_wins": 0,
+      "tied_passes": 4
+    }
+  }
+}

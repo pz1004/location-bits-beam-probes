@@ -1,0 +1,37 @@
+{
+  "score_utc": "2026-11-21T13:45:51.539420+00:00",
+  "freeze_sha256": "1e6f959fb75f1f4cb30cbdbaf22e2d4b2cd55fbb570b4a5709b2a50720cabf8b",
+  "gps_eligible": 3809,
+  "scored": 3771,
+  "passes": 18,
+  "test_sweeps_sha256_float64_le": "b2c9041c31980f8ca93bf59f666f8d575660a75827ff270739ec3e60f91e79f4",
+  "scored_epoch_lead_us_min_median_max": [
+    452864.0,
+    637973.0,
+    840136.0
+  ],
+  "misses": {
+    "radio": 654,
+    "equal": 936,
+    "learned": 548
+  },
+  "failure_pct": {
+    "radio": 17.342879872712807,
+    "equal": 24.821002386634845,
+    "learned": 14.531954388756297
+  },
+  "simultaneous_95_percent": {
+    "learned_minus_radio": {
+      "diff_pp": -2.81092548395651,
+      "ci_low_pp": -10.124341357198553,
+      "ci_high_pp": 4.502490389285533
+    },
+    "learned_minus_equal": {
+      "diff_pp": -10.289047997878546,
+      "ci_low_pp": -17.602463871120587,
+      "ci_high_pp": -2.9756321246365043
+    }
+  },
+  "matches_radio": false,
+  "beats_equal": true
+}

@@ -1,0 +1,24 @@
+{
+  "scope": "Training-allowed native power vectors verified with scalar dB losses and recomputed displacement direction and road segment. Test check used the committed 814 commands and previously recorded per-target success sets for the fixed four beams and frozen radio miss flags. No new model or native test RF scorer used.",
+  "checked_sha256": {
+    "direction_freeze": "5e22ba6cdedfc07ad789a632ae657efadfdf31cc0b359aac51df232bf726a78b",
+    "direction_actions": "a649fa5aa933e58a13756e43d6332452cde09b5386382e611e26f59ba17d1a53",
+    "old_sweep_menu_outcomes": "4e712562d410a952c173a3eb459467a179bbc1a16b676dbfc3fc0fcde9a9779d",
+    "direction_score": "c322d9389458bbab8ea74c4e5a5a316ae40b8bbfe39c293b8388dad3cc5288ab"
+  },
+  "training_cells_matching_coverage_counts_and_codeword": 12,
+  "fit_sweeps_checked": 3291,
+  "committed_actions_checked_against_training_lookup": 814,
+  "verified_counts": {
+    "scored": 810,
+    "new_misses": 150,
+    "frozen_misses": 162,
+    "radio_misses": 75,
+    "recovered": 39,
+    "introduced": 27,
+    "no_menu_hit": 39,
+    "changed_beam": 247
+  },
+  "simultaneous_interval_endpoint_agreement_pp": 1e-10,
+  "checks": "All 810 original scores were verified against the fixed menu. The two contrasts used jointly centered max-deviation pass resampling and separate Hoeffding bounds using pass-specific feasible ranges."
+}

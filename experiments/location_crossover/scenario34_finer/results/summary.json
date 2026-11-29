@@ -1,0 +1,1357 @@
+{
+  "segment4": {
+    "scored": 806,
+    "passes": 15,
+    "misses": {
+      "signed": 280,
+      "pooled": 283,
+      "coarse_signed": 261,
+      "coarse_pooled": 263,
+      "radio": 140,
+      "fixed_radio": 123
+    },
+    "risk_pct": {
+      "signed": 34.7394540942928,
+      "pooled": 35.11166253101737,
+      "coarse_signed": 32.38213399503722,
+      "coarse_pooled": 32.630272952853595,
+      "radio": 17.3697270471464,
+      "fixed_radio": 15.260545905707197
+    },
+    "comparisons": {
+      "signed_minus_pooled": {
+        "repaired": 4,
+        "introduced": 1,
+        "difference_count": -3,
+        "difference_pp": -0.37220843672456577,
+        "changed_actions": 32
+      },
+      "signed_minus_radio": {
+        "repaired": 36,
+        "introduced": 176,
+        "difference_count": 140,
+        "difference_pp": 17.3697270471464
+      },
+      "pooled_minus_radio": {
+        "repaired": 36,
+        "introduced": 179,
+        "difference_count": 143,
+        "difference_pp": 17.741935483870968
+      },
+      "signed_minus_coarse_signed": {
+        "repaired": 72,
+        "introduced": 91,
+        "difference_count": 19,
+        "difference_pp": 2.357320099255583,
+        "changed_actions": 404
+      },
+      "pooled_minus_coarse_pooled": {
+        "repaired": 70,
+        "introduced": 90,
+        "difference_count": 20,
+        "difference_pp": 2.4813895781637716,
+        "changed_actions": 368
+      },
+      "signed_minus_fixed_radio": {
+        "repaired": 31,
+        "introduced": 188,
+        "difference_count": 157,
+        "difference_pp": 19.478908188585606
+      }
+    }
+  },
+  "all_road": {
+    "scored": 2053,
+    "passes": 15,
+    "misses": {
+      "signed": 353,
+      "pooled": 356,
+      "coarse_signed": 334,
+      "coarse_pooled": 336,
+      "radio": 215,
+      "fixed_radio": 198
+    },
+    "risk_pct": {
+      "signed": 17.194349732099365,
+      "pooled": 17.340477350219192,
+      "coarse_signed": 16.26887481734048,
+      "coarse_pooled": 16.36629322942036,
+      "radio": 10.472479298587434,
+      "fixed_radio": 9.644422795908426
+    },
+    "comparisons": {
+      "signed_minus_pooled": {
+        "repaired": 4,
+        "introduced": 1,
+        "difference_count": -3,
+        "difference_pp": -0.14612761811982464,
+        "changed_actions": 32
+      },
+      "signed_minus_radio": {
+        "repaired": 98,
+        "introduced": 236,
+        "difference_count": 138,
+        "difference_pp": 6.721870433511934
+      },
+      "pooled_minus_radio": {
+        "repaired": 98,
+        "introduced": 239,
+        "difference_count": 141,
+        "difference_pp": 6.8679980516317585
+      },
+      "signed_minus_coarse_signed": {
+        "repaired": 72,
+        "introduced": 91,
+        "difference_count": 19,
+        "difference_pp": 0.9254749147588894,
+        "changed_actions": 404
+      },
+      "pooled_minus_coarse_pooled": {
+        "repaired": 70,
+        "introduced": 90,
+        "difference_count": 20,
+        "difference_pp": 0.974184120798831,
+        "changed_actions": 368
+      },
+      "signed_minus_fixed_radio": {
+        "repaired": 93,
+        "introduced": 248,
+        "difference_count": 155,
+        "difference_pp": 7.54992693619094
+      }
+    }
+  },
+  "segment4_by_direction": {
+    "increasing": {
+      "scored": 208,
+      "passes": 6,
+      "misses": {
+        "signed": 37,
+        "pooled": 39,
+        "coarse_signed": 53,
+        "coarse_pooled": 55,
+        "radio": 17,
+        "fixed_radio": 17
+      },
+      "risk_pct": {
+        "signed": 17.78846153846154,
+        "pooled": 18.75,
+        "coarse_signed": 25.48076923076923,
+        "coarse_pooled": 26.442307692307693,
+        "radio": 8.173076923076923,
+        "fixed_radio": 8.173076923076923
+      },
+      "comparisons": {
+        "signed_minus_pooled": {
+          "repaired": 2,
+          "introduced": 0,
+          "difference_count": -2,
+          "difference_pp": -0.9615384615384616,
+          "changed_actions": 13
+        },
+        "signed_minus_radio": {
+          "repaired": 2,
+          "introduced": 22,
+          "difference_count": 20,
+          "difference_pp": 9.615384615384615
+        },
+        "pooled_minus_radio": {
+          "repaired": 2,
+          "introduced": 24,
+          "difference_count": 22,
+          "difference_pp": 10.576923076923077
+        },
+        "signed_minus_coarse_signed": {
+          "repaired": 29,
+          "introduced": 13,
+          "difference_count": -16,
+          "difference_pp": -7.6923076923076925,
+          "changed_actions": 154
+        },
+        "pooled_minus_coarse_pooled": {
+          "repaired": 28,
+          "introduced": 12,
+          "difference_count": -16,
+          "difference_pp": -7.6923076923076925,
+          "changed_actions": 120
+        },
+        "signed_minus_fixed_radio": {
+          "repaired": 2,
+          "introduced": 22,
+          "difference_count": 20,
+          "difference_pp": 9.615384615384615
+        }
+      }
+    },
+    "decreasing": {
+      "scored": 42,
+      "passes": 2,
+      "misses": {
+        "signed": 4,
+        "pooled": 5,
+        "coarse_signed": 3,
+        "coarse_pooled": 3,
+        "radio": 0,
+        "fixed_radio": 0
+      },
+      "risk_pct": {
+        "signed": 9.523809523809524,
+        "pooled": 11.904761904761905,
+        "coarse_signed": 7.142857142857143,
+        "coarse_pooled": 7.142857142857143,
+        "radio": 0.0,
+        "fixed_radio": 0.0
+      },
+      "comparisons": {
+        "signed_minus_pooled": {
+          "repaired": 2,
+          "introduced": 1,
+          "difference_count": -1,
+          "difference_pp": -2.380952380952381,
+          "changed_actions": 19
+        },
+        "signed_minus_radio": {
+          "repaired": 0,
+          "introduced": 4,
+          "difference_count": 4,
+          "difference_pp": 9.523809523809524
+        },
+        "pooled_minus_radio": {
+          "repaired": 0,
+          "introduced": 5,
+          "difference_count": 5,
+          "difference_pp": 11.904761904761905
+        },
+        "signed_minus_coarse_signed": {
+          "repaired": 2,
+          "introduced": 3,
+          "difference_count": 1,
+          "difference_pp": 2.380952380952381,
+          "changed_actions": 28
+        },
+        "pooled_minus_coarse_pooled": {
+          "repaired": 1,
+          "introduced": 3,
+          "difference_count": 2,
+          "difference_pp": 4.761904761904762,
+          "changed_actions": 26
+        },
+        "signed_minus_fixed_radio": {
+          "repaired": 0,
+          "introduced": 4,
+          "difference_count": 4,
+          "difference_pp": 9.523809523809524
+        }
+      }
+    },
+    "unknown": {
+      "scored": 556,
+      "passes": 9,
+      "misses": {
+        "signed": 239,
+        "pooled": 239,
+        "coarse_signed": 205,
+        "coarse_pooled": 205,
+        "radio": 123,
+        "fixed_radio": 106
+      },
+      "risk_pct": {
+        "signed": 42.985611510791365,
+        "pooled": 42.985611510791365,
+        "coarse_signed": 36.8705035971223,
+        "coarse_pooled": 36.8705035971223,
+        "radio": 22.12230215827338,
+        "fixed_radio": 19.06474820143885
+      },
+      "comparisons": {
+        "signed_minus_pooled": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0,
+          "changed_actions": 0
+        },
+        "signed_minus_radio": {
+          "repaired": 34,
+          "introduced": 150,
+          "difference_count": 116,
+          "difference_pp": 20.863309352517987
+        },
+        "pooled_minus_radio": {
+          "repaired": 34,
+          "introduced": 150,
+          "difference_count": 116,
+          "difference_pp": 20.863309352517987
+        },
+        "signed_minus_coarse_signed": {
+          "repaired": 41,
+          "introduced": 75,
+          "difference_count": 34,
+          "difference_pp": 6.115107913669065,
+          "changed_actions": 222
+        },
+        "pooled_minus_coarse_pooled": {
+          "repaired": 41,
+          "introduced": 75,
+          "difference_count": 34,
+          "difference_pp": 6.115107913669065,
+          "changed_actions": 222
+        },
+        "signed_minus_fixed_radio": {
+          "repaired": 29,
+          "introduced": 162,
+          "difference_count": 133,
+          "difference_pp": 23.92086330935252
+        }
+      }
+    }
+  },
+  "segment4_by_pass": {
+    "12": {
+      "scored": 48,
+      "passes": 1,
+      "misses": {
+        "signed": 13,
+        "pooled": 15,
+        "coarse_signed": 15,
+        "coarse_pooled": 15,
+        "radio": 5,
+        "fixed_radio": 5
+      },
+      "risk_pct": {
+        "signed": 27.083333333333332,
+        "pooled": 31.25,
+        "coarse_signed": 31.25,
+        "coarse_pooled": 31.25,
+        "radio": 10.416666666666666,
+        "fixed_radio": 10.416666666666666
+      },
+      "comparisons": {
+        "signed_minus_pooled": {
+          "repaired": 2,
+          "introduced": 0,
+          "difference_count": -2,
+          "difference_pp": -4.166666666666667,
+          "changed_actions": 13
+        },
+        "signed_minus_radio": {
+          "repaired": 0,
+          "introduced": 8,
+          "difference_count": 8,
+          "difference_pp": 16.666666666666668
+        },
+        "pooled_minus_radio": {
+          "repaired": 0,
+          "introduced": 10,
+          "difference_count": 10,
+          "difference_pp": 20.833333333333332
+        },
+        "signed_minus_coarse_signed": {
+          "repaired": 3,
+          "introduced": 1,
+          "difference_count": -2,
+          "difference_pp": -4.166666666666667,
+          "changed_actions": 31
+        },
+        "pooled_minus_coarse_pooled": {
+          "repaired": 3,
+          "introduced": 3,
+          "difference_count": 0,
+          "difference_pp": 0.0,
+          "changed_actions": 31
+        },
+        "signed_minus_fixed_radio": {
+          "repaired": 0,
+          "introduced": 8,
+          "difference_count": 8,
+          "difference_pp": 16.666666666666668
+        }
+      }
+    },
+    "13": {
+      "scored": 34,
+      "passes": 1,
+      "misses": {
+        "signed": 8,
+        "pooled": 8,
+        "coarse_signed": 14,
+        "coarse_pooled": 14,
+        "radio": 4,
+        "fixed_radio": 4
+      },
+      "risk_pct": {
+        "signed": 23.529411764705884,
+        "pooled": 23.529411764705884,
+        "coarse_signed": 41.1764705882353,
+        "coarse_pooled": 41.1764705882353,
+        "radio": 11.764705882352942,
+        "fixed_radio": 11.764705882352942
+      },
+      "comparisons": {
+        "signed_minus_pooled": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0,
+          "changed_actions": 0
+        },
+        "signed_minus_radio": {
+          "repaired": 0,
+          "introduced": 4,
+          "difference_count": 4,
+          "difference_pp": 11.764705882352942
+        },
+        "pooled_minus_radio": {
+          "repaired": 0,
+          "introduced": 4,
+          "difference_count": 4,
+          "difference_pp": 11.764705882352942
+        },
+        "signed_minus_coarse_signed": {
+          "repaired": 6,
+          "introduced": 0,
+          "difference_count": -6,
+          "difference_pp": -17.647058823529413,
+          "changed_actions": 17
+        },
+        "pooled_minus_coarse_pooled": {
+          "repaired": 6,
+          "introduced": 0,
+          "difference_count": -6,
+          "difference_pp": -17.647058823529413,
+          "changed_actions": 17
+        },
+        "signed_minus_fixed_radio": {
+          "repaired": 0,
+          "introduced": 4,
+          "difference_count": 4,
+          "difference_pp": 11.764705882352942
+        }
+      }
+    },
+    "14": {
+      "scored": 43,
+      "passes": 1,
+      "misses": {
+        "signed": 5,
+        "pooled": 5,
+        "coarse_signed": 10,
+        "coarse_pooled": 10,
+        "radio": 1,
+        "fixed_radio": 1
+      },
+      "risk_pct": {
+        "signed": 11.627906976744185,
+        "pooled": 11.627906976744185,
+        "coarse_signed": 23.25581395348837,
+        "coarse_pooled": 23.25581395348837,
+        "radio": 2.3255813953488373,
+        "fixed_radio": 2.3255813953488373
+      },
+      "comparisons": {
+        "signed_minus_pooled": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0,
+          "changed_actions": 0
+        },
+        "signed_minus_radio": {
+          "repaired": 1,
+          "introduced": 5,
+          "difference_count": 4,
+          "difference_pp": 9.30232558139535
+        },
+        "pooled_minus_radio": {
+          "repaired": 1,
+          "introduced": 5,
+          "difference_count": 4,
+          "difference_pp": 9.30232558139535
+        },
+        "signed_minus_coarse_signed": {
+          "repaired": 10,
+          "introduced": 5,
+          "difference_count": -5,
+          "difference_pp": -11.627906976744185,
+          "changed_actions": 35
+        },
+        "pooled_minus_coarse_pooled": {
+          "repaired": 10,
+          "introduced": 5,
+          "difference_count": -5,
+          "difference_pp": -11.627906976744185,
+          "changed_actions": 35
+        },
+        "signed_minus_fixed_radio": {
+          "repaired": 1,
+          "introduced": 5,
+          "difference_count": 4,
+          "difference_pp": 9.30232558139535
+        }
+      }
+    },
+    "15": {
+      "scored": 41,
+      "passes": 1,
+      "misses": {
+        "signed": 8,
+        "pooled": 8,
+        "coarse_signed": 16,
+        "coarse_pooled": 16,
+        "radio": 0,
+        "fixed_radio": 0
+      },
+      "risk_pct": {
+        "signed": 19.51219512195122,
+        "pooled": 19.51219512195122,
+        "coarse_signed": 39.02439024390244,
+        "coarse_pooled": 39.02439024390244,
+        "radio": 0.0,
+        "fixed_radio": 0.0
+      },
+      "comparisons": {
+        "signed_minus_pooled": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0,
+          "changed_actions": 0
+        },
+        "signed_minus_radio": {
+          "repaired": 0,
+          "introduced": 8,
+          "difference_count": 8,
+          "difference_pp": 19.51219512195122
+        },
+        "pooled_minus_radio": {
+          "repaired": 0,
+          "introduced": 8,
+          "difference_count": 8,
+          "difference_pp": 19.51219512195122
+        },
+        "signed_minus_coarse_signed": {
+          "repaired": 8,
+          "introduced": 0,
+          "difference_count": -8,
+          "difference_pp": -19.51219512195122,
+          "changed_actions": 11
+        },
+        "pooled_minus_coarse_pooled": {
+          "repaired": 8,
+          "introduced": 0,
+          "difference_count": -8,
+          "difference_pp": -19.51219512195122,
+          "changed_actions": 11
+        },
+        "signed_minus_fixed_radio": {
+          "repaired": 0,
+          "introduced": 8,
+          "difference_count": 8,
+          "difference_pp": 19.51219512195122
+        }
+      }
+    },
+    "17": {
+      "scored": 148,
+      "passes": 1,
+      "misses": {
+        "signed": 61,
+        "pooled": 61,
+        "coarse_signed": 73,
+        "coarse_pooled": 73,
+        "radio": 10,
+        "fixed_radio": 10
+      },
+      "risk_pct": {
+        "signed": 41.21621621621622,
+        "pooled": 41.21621621621622,
+        "coarse_signed": 49.32432432432432,
+        "coarse_pooled": 49.32432432432432,
+        "radio": 6.756756756756757,
+        "fixed_radio": 6.756756756756757
+      },
+      "comparisons": {
+        "signed_minus_pooled": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0,
+          "changed_actions": 0
+        },
+        "signed_minus_radio": {
+          "repaired": 2,
+          "introduced": 53,
+          "difference_count": 51,
+          "difference_pp": 34.45945945945946
+        },
+        "pooled_minus_radio": {
+          "repaired": 2,
+          "introduced": 53,
+          "difference_count": 51,
+          "difference_pp": 34.45945945945946
+        },
+        "signed_minus_coarse_signed": {
+          "repaired": 12,
+          "introduced": 0,
+          "difference_count": -12,
+          "difference_pp": -8.108108108108109,
+          "changed_actions": 18
+        },
+        "pooled_minus_coarse_pooled": {
+          "repaired": 12,
+          "introduced": 0,
+          "difference_count": -12,
+          "difference_pp": -8.108108108108109,
+          "changed_actions": 18
+        },
+        "signed_minus_fixed_radio": {
+          "repaired": 2,
+          "introduced": 53,
+          "difference_count": 51,
+          "difference_pp": 34.45945945945946
+        }
+      }
+    },
+    "18": {
+      "scored": 27,
+      "passes": 1,
+      "misses": {
+        "signed": 5,
+        "pooled": 5,
+        "coarse_signed": 7,
+        "coarse_pooled": 7,
+        "radio": 4,
+        "fixed_radio": 4
+      },
+      "risk_pct": {
+        "signed": 18.51851851851852,
+        "pooled": 18.51851851851852,
+        "coarse_signed": 25.925925925925927,
+        "coarse_pooled": 25.925925925925927,
+        "radio": 14.814814814814815,
+        "fixed_radio": 14.814814814814815
+      },
+      "comparisons": {
+        "signed_minus_pooled": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0,
+          "changed_actions": 0
+        },
+        "signed_minus_radio": {
+          "repaired": 0,
+          "introduced": 1,
+          "difference_count": 1,
+          "difference_pp": 3.7037037037037037
+        },
+        "pooled_minus_radio": {
+          "repaired": 0,
+          "introduced": 1,
+          "difference_count": 1,
+          "difference_pp": 3.7037037037037037
+        },
+        "signed_minus_coarse_signed": {
+          "repaired": 3,
+          "introduced": 1,
+          "difference_count": -2,
+          "difference_pp": -7.407407407407407,
+          "changed_actions": 25
+        },
+        "pooled_minus_coarse_pooled": {
+          "repaired": 2,
+          "introduced": 0,
+          "difference_count": -2,
+          "difference_pp": -7.407407407407407,
+          "changed_actions": 6
+        },
+        "signed_minus_fixed_radio": {
+          "repaired": 0,
+          "introduced": 1,
+          "difference_count": 1,
+          "difference_pp": 3.7037037037037037
+        }
+      }
+    },
+    "19": {
+      "scored": 35,
+      "passes": 1,
+      "misses": {
+        "signed": 5,
+        "pooled": 5,
+        "coarse_signed": 3,
+        "coarse_pooled": 3,
+        "radio": 1,
+        "fixed_radio": 1
+      },
+      "risk_pct": {
+        "signed": 14.285714285714286,
+        "pooled": 14.285714285714286,
+        "coarse_signed": 8.571428571428571,
+        "coarse_pooled": 8.571428571428571,
+        "radio": 2.857142857142857,
+        "fixed_radio": 2.857142857142857
+      },
+      "comparisons": {
+        "signed_minus_pooled": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0,
+          "changed_actions": 0
+        },
+        "signed_minus_radio": {
+          "repaired": 0,
+          "introduced": 4,
+          "difference_count": 4,
+          "difference_pp": 11.428571428571429
+        },
+        "pooled_minus_radio": {
+          "repaired": 0,
+          "introduced": 4,
+          "difference_count": 4,
+          "difference_pp": 11.428571428571429
+        },
+        "signed_minus_coarse_signed": {
+          "repaired": 0,
+          "introduced": 2,
+          "difference_count": 2,
+          "difference_pp": 5.714285714285714,
+          "changed_actions": 7
+        },
+        "pooled_minus_coarse_pooled": {
+          "repaired": 0,
+          "introduced": 2,
+          "difference_count": 2,
+          "difference_pp": 5.714285714285714,
+          "changed_actions": 7
+        },
+        "signed_minus_fixed_radio": {
+          "repaired": 0,
+          "introduced": 4,
+          "difference_count": 4,
+          "difference_pp": 11.428571428571429
+        }
+      }
+    },
+    "20": {
+      "scored": 24,
+      "passes": 1,
+      "misses": {
+        "signed": 6,
+        "pooled": 6,
+        "coarse_signed": 6,
+        "coarse_pooled": 8,
+        "radio": 2,
+        "fixed_radio": 2
+      },
+      "risk_pct": {
+        "signed": 25.0,
+        "pooled": 25.0,
+        "coarse_signed": 25.0,
+        "coarse_pooled": 33.333333333333336,
+        "radio": 8.333333333333334,
+        "fixed_radio": 8.333333333333334
+      },
+      "comparisons": {
+        "signed_minus_pooled": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0,
+          "changed_actions": 0
+        },
+        "signed_minus_radio": {
+          "repaired": 0,
+          "introduced": 4,
+          "difference_count": 4,
+          "difference_pp": 16.666666666666668
+        },
+        "pooled_minus_radio": {
+          "repaired": 0,
+          "introduced": 4,
+          "difference_count": 4,
+          "difference_pp": 16.666666666666668
+        },
+        "signed_minus_coarse_signed": {
+          "repaired": 3,
+          "introduced": 3,
+          "difference_count": 0,
+          "difference_pp": 0.0,
+          "changed_actions": 21
+        },
+        "pooled_minus_coarse_pooled": {
+          "repaired": 3,
+          "introduced": 1,
+          "difference_count": -2,
+          "difference_pp": -8.333333333333334,
+          "changed_actions": 6
+        },
+        "signed_minus_fixed_radio": {
+          "repaired": 0,
+          "introduced": 4,
+          "difference_count": 4,
+          "difference_pp": 16.666666666666668
+        }
+      }
+    },
+    "21": {
+      "scored": 36,
+      "passes": 1,
+      "misses": {
+        "signed": 4,
+        "pooled": 5,
+        "coarse_signed": 5,
+        "coarse_pooled": 5,
+        "radio": 2,
+        "fixed_radio": 2
+      },
+      "risk_pct": {
+        "signed": 11.11111111111111,
+        "pooled": 13.88888888888889,
+        "coarse_signed": 13.88888888888889,
+        "coarse_pooled": 13.88888888888889,
+        "radio": 5.555555555555555,
+        "fixed_radio": 5.555555555555555
+      },
+      "comparisons": {
+        "signed_minus_pooled": {
+          "repaired": 2,
+          "introduced": 1,
+          "difference_count": -1,
+          "difference_pp": -2.7777777777777777,
+          "changed_actions": 19
+        },
+        "signed_minus_radio": {
+          "repaired": 2,
+          "introduced": 4,
+          "difference_count": 2,
+          "difference_pp": 5.555555555555555
+        },
+        "pooled_minus_radio": {
+          "repaired": 2,
+          "introduced": 5,
+          "difference_count": 3,
+          "difference_pp": 8.333333333333334
+        },
+        "signed_minus_coarse_signed": {
+          "repaired": 2,
+          "introduced": 1,
+          "difference_count": -1,
+          "difference_pp": -2.7777777777777777,
+          "changed_actions": 21
+        },
+        "pooled_minus_coarse_pooled": {
+          "repaired": 1,
+          "introduced": 1,
+          "difference_count": 0,
+          "difference_pp": 0.0,
+          "changed_actions": 19
+        },
+        "signed_minus_fixed_radio": {
+          "repaired": 2,
+          "introduced": 4,
+          "difference_count": 2,
+          "difference_pp": 5.555555555555555
+        }
+      }
+    },
+    "22": {
+      "scored": 44,
+      "passes": 1,
+      "misses": {
+        "signed": 1,
+        "pooled": 1,
+        "coarse_signed": 9,
+        "coarse_pooled": 9,
+        "radio": 1,
+        "fixed_radio": 1
+      },
+      "risk_pct": {
+        "signed": 2.272727272727273,
+        "pooled": 2.272727272727273,
+        "coarse_signed": 20.454545454545453,
+        "coarse_pooled": 20.454545454545453,
+        "radio": 2.272727272727273,
+        "fixed_radio": 2.272727272727273
+      },
+      "comparisons": {
+        "signed_minus_pooled": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0,
+          "changed_actions": 0
+        },
+        "signed_minus_radio": {
+          "repaired": 1,
+          "introduced": 1,
+          "difference_count": 0,
+          "difference_pp": 0.0
+        },
+        "pooled_minus_radio": {
+          "repaired": 1,
+          "introduced": 1,
+          "difference_count": 0,
+          "difference_pp": 0.0
+        },
+        "signed_minus_coarse_signed": {
+          "repaired": 9,
+          "introduced": 1,
+          "difference_count": -8,
+          "difference_pp": -18.181818181818183,
+          "changed_actions": 38
+        },
+        "pooled_minus_coarse_pooled": {
+          "repaired": 9,
+          "introduced": 1,
+          "difference_count": -8,
+          "difference_pp": -18.181818181818183,
+          "changed_actions": 38
+        },
+        "signed_minus_fixed_radio": {
+          "repaired": 1,
+          "introduced": 1,
+          "difference_count": 0,
+          "difference_pp": 0.0
+        }
+      }
+    },
+    "23": {
+      "scored": 66,
+      "passes": 1,
+      "misses": {
+        "signed": 40,
+        "pooled": 40,
+        "coarse_signed": 22,
+        "coarse_pooled": 22,
+        "radio": 20,
+        "fixed_radio": 12
+      },
+      "risk_pct": {
+        "signed": 60.60606060606061,
+        "pooled": 60.60606060606061,
+        "coarse_signed": 33.333333333333336,
+        "coarse_pooled": 33.333333333333336,
+        "radio": 30.303030303030305,
+        "fixed_radio": 18.181818181818183
+      },
+      "comparisons": {
+        "signed_minus_pooled": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0,
+          "changed_actions": 0
+        },
+        "signed_minus_radio": {
+          "repaired": 1,
+          "introduced": 21,
+          "difference_count": 20,
+          "difference_pp": 30.303030303030305
+        },
+        "pooled_minus_radio": {
+          "repaired": 1,
+          "introduced": 21,
+          "difference_count": 20,
+          "difference_pp": 30.303030303030305
+        },
+        "signed_minus_coarse_signed": {
+          "repaired": 9,
+          "introduced": 27,
+          "difference_count": 18,
+          "difference_pp": 27.272727272727273,
+          "changed_actions": 66
+        },
+        "pooled_minus_coarse_pooled": {
+          "repaired": 9,
+          "introduced": 27,
+          "difference_count": 18,
+          "difference_pp": 27.272727272727273,
+          "changed_actions": 66
+        },
+        "signed_minus_fixed_radio": {
+          "repaired": 1,
+          "introduced": 29,
+          "difference_count": 28,
+          "difference_pp": 42.42424242424242
+        }
+      }
+    },
+    "24": {
+      "scored": 80,
+      "passes": 1,
+      "misses": {
+        "signed": 32,
+        "pooled": 32,
+        "coarse_signed": 29,
+        "coarse_pooled": 29,
+        "radio": 34,
+        "fixed_radio": 33
+      },
+      "risk_pct": {
+        "signed": 40.0,
+        "pooled": 40.0,
+        "coarse_signed": 36.25,
+        "coarse_pooled": 36.25,
+        "radio": 42.5,
+        "fixed_radio": 41.25
+      },
+      "comparisons": {
+        "signed_minus_pooled": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0,
+          "changed_actions": 0
+        },
+        "signed_minus_radio": {
+          "repaired": 17,
+          "introduced": 15,
+          "difference_count": -2,
+          "difference_pp": -2.5
+        },
+        "pooled_minus_radio": {
+          "repaired": 17,
+          "introduced": 15,
+          "difference_count": -2,
+          "difference_pp": -2.5
+        },
+        "signed_minus_coarse_signed": {
+          "repaired": 0,
+          "introduced": 3,
+          "difference_count": 3,
+          "difference_pp": 3.75,
+          "changed_actions": 13
+        },
+        "pooled_minus_coarse_pooled": {
+          "repaired": 0,
+          "introduced": 3,
+          "difference_count": 3,
+          "difference_pp": 3.75,
+          "changed_actions": 13
+        },
+        "signed_minus_fixed_radio": {
+          "repaired": 11,
+          "introduced": 10,
+          "difference_count": -1,
+          "difference_pp": -1.25
+        }
+      }
+    },
+    "25": {
+      "scored": 73,
+      "passes": 1,
+      "misses": {
+        "signed": 44,
+        "pooled": 44,
+        "coarse_signed": 15,
+        "coarse_pooled": 15,
+        "radio": 17,
+        "fixed_radio": 9
+      },
+      "risk_pct": {
+        "signed": 60.273972602739725,
+        "pooled": 60.273972602739725,
+        "coarse_signed": 20.54794520547945,
+        "coarse_pooled": 20.54794520547945,
+        "radio": 23.28767123287671,
+        "fixed_radio": 12.32876712328767
+      },
+      "comparisons": {
+        "signed_minus_pooled": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0,
+          "changed_actions": 0
+        },
+        "signed_minus_radio": {
+          "repaired": 1,
+          "introduced": 28,
+          "difference_count": 27,
+          "difference_pp": 36.986301369863014
+        },
+        "pooled_minus_radio": {
+          "repaired": 1,
+          "introduced": 28,
+          "difference_count": 27,
+          "difference_pp": 36.986301369863014
+        },
+        "signed_minus_coarse_signed": {
+          "repaired": 6,
+          "introduced": 35,
+          "difference_count": 29,
+          "difference_pp": 39.726027397260275,
+          "changed_actions": 73
+        },
+        "pooled_minus_coarse_pooled": {
+          "repaired": 6,
+          "introduced": 35,
+          "difference_count": 29,
+          "difference_pp": 39.726027397260275,
+          "changed_actions": 73
+        },
+        "signed_minus_fixed_radio": {
+          "repaired": 2,
+          "introduced": 37,
+          "difference_count": 35,
+          "difference_pp": 47.945205479452056
+        }
+      }
+    },
+    "26": {
+      "scored": 85,
+      "passes": 1,
+      "misses": {
+        "signed": 41,
+        "pooled": 41,
+        "coarse_signed": 31,
+        "coarse_pooled": 31,
+        "radio": 35,
+        "fixed_radio": 35
+      },
+      "risk_pct": {
+        "signed": 48.23529411764706,
+        "pooled": 48.23529411764706,
+        "coarse_signed": 36.470588235294116,
+        "coarse_pooled": 36.470588235294116,
+        "radio": 41.1764705882353,
+        "fixed_radio": 41.1764705882353
+      },
+      "comparisons": {
+        "signed_minus_pooled": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0,
+          "changed_actions": 0
+        },
+        "signed_minus_radio": {
+          "repaired": 11,
+          "introduced": 17,
+          "difference_count": 6,
+          "difference_pp": 7.0588235294117645
+        },
+        "pooled_minus_radio": {
+          "repaired": 11,
+          "introduced": 17,
+          "difference_count": 6,
+          "difference_pp": 7.0588235294117645
+        },
+        "signed_minus_coarse_signed": {
+          "repaired": 0,
+          "introduced": 10,
+          "difference_count": 10,
+          "difference_pp": 11.764705882352942,
+          "changed_actions": 24
+        },
+        "pooled_minus_coarse_pooled": {
+          "repaired": 0,
+          "introduced": 10,
+          "difference_count": 10,
+          "difference_pp": 11.764705882352942,
+          "changed_actions": 24
+        },
+        "signed_minus_fixed_radio": {
+          "repaired": 11,
+          "introduced": 17,
+          "difference_count": 6,
+          "difference_pp": 7.0588235294117645
+        }
+      }
+    },
+    "27": {
+      "scored": 22,
+      "passes": 1,
+      "misses": {
+        "signed": 7,
+        "pooled": 7,
+        "coarse_signed": 6,
+        "coarse_pooled": 6,
+        "radio": 4,
+        "fixed_radio": 4
+      },
+      "risk_pct": {
+        "signed": 31.818181818181817,
+        "pooled": 31.818181818181817,
+        "coarse_signed": 27.272727272727273,
+        "coarse_pooled": 27.272727272727273,
+        "radio": 18.181818181818183,
+        "fixed_radio": 18.181818181818183
+      },
+      "comparisons": {
+        "signed_minus_pooled": {
+          "repaired": 0,
+          "introduced": 0,
+          "difference_count": 0,
+          "difference_pp": 0.0,
+          "changed_actions": 0
+        },
+        "signed_minus_radio": {
+          "repaired": 0,
+          "introduced": 3,
+          "difference_count": 3,
+          "difference_pp": 13.636363636363637
+        },
+        "pooled_minus_radio": {
+          "repaired": 0,
+          "introduced": 3,
+          "difference_count": 3,
+          "difference_pp": 13.636363636363637
+        },
+        "signed_minus_coarse_signed": {
+          "repaired": 1,
+          "introduced": 2,
+          "difference_count": 1,
+          "difference_pp": 4.545454545454546,
+          "changed_actions": 4
+        },
+        "pooled_minus_coarse_pooled": {
+          "repaired": 1,
+          "introduced": 2,
+          "difference_count": 1,
+          "difference_pp": 4.545454545454546,
+          "changed_actions": 4
+        },
+        "signed_minus_fixed_radio": {
+          "repaired": 0,
+          "introduced": 3,
+          "difference_count": 3,
+          "difference_pp": 13.636363636363637
+        }
+      }
+    }
+  },
+  "segment4_leave_one_pass_out": {
+    "12": {
+      "scored": 758,
+      "signed_minus_pooled": -0.13192612137203166,
+      "signed_minus_radio": 17.41424802110818
+    },
+    "13": {
+      "scored": 772,
+      "signed_minus_pooled": -0.38860103626943004,
+      "signed_minus_radio": 17.616580310880828
+    },
+    "14": {
+      "scored": 763,
+      "signed_minus_pooled": -0.3931847968545216,
+      "signed_minus_radio": 17.82437745740498
+    },
+    "15": {
+      "scored": 765,
+      "signed_minus_pooled": -0.39215686274509803,
+      "signed_minus_radio": 17.254901960784313
+    },
+    "17": {
+      "scored": 658,
+      "signed_minus_pooled": -0.45592705167173253,
+      "signed_minus_radio": 13.525835866261398
+    },
+    "18": {
+      "scored": 779,
+      "signed_minus_pooled": -0.3851091142490372,
+      "signed_minus_radio": 17.84338896020539
+    },
+    "19": {
+      "scored": 771,
+      "signed_minus_pooled": -0.38910505836575876,
+      "signed_minus_radio": 17.639429312581065
+    },
+    "20": {
+      "scored": 782,
+      "signed_minus_pooled": -0.3836317135549872,
+      "signed_minus_radio": 17.391304347826086
+    },
+    "21": {
+      "scored": 770,
+      "signed_minus_pooled": -0.2597402597402597,
+      "signed_minus_radio": 17.92207792207792
+    },
+    "22": {
+      "scored": 762,
+      "signed_minus_pooled": -0.3937007874015748,
+      "signed_minus_radio": 18.37270341207349
+    },
+    "23": {
+      "scored": 740,
+      "signed_minus_pooled": -0.40540540540540543,
+      "signed_minus_radio": 16.216216216216218
+    },
+    "24": {
+      "scored": 726,
+      "signed_minus_pooled": -0.4132231404958678,
+      "signed_minus_radio": 19.55922865013774
+    },
+    "25": {
+      "scored": 733,
+      "signed_minus_pooled": -0.4092769440654843,
+      "signed_minus_radio": 15.416098226466575
+    },
+    "26": {
+      "scored": 721,
+      "signed_minus_pooled": -0.4160887656033287,
+      "signed_minus_radio": 18.58529819694868
+    },
+    "27": {
+      "scored": 784,
+      "signed_minus_pooled": -0.3826530612244898,
+      "signed_minus_radio": 17.474489795918366
+    }
+  },
+  "segment4_bootstrap": {
+    "signed_minus_pooled": {
+      "estimate_pp": -0.37220843672456577,
+      "low_pp": -9.102788452014192,
+      "high_pp": 8.358371578565063
+    },
+    "signed_minus_radio": {
+      "estimate_pp": 17.3697270471464,
+      "low_pp": 8.639147031856776,
+      "high_pp": 26.10030706243603
+    },
+    "positive_pass_ids": [
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "decisions": {
+      "beats_pooled": false,
+      "matches_radio": false
+    }
+  },
+  "audit": {
+    "protocol_sha256": "576ab3f1c7b07ef44f23b46f3c6cce78ef9a7adf3a680bac409b9ef41fc6dab8",
+    "parent_freeze_sha256": "dc9a9983a8150ee899995679c56a53dd5c0ef604f75d4c085ef143a12c44ab08",
+    "complete_ids_sha256": "8f57ad33384ea960c5b009fe8d1fa75b95d25ed235092ef0351492173a610985",
+    "complete_power_sha256": "5552b7a13d07e078f7a59e7f95d4b1ad3a9acb74a060a1f71c5b3bf292d8d2db",
+    "rf_paths_opened": 3329,
+    "warmup": {
+      "gps_eligible": 1249,
+      "complete": 1238
+    },
+    "validation_gps_eligible": 2080,
+    "validation_complete": 2053,
+    "fixed_radio_pair": [
+      23,
+      39
+    ],
+    "source_sha256": {
+      "run.py": "46b35bbaaeb342cbcf8a968ff146473b00e4ae2a699b6a3cc959bf86cdb57c9a",
+      "summarize.py": "fe98beaf584450c7476b9b9dcf496242a7d4ee6291ae927cdf84a06d510de070"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+# The frozen protocols check the original bytes of scripts, policies and actions.
+baselines/** -text
+experiments/location_crossover/** -text
+*.png binary
+/.gitignore text eol=lf
+/.gitattributes text eol=lf
+/README.md text eol=lf
+/requirements.txt text eol=lf

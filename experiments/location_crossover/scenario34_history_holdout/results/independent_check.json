@@ -1,0 +1,22 @@
+{
+  "scope": "Independent scalar implementation reconstructed the native challenge/GPS timestamp joins and training RF matrices. Fit all development quartiles and history stumps, then locked GPS-only predictions before the primary freeze. Opened new holdout powers only after receiving the primary commitment. Scored the same targets using scalar dB loss. Checked conditionally simultaneous bounds and all ordered six-pass resamples independently.",
+  "checked_sha256": {
+    "actions.csv": "d4e7547cce6e4b47fd115b89223d3986196362592fa4d158f9014ecb30895e81",
+    "freeze.json": "780a6f83bb1239a504708eb4a7b89b78ecb04a6b62f4b71317846067c10c371e",
+    "score/outcomes.csv": "4c3a6cec63f47df74d6d3285d13448ca44ffc8d3804507bda86b95c10836b620",
+    "score/summary.json": "1b55b389eb49618ba9caa73b9beb311c529c20874d19956f70161daf16429dc9"
+  },
+  "matched_eligible_predictions": 268,
+  "matched_scored_targets": 267,
+  "matched_bin_rules": 4,
+  "max_cut_discrepancy_road_coordinate": 0.0,
+  "max_history_threshold_discrepancy_m": 0,
+  "max_feature_discrepancy_m": 0,
+  "max_simultaneous_bound_or_estimate_discrepancy_pp": 0,
+  "misses": {
+    "frozen": 83,
+    "history": 61,
+    "original": 92,
+    "radio": 44
+  }
+}

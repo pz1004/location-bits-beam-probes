@@ -1,0 +1,16 @@
+{
+  "train": 33,
+  "test": 32,
+  "study": "Reverse the direction of the completed 32 to 33 transfer. The forward result was known, and Scenario 32 was its training recording. No reverse policies or reverse scores existed at registration.",
+  "inherit": "Reuse the forward code and rules for five-slot challenge windows, strictly earlier measured GPS fixes, original local beam command indices, the common complete-sweep cohort, the 3 dB failure threshold, both two-bit policies, and the exhaustive fixed radio pair. Exchange the training and target recordings in all fitting, action selection, and scoring steps. No target-specific calibration, segment fitting or beam remapping.",
+  "forward_protocol_sha256": "8ecf094978c009d492e5b05ddf4242884f7f2f8d14500cfa2e1b00c12a7a217a",
+  "forward_freeze_sha256": "1e6f959fb75f1f4cb30cbdbaf22e2d4b2cd55fbb570b4a5709b2a50720cabf8b",
+  "clock_audit_sha256": "aa974275815eb637e059c4382962e6fe5a3efedd0756d001119e92c920d4f101",
+  "index_check_sha256": "98a20185bd71e8f1b70239b39ac3e0e2d5d12eb2bd39d87aceac31e51967db1b",
+  "cohort_sweep_sha256_float64_le": {
+    "33": "b2c9041c31980f8ca93bf59f666f8d575660a75827ff270739ec3e60f91e79f4",
+    "32": "62ba67ad6e63b2079141763986cb5422b5b52edf3f5ea4b492736e68b767d37f"
+  },
+  "freeze": "Fit the signed road projection, cuts, assigned beams, and fixed distinct two-beam pair on Scenario 33 only. Commit fitted parameters and exact actions for every GPS-eligible Scenario 32 target before opening its sweeps for reverse scoring. Verify freeze SHA-256, input hashes, and the action file before scoring.",
+  "inference": "One simultaneous two-sided 95% confidence family for the two frame-weighted reverse failure-rate differences. Resample whole Scenario 32 passes together 100000 times with seed 20261121 + 32. Use the forward maximum absolute centered deviation procedure. Learned beats equal-frequency when the upper bound of learned minus equal is strictly below 0. Learned matches radio when the upper bound of learned minus radio is at most 0. Both are measured in percentage points. Interpret the intervals conditional on these policies and exchangeability of passes in this target recording."
+}

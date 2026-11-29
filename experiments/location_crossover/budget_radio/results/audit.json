@@ -1,0 +1,25 @@
+{
+ "analysis_protocol_sha256": "d7d400c6a69b919b40718181492357f44e4cb7cc53c1f14eeb7ba033b3145ea0",
+ "input_digests_verified": {
+  "protocol.json": "18cc91eaa3e913eaddef7d9992e12149ff8ab53ddbd30276e4423bceb5ae9253",
+  "results/policies.json": "36cba58ed13723bc4a8ec74be6a84487f13f79cd7166dae88211fc6e69979d21",
+  "results/pass_misses.csv": "c9ac6ebc85190f4dcb0c1a58e2a41cd114e947f5764c4a99866f99d42ae544ad",
+  "radio_selection/results/freeze.json": "295b54a5b196f06b629186396a480aa0ceabbf8ab2be56e89637f998b0ef2471",
+  "radio_selection/results/score/sweeps.csv": "57d532c2cb5aba82ec3fe88e8dde8c9fa65000ed0daabd04d9ca11dcb7e4c6ca",
+  "acquisition_tracking/results/freeze.json": "787c3208078d0834335345b8eff0d0d323e4e9e6adfa76dc059b3413bd47dadc",
+  "acquisition_tracking/results/score/tracker_sweeps.csv": "dcc6e535f238eac4fd172ef978433d574661adf090958d1a5a45807bfb848242",
+  "scenario34_results/freeze.json": "dc9a9983a8150ee899995679c56a53dd5c0ef604f75d4c085ef143a12c44ab08",
+  "scenario34_results/actions.csv": "10f3183051056b6083b109d352a75e513116dd83eee7a069800028809ab965ba"
+ },
+ "reconciled_sweeps_2_to_8": 3349,
+ "reconciled_passes_2_to_8": 88,
+ "scenario34_budget_inference": false,
+ "result_digests": {
+  "contrasts.csv": "c7478887a21e2ee8f22a1dbf746fb5197ede2f6e598a580834e9ebc44754d4f8",
+  "crossovers.csv": "b33a4d3fe5ebd9a97818ef68c9bab529d735be03dd513ef93af72f03577a37ef",
+  "passes.csv": "5288f21c55bfb68c7a410ae2c8fd101862ddd863bfa2fb55adb596e955f8dbb8",
+  "phases.csv": "d1697cc129f83e2f705d335d9b41e8f4e75ea682b9f3f546fd4401713a64f93c",
+  "scenario2_exact_bootstrap.json": "ab3ea9ba3082437ad61536dbee9ff5b20eba6c3df646ff4563f00fd1abddf37a",
+  "sweeps.csv": "4f4af3632e5b284054d23619e3a8a405b4320e591f16d01b1fd0c1015b4a9932"
+ }
+}

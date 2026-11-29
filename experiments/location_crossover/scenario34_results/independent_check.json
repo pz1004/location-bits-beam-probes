@@ -1,0 +1,24 @@
+{
+  "scope": "Post-score verification from committed actions and saved target-level powers. Independent scalar dB loss calculation and simultaneous interval reconstruction.",
+  "input_sha256": {
+    "actions.csv": "10f3183051056b6083b109d352a75e513116dd83eee7a069800028809ab965ba",
+    "score/target_outcomes.csv": "3b59bb997b1fcf0255334ba9ae18cffad7f589e34700fd5c1000927815a88b2c",
+    "score/results.json": "16920e4fad2204aa4941c7bb8c903bc865c5a0553b24be36cddbfa4bb59d1315"
+  },
+  "scored_targets": 810,
+  "case_order": [
+    "learned",
+    "equal_frequency",
+    "radio_pair"
+  ],
+  "verified_misses": [
+    162,
+    168,
+    75
+  ],
+  "nominal_and_conservative_endpoints_agree_within_pp": 1e-10,
+  "bootstrap_half_width_pp": {
+    "registered_100000_draws": 7.005062616573408,
+    "enumerated_6435_count_vectors_weighted_by_ordered_draws": 7.010295494050006
+  }
+}

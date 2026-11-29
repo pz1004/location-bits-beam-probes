@@ -1,0 +1,674 @@
+{
+  "32": {
+    "station_lat_lon": [
+      33.42386618464504,
+      -111.9351729254041
+    ],
+    "station_file_sha256": "23cc887c63bfb7089a6e6ba0b0d9e5c93acf95953ce0d8bc2960854dd51ec3b6",
+    "native_manifest_sha256": "955e124d1c18a0f1e48c4e87a218a9dd93d23132ef74f10738bd890528a54ecf",
+    "challenge_manifest_sha256": "3201fc170831bf7c35bd411c74be53a5025f492f19fe05d07331429062e6823c",
+    "utc_first_last": [
+      "01:22:30-405771",
+      "01:51:17-107762"
+    ],
+    "passes": 15,
+    "passes_with_unknown_segment4": 7,
+    "passes_with_active_bin2": 0,
+    "passes_with_disagreements": 0,
+    "totals": {
+      "native_rows": 3235,
+      "challenge_windows": 3115,
+      "earlier_gps_windows": 3076,
+      "unknown_segment4": 130,
+      "unknown_fine_bin2": 0,
+      "active_bin2": 0,
+      "history_control_disagreements": 0
+    },
+    "active_along_m_min_max": [],
+    "by_pass": {
+      "1": {
+        "native_rows": 144,
+        "challenge_windows": 136,
+        "earlier_gps_windows": 135,
+        "unknown_segment4": 18,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "2": {
+        "native_rows": 160,
+        "challenge_windows": 152,
+        "earlier_gps_windows": 151,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "3": {
+        "native_rows": 104,
+        "challenge_windows": 96,
+        "earlier_gps_windows": 95,
+        "unknown_segment4": 11,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "4": {
+        "native_rows": 109,
+        "challenge_windows": 101,
+        "earlier_gps_windows": 98,
+        "unknown_segment4": 13,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "5": {
+        "native_rows": 405,
+        "challenge_windows": 397,
+        "earlier_gps_windows": 395,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "6": {
+        "native_rows": 197,
+        "challenge_windows": 189,
+        "earlier_gps_windows": 188,
+        "unknown_segment4": 15,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "7": {
+        "native_rows": 136,
+        "challenge_windows": 128,
+        "earlier_gps_windows": 126,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "8": {
+        "native_rows": 313,
+        "challenge_windows": 305,
+        "earlier_gps_windows": 299,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "10": {
+        "native_rows": 345,
+        "challenge_windows": 337,
+        "earlier_gps_windows": 334,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "11": {
+        "native_rows": 123,
+        "challenge_windows": 115,
+        "earlier_gps_windows": 115,
+        "unknown_segment4": 6,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "12": {
+        "native_rows": 258,
+        "challenge_windows": 250,
+        "earlier_gps_windows": 245,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "13": {
+        "native_rows": 122,
+        "challenge_windows": 114,
+        "earlier_gps_windows": 113,
+        "unknown_segment4": 20,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "14": {
+        "native_rows": 376,
+        "challenge_windows": 368,
+        "earlier_gps_windows": 358,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "16": {
+        "native_rows": 184,
+        "challenge_windows": 176,
+        "earlier_gps_windows": 174,
+        "unknown_segment4": 47,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "17": {
+        "native_rows": 259,
+        "challenge_windows": 251,
+        "earlier_gps_windows": 250,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      }
+    },
+    "station_distance_from_34_m": 68.09903477833106
+  },
+  "33": {
+    "station_lat_lon": [
+      33.42388445949631,
+      -111.93511991390396
+    ],
+    "station_file_sha256": "01b66d41244c9c0fa3347c86398e96f1b88f3848fba7e6c77995033fba946a86",
+    "native_manifest_sha256": "855c0753ddac43ea06426735075ace8318ececdc1ae9d1369dfdbf19cdabf1d3",
+    "challenge_manifest_sha256": "3201fc170831bf7c35bd411c74be53a5025f492f19fe05d07331429062e6823c",
+    "utc_first_last": [
+      "04:09:06-325991",
+      "04:45:07-438602"
+    ],
+    "passes": 18,
+    "passes_with_unknown_segment4": 10,
+    "passes_with_active_bin2": 1,
+    "passes_with_disagreements": 0,
+    "totals": {
+      "native_rows": 3981,
+      "challenge_windows": 3837,
+      "earlier_gps_windows": 3809,
+      "unknown_segment4": 391,
+      "unknown_fine_bin2": 16,
+      "active_bin2": 10,
+      "history_control_disagreements": 0
+    },
+    "active_along_m_min_max": [
+      -0.06910567594710024,
+      -0.05125788200946308
+    ],
+    "by_pass": {
+      "1": {
+        "native_rows": 296,
+        "challenge_windows": 288,
+        "earlier_gps_windows": 285,
+        "unknown_segment4": 83,
+        "unknown_fine_bin2": 16,
+        "active_bin2": 10,
+        "history_control_disagreements": 0
+      },
+      "2": {
+        "native_rows": 168,
+        "challenge_windows": 160,
+        "earlier_gps_windows": 159,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "3": {
+        "native_rows": 119,
+        "challenge_windows": 111,
+        "earlier_gps_windows": 109,
+        "unknown_segment4": 1,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "4": {
+        "native_rows": 399,
+        "challenge_windows": 391,
+        "earlier_gps_windows": 385,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "5": {
+        "native_rows": 173,
+        "challenge_windows": 165,
+        "earlier_gps_windows": 163,
+        "unknown_segment4": 52,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "7": {
+        "native_rows": 173,
+        "challenge_windows": 165,
+        "earlier_gps_windows": 160,
+        "unknown_segment4": 28,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "8": {
+        "native_rows": 199,
+        "challenge_windows": 191,
+        "earlier_gps_windows": 190,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "10": {
+        "native_rows": 188,
+        "challenge_windows": 180,
+        "earlier_gps_windows": 179,
+        "unknown_segment4": 75,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "11": {
+        "native_rows": 345,
+        "challenge_windows": 337,
+        "earlier_gps_windows": 336,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "12": {
+        "native_rows": 154,
+        "challenge_windows": 146,
+        "earlier_gps_windows": 144,
+        "unknown_segment4": 29,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "13": {
+        "native_rows": 191,
+        "challenge_windows": 183,
+        "earlier_gps_windows": 183,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "14": {
+        "native_rows": 140,
+        "challenge_windows": 132,
+        "earlier_gps_windows": 132,
+        "unknown_segment4": 24,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "16": {
+        "native_rows": 260,
+        "challenge_windows": 252,
+        "earlier_gps_windows": 252,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "17": {
+        "native_rows": 157,
+        "challenge_windows": 149,
+        "earlier_gps_windows": 149,
+        "unknown_segment4": 34,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "18": {
+        "native_rows": 258,
+        "challenge_windows": 250,
+        "earlier_gps_windows": 250,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "19": {
+        "native_rows": 296,
+        "challenge_windows": 288,
+        "earlier_gps_windows": 287,
+        "unknown_segment4": 27,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "20": {
+        "native_rows": 302,
+        "challenge_windows": 294,
+        "earlier_gps_windows": 293,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "21": {
+        "native_rows": 163,
+        "challenge_windows": 155,
+        "earlier_gps_windows": 153,
+        "unknown_segment4": 38,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      }
+    },
+    "station_distance_from_34_m": 65.90795690844908
+  },
+  "34": {
+    "station_lat_lon": [
+      33.42447869305911,
+      -111.9351220646745
+    ],
+    "station_file_sha256": "86ac13013f35106c888cd0971ed30bb9021dab16954a1e785aeb21d9643860c5",
+    "native_manifest_sha256": "1c36c47de4042413d3bad9c2dc6b395519b4b912e30c4ddd69d5bbd6a93dd993",
+    "challenge_manifest_sha256": "3201fc170831bf7c35bd411c74be53a5025f492f19fe05d07331429062e6823c",
+    "utc_first_last": [
+      "06:36:42-766040",
+      "07:27:01-456014"
+    ],
+    "passes": 31,
+    "passes_with_unknown_segment4": 19,
+    "passes_with_active_bin2": 13,
+    "passes_with_disagreements": 8,
+    "totals": {
+      "native_rows": 4439,
+      "challenge_windows": 4191,
+      "earlier_gps_windows": 4143,
+      "unknown_segment4": 1169,
+      "unknown_fine_bin2": 391,
+      "active_bin2": 346,
+      "history_control_disagreements": 95
+    },
+    "active_along_m_min_max": [
+      -2.0942397063786666,
+      1.222796343749778
+    ],
+    "by_pass": {
+      "2": {
+        "native_rows": 205,
+        "challenge_windows": 197,
+        "earlier_gps_windows": 196,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "3": {
+        "native_rows": 153,
+        "challenge_windows": 145,
+        "earlier_gps_windows": 144,
+        "unknown_segment4": 69,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "4": {
+        "native_rows": 158,
+        "challenge_windows": 150,
+        "earlier_gps_windows": 147,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "5": {
+        "native_rows": 260,
+        "challenge_windows": 252,
+        "earlier_gps_windows": 248,
+        "unknown_segment4": 150,
+        "unknown_fine_bin2": 17,
+        "active_bin2": 17,
+        "history_control_disagreements": 11
+      },
+      "7": {
+        "native_rows": 184,
+        "challenge_windows": 176,
+        "earlier_gps_windows": 175,
+        "unknown_segment4": 95,
+        "unknown_fine_bin2": 14,
+        "active_bin2": 9,
+        "history_control_disagreements": 3
+      },
+      "8": {
+        "native_rows": 149,
+        "challenge_windows": 141,
+        "earlier_gps_windows": 140,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "9": {
+        "native_rows": 101,
+        "challenge_windows": 93,
+        "earlier_gps_windows": 93,
+        "unknown_segment4": 21,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "10": {
+        "native_rows": 117,
+        "challenge_windows": 109,
+        "earlier_gps_windows": 106,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "12": {
+        "native_rows": 267,
+        "challenge_windows": 259,
+        "earlier_gps_windows": 252,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "13": {
+        "native_rows": 130,
+        "challenge_windows": 122,
+        "earlier_gps_windows": 121,
+        "unknown_segment4": 36,
+        "unknown_fine_bin2": 12,
+        "active_bin2": 6,
+        "history_control_disagreements": 0
+      },
+      "14": {
+        "native_rows": 166,
+        "challenge_windows": 158,
+        "earlier_gps_windows": 157,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "15": {
+        "native_rows": 131,
+        "challenge_windows": 123,
+        "earlier_gps_windows": 123,
+        "unknown_segment4": 41,
+        "unknown_fine_bin2": 23,
+        "active_bin2": 18,
+        "history_control_disagreements": 0
+      },
+      "17": {
+        "native_rows": 374,
+        "challenge_windows": 366,
+        "earlier_gps_windows": 361,
+        "unknown_segment4": 152,
+        "unknown_fine_bin2": 124,
+        "active_bin2": 116,
+        "history_control_disagreements": 0
+      },
+      "18": {
+        "native_rows": 128,
+        "challenge_windows": 120,
+        "earlier_gps_windows": 117,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "19": {
+        "native_rows": 98,
+        "challenge_windows": 90,
+        "earlier_gps_windows": 87,
+        "unknown_segment4": 14,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "20": {
+        "native_rows": 126,
+        "challenge_windows": 118,
+        "earlier_gps_windows": 116,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "21": {
+        "native_rows": 96,
+        "challenge_windows": 88,
+        "earlier_gps_windows": 88,
+        "unknown_segment4": 15,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "22": {
+        "native_rows": 213,
+        "challenge_windows": 205,
+        "earlier_gps_windows": 201,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "23": {
+        "native_rows": 83,
+        "challenge_windows": 75,
+        "earlier_gps_windows": 74,
+        "unknown_segment4": 66,
+        "unknown_fine_bin2": 48,
+        "active_bin2": 43,
+        "history_control_disagreements": 11
+      },
+      "24": {
+        "native_rows": 90,
+        "challenge_windows": 82,
+        "earlier_gps_windows": 82,
+        "unknown_segment4": 82,
+        "unknown_fine_bin2": 9,
+        "active_bin2": 9,
+        "history_control_disagreements": 9
+      },
+      "25": {
+        "native_rows": 84,
+        "challenge_windows": 76,
+        "earlier_gps_windows": 75,
+        "unknown_segment4": 75,
+        "unknown_fine_bin2": 24,
+        "active_bin2": 24,
+        "history_control_disagreements": 19
+      },
+      "26": {
+        "native_rows": 158,
+        "challenge_windows": 150,
+        "earlier_gps_windows": 149,
+        "unknown_segment4": 85,
+        "unknown_fine_bin2": 14,
+        "active_bin2": 14,
+        "history_control_disagreements": 10
+      },
+      "27": {
+        "native_rows": 85,
+        "challenge_windows": 77,
+        "earlier_gps_windows": 77,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "28": {
+        "native_rows": 77,
+        "challenge_windows": 69,
+        "earlier_gps_windows": 67,
+        "unknown_segment4": 11,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "29": {
+        "native_rows": 147,
+        "challenge_windows": 139,
+        "earlier_gps_windows": 139,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "30": {
+        "native_rows": 102,
+        "challenge_windows": 94,
+        "earlier_gps_windows": 94,
+        "unknown_segment4": 94,
+        "unknown_fine_bin2": 12,
+        "active_bin2": 12,
+        "history_control_disagreements": 12
+      },
+      "31": {
+        "native_rows": 140,
+        "challenge_windows": 132,
+        "earlier_gps_windows": 130,
+        "unknown_segment4": 57,
+        "unknown_fine_bin2": 41,
+        "active_bin2": 37,
+        "history_control_disagreements": 0
+      },
+      "32": {
+        "native_rows": 78,
+        "challenge_windows": 70,
+        "earlier_gps_windows": 70,
+        "unknown_segment4": 56,
+        "unknown_fine_bin2": 36,
+        "active_bin2": 30,
+        "history_control_disagreements": 20
+      },
+      "33": {
+        "native_rows": 79,
+        "challenge_windows": 71,
+        "earlier_gps_windows": 70,
+        "unknown_segment4": 12,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "34": {
+        "native_rows": 147,
+        "challenge_windows": 139,
+        "earlier_gps_windows": 139,
+        "unknown_segment4": 0,
+        "unknown_fine_bin2": 0,
+        "active_bin2": 0,
+        "history_control_disagreements": 0
+      },
+      "35": {
+        "native_rows": 113,
+        "challenge_windows": 105,
+        "earlier_gps_windows": 105,
+        "unknown_segment4": 38,
+        "unknown_fine_bin2": 17,
+        "active_bin2": 11,
+        "history_control_disagreements": 0
+      }
+    },
+    "station_distance_from_34_m": 0.0
+  }
+}

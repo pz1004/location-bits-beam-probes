@@ -1,0 +1,61 @@
+{
+  "stage": "score",
+  "sha256_uncompressed_csv": "24048fd900fb5fe150289282da01658adf5870588ed11fdf884b5bdcd4a0b23e",
+  "source": "https://api.kaggle.com/v1/datasets/download/shaimaahassanen/bf-radar/all_data_wPWR.csv",
+  "same_window_path_joins": 4191,
+  "power_files_in_allowlist": 814,
+  "already_present_and_byte_identical": 0,
+  "aggregate_path_and_native_file_hash_sha256": "31e82cfe7ec429c4c5015bf9cbaaead27132c853fb96280a5a20bfb6b8c48319",
+  "freeze_sha256": "dc9a9983a8150ee899995679c56a53dd5c0ef604f75d4c085ef143a12c44ab08",
+  "byte_identical_to_individually_downloaded_native_member": [
+    {
+      "pass_id": 28,
+      "target_id": 4233,
+      "path": "unit1/mmWave_data/mmWave_power_4233.txt",
+      "sha256": "09224c080d127c97360b79b4a1dea3eec03b54ca56cf087c63163352a687f247"
+    },
+    {
+      "pass_id": 29,
+      "target_id": 4310,
+      "path": "unit1/mmWave_data/mmWave_power_4310.txt",
+      "sha256": "9f91349254569a8b8326461d9833edbbf678727d231e27e1e1028888a64295cc"
+    },
+    {
+      "pass_id": 30,
+      "target_id": 4457,
+      "path": "unit1/mmWave_data/mmWave_power_4457.txt",
+      "sha256": "10f4fc1d4fab7d9bc019e50e4fd06f1af9440664671a3fa8e98d69bdc99f9b4a"
+    },
+    {
+      "pass_id": 31,
+      "target_id": 4559,
+      "path": "unit1/mmWave_data/mmWave_power_4559.txt",
+      "sha256": "dd0fcf0684d30db8b0a789f8cb6927bfd64f537d3c5a278016f57e004027d15b"
+    },
+    {
+      "pass_id": 32,
+      "target_id": 4699,
+      "path": "unit1/mmWave_data/mmWave_power_4699.txt",
+      "sha256": "3023195196825fea0283a71835f9c1495e13faab4ae439e07552e340f4d323fe"
+    },
+    {
+      "pass_id": 33,
+      "target_id": 4777,
+      "path": "unit1/mmWave_data/mmWave_power_4777.txt",
+      "sha256": "00e7a0541f4935c750d99676992fe9020eb8e711addef867adb1d70af633d5e5"
+    },
+    {
+      "pass_id": 34,
+      "target_id": 4856,
+      "path": "unit1/mmWave_data/mmWave_power_4856.txt",
+      "sha256": "9fd3abfa781b3c7746bd71a729e504f4006784eddc86760b88d4f39770042396"
+    },
+    {
+      "pass_id": 35,
+      "target_id": 5003,
+      "path": "unit1/mmWave_data/mmWave_power_5003.txt",
+      "sha256": "d19cb55c6801969aaf1efe75950f0b03a5ee2e8228c3ce381dcb9e1493acda5e"
+    }
+  ],
+  "verification_rule": "After freeze, verify via Kaggle individual full-scenario native members the earliest committed GPS-eligible target per held-out pass, in native target ID order. Check complete bytes after native object length and Google Storage MD5 verification."
+}

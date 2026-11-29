@@ -1,0 +1,55 @@
+{
+ "scenario": 2,
+ "estimation": "Complete empirical whole-pass bootstrap distribution, conditional on the observed nine passes. Removes Monte Carlo simulation error only.",
+ "combinations": 24310,
+ "ordered_draws": 387420489,
+ "quantile": 0.9928571428571429,
+ "joint_radius_pp": 14.394978516991108,
+ "intervals_pp": {
+  "equal_frequency_0": {
+   "estimate": 26.34961439588689,
+   "low": 11.95463587889578,
+   "high": 40.744592912878
+  },
+  "equal_frequency_1": {
+   "estimate": 11.568123393316196,
+   "low": -2.826855123674912,
+   "high": 25.96310191030731
+  },
+  "equal_frequency_2": {
+   "estimate": -4.755784061696658,
+   "low": -19.150762578687765,
+   "high": 9.63919445529445
+  },
+  "equal_frequency_3": {
+   "estimate": -12.982005141388175,
+   "low": -27.376983658379284,
+   "high": 1.4129733756029328
+  },
+  "equal_frequency_4": {
+   "estimate": -18.251928020565554,
+   "low": -32.64690653755666,
+   "high": -3.8569495035744445
+  },
+  "learned_1": {
+   "estimate": 11.696658097686376,
+   "low": -2.6983204193047325,
+   "high": 26.091636614677483
+  },
+  "learned_2": {
+   "estimate": -1.6709511568123392,
+   "low": -16.065929673803446,
+   "high": 12.72402736017877
+  },
+  "learned_3": {
+   "estimate": -14.395886889460154,
+   "low": -28.79086540645126,
+   "high": -0.0009083724690467365
+  },
+  "learned_4": {
+   "estimate": -13.881748071979436,
+   "low": -28.276726588970547,
+   "high": 0.5132304450116726
+  }
+ }
+}

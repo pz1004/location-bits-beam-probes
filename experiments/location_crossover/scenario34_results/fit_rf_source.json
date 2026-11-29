@@ -1,0 +1,60 @@
+{
+  "stage": "fit",
+  "sha256_uncompressed_csv": "24048fd900fb5fe150289282da01658adf5870588ed11fdf884b5bdcd4a0b23e",
+  "source": "https://api.kaggle.com/v1/datasets/download/shaimaahassanen/bf-radar/all_data_wPWR.csv",
+  "same_window_path_joins": 4191,
+  "power_files_in_allowlist": 3329,
+  "already_present_and_byte_identical": 210,
+  "aggregate_path_and_native_file_hash_sha256": "8b8f006118e159e52c8586c72b7e97ff9629edf89eb5d8aca076fb0875c2e6de",
+  "bundle_source": "https://api.kaggle.com/v1/datasets/download/shaimaahassanen/bf-radar",
+  "bundle_member": "all_data_wPWR.csv",
+  "bundle_member_uncompressed_bytes": 25040319,
+  "bundle_member_crc32_hex": "58519d5b",
+  "fit_native_checks": {
+    "fit_native_byte_identical": 210,
+    "native_source": "https://www.kaggle.com/datasets/haythemkrid/deepsense6g-scenario-34",
+    "native_member_prefix": "scenario34_new/scenario34/",
+    "source_integrity": "Checked original Google Storage Content-Length and MD5.",
+    "native_power_filename_numbers_inclusive": [
+      [
+        1127,
+        1239
+      ],
+      [
+        1241,
+        1302
+      ],
+      [
+        1311,
+        1323
+      ],
+      [
+        1325,
+        1334
+      ],
+      [
+        1336,
+        1336
+      ],
+      [
+        1338,
+        1338
+      ],
+      [
+        1340,
+        1349
+      ]
+    ]
+  },
+  "previous_recordings_check": {
+    "32": {
+      "members_byte_identical": 3115,
+      "including_nonfinite": 20
+    },
+    "33": {
+      "members_byte_identical": 3837,
+      "including_nonfinite": 38
+    }
+  },
+  "checks": "Every checked element, including NaNs, round-tripped through the CSV field into identical native text bytes. The stage extracted 3,329 GPS-flag-eligible training targets after gating on the native pass and path. The aggregate was held as opaque transport for all other RF rows; no held-out RF payload was parsed in this stage."
+}

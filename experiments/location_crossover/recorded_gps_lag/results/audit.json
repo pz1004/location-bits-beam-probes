@@ -1,0 +1,22 @@
+{
+  "native_manifest_sha256": "7e2a5ce7f3e2c55f035abdd135de88db789cf1871f5dac4c7722289b593aa678",
+  "held_out_targets": 778,
+  "common_targets": 723,
+  "held_out_3d_fixes": 778,
+  "native_sequences": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "interrupted_sequences_restart_native_ids": [
+    2252
+  ],
+  "original_target_mean_latitude_deg": 33.42037409264177
+}

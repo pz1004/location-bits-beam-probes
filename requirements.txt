@@ -1,0 +1,2 @@
+# Primary crossover, blind replay and archive checks, with Python 3.11.
+numpy==2.2.6

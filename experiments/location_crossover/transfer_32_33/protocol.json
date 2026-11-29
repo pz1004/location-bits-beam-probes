@@ -1,0 +1,19 @@
+{
+  "train": 32,
+  "test": 33,
+  "bits": 2,
+  "failure_threshold_db": 3.0,
+  "confidence": 0.95,
+  "bootstrap_draws": 100000,
+  "bootstrap_seed_base": 20261121,
+  "minimum_test_passes_for_bootstrap": 8,
+  "parent_protocol_sha256": "18cc91eaa3e913eaddef7d9992e12149ff8ab53ddbd30276e4423bceb5ae9253",
+  "challenge_sha256": "3201fc170831bf7c35bd411c74be53a5025f492f19fe05d07331429062e6823c",
+  "population": "All distinct published five-step challenge windows from each scenario, joined by exact file path to the full release. Pool the challenge's row splits and split only by recording. Each target sweep contributes once. Report all pass IDs and all exclusions.",
+  "clock": "Use the most recent valid raw vehicle fix among the two designated earlier inputs (try t-3 then t-4). Require measured, finite latitude/longitude, flag unit2_interpolated_position=0 and mode_fix_type 2 or 3. Require one pass and strictly increasing grouped UTC epochs across the five challenge slots. No same-target fix, position interpolation, extrapolation or target recalibration. For the two-bit replay assume transport fits inside the observed lead. Sensor skew and packet latency are not directly logged.",
+  "beam_alignment": "Both archives use Testbed 5's local 64-beam receive codebook. Verify on all complete vectors in each archive, using a blinded audit, that the release label selects the maximum at vector[label-1] and the released maximum agrees (absolute tolerance 1e-8). A failure stops the run. Use identical local commands with no geographic remapping. Site pose changes are part of the session transfer. Camera and base-station location may be inspected only for independent alignment checks.",
+  "cohort": "Apply the same complete-case rule to all three policies. A scoreable sweep has 64 finite nonnegative linear powers and a positive maximum. Assess GPS eligibility before sweep eligibility and count exclusions in that order. Missing beam readings invalidate the best-of-64 reference. Train all three policies on the common eligible Scenario 32 cohort.",
+  "policies": "Fit a single center, east scaling and signed PCA road axis on Scenario 32 GPS. Apply unchanged to both scenarios. Follow the parent two-bit equal-frequency and learned contiguous segment rules and exhaustive 2016-pair radio search, including their tie rules. All algorithms minimize the fraction more than 3 dB below the maximum. Each GPS policy reads one assigned receive beam, radio takes the better of its fixed pair with zero location bits.",
+  "freeze": "Lock the rules and run a blinded index check before fitting. Write the fitted Scenario 32 policy and SHA-256 commitment, plus the SHA-256 of all Scenario 33 actions computed using only eligible GPS paths, before reading held-out outcomes for policy scoring. Score once with deterministic fixed policies. No label-based registration, refitting, change of margin, or test-based pass selection.",
+  "inference": "Two paired frame-weighted risk differences, learned minus radio, learned minus equal-frequency. Use the parent pass-cluster bootstrap with a simultaneous two-sided max-absolute-centered 95% band across the two prespecified contrasts. Match radio at upper bound <=0 and beat equal-frequency at upper bound <0. These bands condition on the fitted policies and treat the held-out passes within this recording as exchangeable."
+}

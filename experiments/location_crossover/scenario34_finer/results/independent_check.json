@@ -1,0 +1,39 @@
+{
+  "scope": "Independent implementation of the locked forward development pilot. The verifier rebuilt GPS targets from the two manifests, decoded and checked prior fixes, projected signed displacement, used inclusive quartiles on all eligible past S4 GPS fixes and fitted commands on complete past passes. It enumerated radio pairs with bitset unions and evaluated threshold hits with scalar log power ratios. Native RF from passes 28\u201335 was excluded.",
+  "protocol_sha256": "576ab3f1c7b07ef44f23b46f3c6cce78ef9a7adf3a680bac409b9ef41fc6dab8",
+  "artifact_sha256": {
+    "actions.csv": "bd955ee8e01b7928320e26f2b49369b5a70ffdad1fec4484d3957df19191b24b",
+    "outcomes.csv": "9f0d7c374bdf48c663ffaf058a9eea6606f32571117b9932877796783a204930",
+    "folds.jsonl": "81c1d02d724ba37207aeafd47c9a41349ce803836be323550158f8ee79cecf87",
+    "summary.json": "abe48f9cc5a50c5488371a8d21b534b047b93d6bcca3952e1f76f3af0df60956"
+  },
+  "eligible_plans_equal_in_all_fields": 2080,
+  "scored_targets_equal_in_all_fields": 2053,
+  "chronological_folds": 15,
+  "max_absolute_cut_difference_in_road_coordinate": 2.710505431213761e-20,
+  "segment4_bootstrap_max_abs_endpoint_or_estimate_difference_pp": 0.0,
+  "parent_complete_target_ids_sha256": "8f57ad33384ea960c5b009fe8d1fa75b95d25ed235092ef0351492173a610985",
+  "parent_complete_power_sha256": "5552b7a13d07e078f7a59e7f95d4b1ad3a9acb74a060a1f71c5b3bf292d8d2db",
+  "verified_segment4": {
+    "scored": 806,
+    "misses": {
+      "signed": 280,
+      "pooled": 283,
+      "coarse_signed": 261,
+      "coarse_pooled": 263,
+      "radio": 140,
+      "fixed_radio": 123
+    }
+  },
+  "verified_all_road": {
+    "scored": 2053,
+    "misses": {
+      "signed": 353,
+      "pooled": 356,
+      "coarse_signed": 334,
+      "coarse_pooled": 336,
+      "radio": 215,
+      "fixed_radio": 198
+    }
+  }
+}

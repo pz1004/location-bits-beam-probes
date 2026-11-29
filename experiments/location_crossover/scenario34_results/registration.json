@@ -1,0 +1,73 @@
+{
+  "registered_utc": "2026-11-22T09:06:49.010702+00:00",
+  "study": "Scenario 34 chronological within-recording two-bit replay",
+  "plan": "experiments/location_crossover/scenario34_plan.md",
+  "fit_pass_ids": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "test_pass_ids": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "code_sha256": {
+    "baselines/location_bits.py": "512fec05b78c59ac02c6793f7d11c2dd8ab7a7c794836b7471465871133091a5",
+    "baselines/road_segments.py": "d59003a65c4fd670887346bed6f12f0dc6887bd2988c3c9a81a272c99ca6d231",
+    "experiments/location_crossover/scenario34_plan.md": "51ef35ca7221a80db3404685e834653c48163c9a2f4e76b0ca843dc18024f6f5",
+    "experiments/location_crossover/scenario34_inventory.py": "565590618bead49f40301a8077085e1ab06185dd9d719d97da5b0ac63636d120",
+    "experiments/location_crossover/scenario34_inventory.json": "f1c309439e6b841743e84d6080a0048da13a226b715987a42ad108331118388e",
+    "experiments/location_crossover/scenario34_inputs.py": "ab94be40259533b4cbf958ab345c40b43319e6ea291dda63a9a0e44f53104d36",
+    "experiments/location_crossover/scenario34_freeze.py": "b70c35f2895ddf6a8a4c7b8dca4be62d5ff259bb662b1d8dd438d3ae3681e0e4",
+    "experiments/location_crossover/scenario34_score.py": "3ffb27d8d9127b35e86f0f416c94a9eaea933d5975158d25c868b7e025775f2b",
+    "experiments/location_crossover/run.py": "49b2a07b32d4d1d1d09cb5c30f26f4703c500a6039272a0274faab7bb0e74cb7",
+    "experiments/location_crossover/intervals.py": "00ba3fc017ef3ccfa7abdd5ea9401b5997ca7b86fab416577569c3d875571c9c",
+    "experiments/location_crossover/protocol.json": "18cc91eaa3e913eaddef7d9992e12149ff8ab53ddbd30276e4423bceb5ae9253",
+    "experiments/location_crossover/pass_conditional_intervals.py": "972c6c0a211cbd880506e1f3adabd7978979d5662559716b02fc5d7082da453b",
+    "experiments/location_crossover/transfer_asymmetry/analyze.py": "101e882f89b7cd864517e7d896dc58ec4837f1f7429f3a8fe37bc9055bec45ca",
+    "experiments/location_crossover/transfer_33_32/replay.py": "9e98c1518fa24e256c33320769136087977a373fe5e18ead7c9020e853f71522",
+    "experiments/location_crossover/transfer_33_32/protocol.json": "e727ca67e9e4ef8951dcfd73d523dcc2821b63ba9869aad374bdf9f5a32217af",
+    "experiments/location_crossover/transfer_32_33/replay.py": "c9a6a7e7957eb3b9a89ab7945746e61a6e8367c978d72de90bb7d6a29694a20d",
+    "experiments/location_crossover/transfer_32_33/clock_check.py": "8f148e9096cad5e108d0071eec30a43ab6ebbb4e6b8f6e063cc6fcd2cdeea3a2",
+    "experiments/location_crossover/transfer_32_33/protocol.json": "8ecf094978c009d492e5b05ddf4242884f7f2f8d14500cfa2e1b00c12a7a217a"
+  },
+  "manifest_sha256": {
+    "ml_challenge_dev_radar_pos.csv": "3201fc170831bf7c35bd411c74be53a5025f492f19fe05d07331429062e6823c",
+    "34/scenario34/scenario34_dev.csv": "1c36c47de4042413d3bad9c2dc6b395519b4b912e30c4ddd69d5bbd6a93dd993"
+  },
+  "bootstrap_draws": 100000,
+  "bootstrap_seed": 20261155,
+  "family": [
+    "learned_minus_equal",
+    "learned_minus_radio"
+  ],
+  "decision": "Learned-minus-equal upper < 0 and learned-minus-radio upper <= 0. Apply separately to bootstrap and conservative bands.",
+  "numpy": "2.2.6",
+  "python": "3.11.18"
+}

@@ -1,0 +1,28 @@
+{
+  "assumption": "Independent pass outcomes conditional on fitted policies, complete target cohort and committed actions. Within-pass dependence unrestricted.",
+  "family": "Two conditional sweep-weighted contrasts, Hoeffding with Bonferroni over four tails.",
+  "32_to_33": {
+    "learned_minus_equal": {
+      "estimate_pp": -10.289047997878546,
+      "low_pp": -59.340764964496216,
+      "high_pp": 38.76266896873912
+    },
+    "learned_minus_radio": {
+      "estimate_pp": -2.81092548395651,
+      "low_pp": -62.42376027578892,
+      "high_pp": 58.5510384047384
+    }
+  },
+  "33_to_32": {
+    "learned_minus_equal": {
+      "estimate_pp": 6.446335078534031,
+      "low_pp": -78.1296960247466,
+      "high_pp": 91.02236618181465
+    },
+    "learned_minus_radio": {
+      "estimate_pp": 9.325916230366492,
+      "low_pp": -75.25011487291412,
+      "high_pp": 93.9019473336471
+    }
+  }
+}

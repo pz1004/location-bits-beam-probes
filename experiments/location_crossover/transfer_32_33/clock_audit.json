@@ -1,0 +1,218 @@
+{
+  "32": {
+    "scenario": 32,
+    "native_manifest_sha256": "955e124d1c18a0f1e48c4e87a218a9dd93d23132ef74f10738bd890528a54ecf",
+    "challenge_manifest_sha256": "3201fc170831bf7c35bd411c74be53a5025f492f19fe05d07331429062e6823c",
+    "native_rows": 3235,
+    "distinct_challenge_targets": 3115,
+    "gps_eligible": 3076,
+    "gps_excluded": 39,
+    "chosen_slot": {
+      "t-3": 2776,
+      "t-4": 300
+    },
+    "gps_exclusion_reasons": {
+      "t-3=interpolated, t-4=interpolated": 27,
+      "t-3=interpolated, t-4=invalid_fix_type": 2,
+      "t-3=invalid_fix_type, t-4=interpolated": 8,
+      "t-3=invalid_fix_type, t-4=invalid_fix_type": 2
+    },
+    "grouped_utc_lead_us": {
+      "min": 454699,
+      "median": 636893.5,
+      "max": 853832
+    },
+    "by_pass": {
+      "1": {
+        "challenge": 136,
+        "eligible": 135,
+        "excluded": 1
+      },
+      "2": {
+        "challenge": 152,
+        "eligible": 151,
+        "excluded": 1
+      },
+      "3": {
+        "challenge": 96,
+        "eligible": 95,
+        "excluded": 1
+      },
+      "4": {
+        "challenge": 101,
+        "eligible": 98,
+        "excluded": 3
+      },
+      "5": {
+        "challenge": 397,
+        "eligible": 395,
+        "excluded": 2
+      },
+      "6": {
+        "challenge": 189,
+        "eligible": 188,
+        "excluded": 1
+      },
+      "7": {
+        "challenge": 128,
+        "eligible": 126,
+        "excluded": 2
+      },
+      "8": {
+        "challenge": 305,
+        "eligible": 299,
+        "excluded": 6
+      },
+      "10": {
+        "challenge": 337,
+        "eligible": 334,
+        "excluded": 3
+      },
+      "11": {
+        "challenge": 115,
+        "eligible": 115,
+        "excluded": 0
+      },
+      "12": {
+        "challenge": 250,
+        "eligible": 245,
+        "excluded": 5
+      },
+      "13": {
+        "challenge": 114,
+        "eligible": 113,
+        "excluded": 1
+      },
+      "14": {
+        "challenge": 368,
+        "eligible": 358,
+        "excluded": 10
+      },
+      "16": {
+        "challenge": 176,
+        "eligible": 174,
+        "excluded": 2
+      },
+      "17": {
+        "challenge": 251,
+        "eligible": 250,
+        "excluded": 1
+      }
+    }
+  },
+  "33": {
+    "scenario": 33,
+    "native_manifest_sha256": "855c0753ddac43ea06426735075ace8318ececdc1ae9d1369dfdbf19cdabf1d3",
+    "challenge_manifest_sha256": "3201fc170831bf7c35bd411c74be53a5025f492f19fe05d07331429062e6823c",
+    "native_rows": 3981,
+    "distinct_challenge_targets": 3837,
+    "gps_eligible": 3809,
+    "gps_excluded": 28,
+    "chosen_slot": {
+      "t-3": 3482,
+      "t-4": 327
+    },
+    "gps_exclusion_reasons": {
+      "t-3=interpolated, t-4=interpolated": 21,
+      "t-3=interpolated, t-4=invalid_fix_type": 2,
+      "t-3=invalid_fix_type, t-4=interpolated": 5
+    },
+    "grouped_utc_lead_us": {
+      "min": 452864,
+      "median": 637973,
+      "max": 840136
+    },
+    "by_pass": {
+      "1": {
+        "challenge": 288,
+        "eligible": 285,
+        "excluded": 3
+      },
+      "2": {
+        "challenge": 160,
+        "eligible": 159,
+        "excluded": 1
+      },
+      "3": {
+        "challenge": 111,
+        "eligible": 109,
+        "excluded": 2
+      },
+      "4": {
+        "challenge": 391,
+        "eligible": 385,
+        "excluded": 6
+      },
+      "5": {
+        "challenge": 165,
+        "eligible": 163,
+        "excluded": 2
+      },
+      "7": {
+        "challenge": 165,
+        "eligible": 160,
+        "excluded": 5
+      },
+      "8": {
+        "challenge": 191,
+        "eligible": 190,
+        "excluded": 1
+      },
+      "10": {
+        "challenge": 180,
+        "eligible": 179,
+        "excluded": 1
+      },
+      "11": {
+        "challenge": 337,
+        "eligible": 336,
+        "excluded": 1
+      },
+      "12": {
+        "challenge": 146,
+        "eligible": 144,
+        "excluded": 2
+      },
+      "13": {
+        "challenge": 183,
+        "eligible": 183,
+        "excluded": 0
+      },
+      "14": {
+        "challenge": 132,
+        "eligible": 132,
+        "excluded": 0
+      },
+      "16": {
+        "challenge": 252,
+        "eligible": 252,
+        "excluded": 0
+      },
+      "17": {
+        "challenge": 149,
+        "eligible": 149,
+        "excluded": 0
+      },
+      "18": {
+        "challenge": 250,
+        "eligible": 250,
+        "excluded": 0
+      },
+      "19": {
+        "challenge": 288,
+        "eligible": 287,
+        "excluded": 1
+      },
+      "20": {
+        "challenge": 294,
+        "eligible": 293,
+        "excluded": 1
+      },
+      "21": {
+        "challenge": 155,
+        "eligible": 153,
+        "excluded": 2
+      }
+    }
+  }
+}

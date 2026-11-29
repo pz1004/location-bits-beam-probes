@@ -1,0 +1,3 @@
+scenario,train_passes,test_passes,test_frames,radio_failure_pct,equal_frequency_observed_bits,equal_frequency_ci_low_bits,equal_frequency_ci_high_bits,learned_observed_bits,learned_ci_low_bits,learned_ci_high_bits
+3,39,13,369,29.81029810298103,3,1,>4,4,1,>4
+8,62,21,907,40.463065049614116,2,1,3,2,1,2

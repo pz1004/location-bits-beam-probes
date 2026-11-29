@@ -1,0 +1,38 @@
+{
+  "score_utc": "2026-11-21T13:50:58.414445+00:00",
+  "freeze_sha256": "26778bd6b763e322bad180f34ca815edbae87fd240eca75aa25ca5c30d047570",
+  "train": 33,
+  "test": 32,
+  "test_gps_eligible": 3076,
+  "scored": 3056,
+  "passes": 15,
+  "scored_epoch_lead_us_min_median_max": [
+    454699.0,
+    636897.0,
+    853832.0
+  ],
+  "misses": {
+    "radio": 231,
+    "equal": 319,
+    "learned": 516
+  },
+  "failure_pct": {
+    "radio": 7.55890052356021,
+    "equal": 10.438481675392671,
+    "learned": 16.884816753926703
+  },
+  "simultaneous_95_percent": {
+    "learned_minus_radio": {
+      "diff_pp": 9.325916230366492,
+      "ci_low_pp": 1.2589624571319762,
+      "ci_high_pp": 17.392870003601008
+    },
+    "learned_minus_equal": {
+      "diff_pp": 6.446335078534031,
+      "ci_low_pp": -1.6206186947004846,
+      "ci_high_pp": 14.513288851768547
+    }
+  },
+  "beats_equal": false,
+  "matches_radio": false
+}

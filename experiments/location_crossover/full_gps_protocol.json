@@ -1,0 +1,20 @@
+{
+  "question": "Does one beam selected by the published high-resolution GPS neural network match the frozen, preselected two-beam radio reference in the five previously unresolved scenarios?",
+  "freeze_date_kst": "2026-11-21",
+  "status_at_freeze": "The original seven-scenario results were known. No neural outcomes on these five test splits had been scored.",
+  "parent_sha256": "18cc91eaa3e913eaddef7d9992e12149ff8ab53ddbd30276e4423bceb5ae9253",
+  "policies_sha256": "36cba58ed13723bc4a8ec74be6a84487f13f79cd7166dae88211fc6e69979d21",
+  "original_misses_sha256": "c9ac6ebc85190f4dcb0c1a58e2a41cd114e947f5764c4a99866f99d42ae544ad",
+  "scenarios": [3, 5, 6, 7, 8],
+  "model_commit": "a95188eb527b94cc93d83e0b56d0f8cc27ae4dbf",
+  "train_test_func_sha256": "85accbc0eec791b4098f33486ce15898dda13e8a778771633b0c0160cd4d37ef",
+  "author_calibrated_in_this_study": [3, 8],
+  "inputs": "Primary comparison with the frozen feature source: raw, two-dimensional unit2_loc for every scenario. Also run the authors' released calibrated unit2_loc_cal for 3 and 8, where their driver uses it. For 5, 6 and 7 the published and raw configurations coincide. Treat supplied calibration as an offline sensitivity. Continuous 2-D GPS at inference does not correspond to a tested 0-4 bit road code.",
+  "split": "For each scenario use the exact training and test pass IDs in the parent policies.json. Of the earlier development passes use the earliest floor(3D/4) for optimization and the remainder for validation. No refit or test-based selection. Train separate models for each distinct GPS source.",
+  "model": "Load the released NN_FCN(2,64,256,5) directly from the pinned source. Target the argmax of the measured 64-power sweep with cross-entropy. Float64 per-coordinate min-max fit only on optimization rows. Train coordinates rounded to the 0.005 grid before float32 conversion; continuous validation/test inputs with no clipping. No artificial GPS noise. Shuffled batches of 32, Adam lr 0.01 weight decay 1e-5, MultiStepLR after epochs 20 and 40 with gamma 0.2, 60 epochs. Restore the earliest best validation top-1 checkpoint and use the single top-scoring beam.",
+  "seed": 0,
+  "implementation": "One deterministic CPU fit per scenario and source, single CPU thread, PyTorch 2.0.1+cpu, float32 network, seed before initial weights and a separate seeded DataLoader generator. Use full passes for validation in place of the original random-frame split.",
+  "decision": "Retain the threshold, risk, fixed radio pair, margin and within-scenario maximum-deviation confidence procedure of the parent. A demonstrated match requires the upper 95% limit for neural risk minus radio risk to be <= 0. A positive lower limit indicates higher failure risk. Otherwise the comparison is unresolved.",
+  "family": "For each scenario stack the original 15 paired contrasts and one neural-minus-radio contrast for each distinct GPS input (16 contrasts in 5,6,7; 17 in 3,8). Recompute the 95% maximum centered deviation across that family using the same 100000 common pass draws and seed as the parent. Do not change original published result files. With fewer than 8 test passes use the full [-100,+100] percentage-point interval. Inference is conditional on fitted checkpoints, within each scenario, with no five-scenario simultaneous claim.",
+  "audit": "Save per-frame predicted beam, raw selected/oracle/radio powers, per-pass failures, fit/validation/test IDs and selected epochs. Check test IDs and radio miss counts against the parent and independently recompute decisions and intervals."
+}

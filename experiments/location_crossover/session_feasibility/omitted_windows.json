@@ -1,0 +1,93 @@
+{
+  "scope": "Public radar-position test GPS files and native development index/pass IDs only",
+  "native_index_pass_projection_sha256": "2499cb056c2f34e5332e4189c9516001b468c21378e89ce0bc4e7eaac2ccdcec",
+  "test_manifest_sha256": "791375dffa2c3352145376f6227ce1b4fd7a6a5ad7011a6ba4f7541798116790",
+  "test_archive_directory_sha256": "30dde6ee20516f50f24b5d670bb8421c3e0c73f55aedc692176156378fef94aa",
+  "scenario34_test_vehicle_gps_files": 262,
+  "by_inferred_pass": {
+    "1": {
+      "counts": {
+        "test_windows": 30,
+        "native_target_rows": 0,
+        "same_pass_stride_two_possible": 29,
+        "preferred_coordinates_available": 0,
+        "fallback_coordinates_available": 29,
+        "fallback_in_segment4": 6,
+        "fallback_in_fine_bin2": 1,
+        "either_supplied_test_slot_in_segment4": 7,
+        "either_supplied_test_slot_in_fine_bin2": 1
+      },
+      "before_stride_two_window": [
+        5
+      ],
+      "fallback_fine_bin2_targets": [
+        135
+      ]
+    },
+    "6": {
+      "counts": {
+        "test_windows": 37,
+        "native_target_rows": 0,
+        "same_pass_stride_two_possible": 36,
+        "preferred_coordinates_available": 0,
+        "fallback_coordinates_available": 36,
+        "fallback_in_segment4": 6,
+        "fallback_in_fine_bin2": 0,
+        "either_supplied_test_slot_in_segment4": 6,
+        "either_supplied_test_slot_in_fine_bin2": 0
+      },
+      "before_stride_two_window": [
+        934
+      ],
+      "fallback_fine_bin2_targets": []
+    },
+    "11": {
+      "counts": {
+        "test_windows": 21,
+        "native_target_rows": 0,
+        "same_pass_stride_two_possible": 20,
+        "preferred_coordinates_available": 0,
+        "fallback_coordinates_available": 20,
+        "fallback_in_segment4": 10,
+        "fallback_in_fine_bin2": 1,
+        "either_supplied_test_slot_in_segment4": 10,
+        "either_supplied_test_slot_in_fine_bin2": 1
+      },
+      "before_stride_two_window": [
+        1674
+      ],
+      "fallback_fine_bin2_targets": [
+        1719
+      ]
+    },
+    "16": {
+      "counts": {
+        "test_windows": 43,
+        "native_target_rows": 0,
+        "same_pass_stride_two_possible": 42,
+        "preferred_coordinates_available": 0,
+        "fallback_coordinates_available": 42,
+        "fallback_in_segment4": 6,
+        "fallback_in_fine_bin2": 0,
+        "either_supplied_test_slot_in_segment4": 7,
+        "either_supplied_test_slot_in_fine_bin2": 0
+      },
+      "before_stride_two_window": [
+        2475
+      ],
+      "fallback_fine_bin2_targets": []
+    }
+  },
+  "totals": {
+    "test_windows": 131,
+    "native_target_rows": 0,
+    "same_pass_stride_two_possible": 127,
+    "preferred_coordinates_available": 0,
+    "fallback_coordinates_available": 127,
+    "fallback_in_segment4": 28,
+    "fallback_in_fine_bin2": 2,
+    "either_supplied_test_slot_in_segment4": 30,
+    "either_supplied_test_slot_in_fine_bin2": 2
+  },
+  "interpretation": "Same-pass stride-two possible is an upper bound on eligible targets. The native development roster has no matched target rows. These two releases alone do not provide the preferred-slot fixes, acquisition times and validity flags needed to resolve eligibility and history/control disagreements for the remaining windows."
+}

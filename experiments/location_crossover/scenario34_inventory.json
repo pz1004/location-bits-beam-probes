@@ -1,0 +1,248 @@
+{
+  "scenario": 34,
+  "freeze_scope": "Planning inventory. Sensor values, beam labels and powers were excluded from calculations.",
+  "native_member": "https://api.kaggle.com/v1/datasets/download/haythemkrid/deepsense6g-scenario-34/scenario34_new%2Fscenario34%2Fscenario34.csv",
+  "native_sha256": "1c36c47de4042413d3bad9c2dc6b395519b4b912e30c4ddd69d5bbd6a93dd993",
+  "challenge_sha256": "3201fc170831bf7c35bd411c74be53a5025f492f19fe05d07331429062e6823c",
+  "native_rows": 4439,
+  "challenge_targets": 4191,
+  "rule": "Earliest floor(3G/4) whole released native pass IDs fit; final passes test. Prefer slot t-3, then t-4, with raw 2-D or 3-D GPS flags and increasing within-pass grouped UTC.",
+  "split": {
+    "fit": {
+      "pass_ids": [
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "native_samples": 3556,
+      "challenge_targets": 3372,
+      "flag_eligible_targets": 3329,
+      "passes_with_flag_eligible_targets": 23,
+      "grouped_utc_lead_us_min_median_max": [
+        455265,
+        577098,
+        918346
+      ],
+      "chosen_slot_by_flags": {
+        "t-3": 3031,
+        "t-4": 298
+      },
+      "native_grouped_utc_span_us": 2517489569,
+      "adjacent_native_time_ties": 15,
+      "time_groups_with_multiple_flag_eligible_targets": 14
+    },
+    "test": {
+      "pass_ids": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "native_samples": 883,
+      "challenge_targets": 819,
+      "flag_eligible_targets": 814,
+      "passes_with_flag_eligible_targets": 8,
+      "grouped_utc_lead_us_min_median_max": [
+        467824,
+        573655.5,
+        863927
+      ],
+      "chosen_slot_by_flags": {
+        "t-3": 731,
+        "t-4": 83
+      },
+      "native_grouped_utc_span_us": 476639797,
+      "adjacent_native_time_ties": 3,
+      "time_groups_with_multiple_flag_eligible_targets": 2
+    }
+  },
+  "passes_meet_eight_pass_metadata_screen": true,
+  "joins": {
+    "verified_fifth_slot_rf_paths": 4191,
+    "native_id_stride_per_slot": 2,
+    "split_gap_grouped_utc_us": 24560608,
+    "adjacent_native_time_ties": 18
+  },
+  "limits": "Only flags and UTC/path links checked. Finite fixes, RF completeness, index convention, delivery before the first dwell, precision and policy performance remain unverified.",
+  "by_pass": {
+    "2": {
+      "native_samples": 205,
+      "challenge_targets": 197,
+      "flag_eligible_targets": 196
+    },
+    "3": {
+      "native_samples": 153,
+      "challenge_targets": 145,
+      "flag_eligible_targets": 144
+    },
+    "4": {
+      "native_samples": 158,
+      "challenge_targets": 150,
+      "flag_eligible_targets": 147
+    },
+    "5": {
+      "native_samples": 260,
+      "challenge_targets": 252,
+      "flag_eligible_targets": 248
+    },
+    "7": {
+      "native_samples": 184,
+      "challenge_targets": 176,
+      "flag_eligible_targets": 175
+    },
+    "8": {
+      "native_samples": 149,
+      "challenge_targets": 141,
+      "flag_eligible_targets": 140
+    },
+    "9": {
+      "native_samples": 101,
+      "challenge_targets": 93,
+      "flag_eligible_targets": 93
+    },
+    "10": {
+      "native_samples": 117,
+      "challenge_targets": 109,
+      "flag_eligible_targets": 106
+    },
+    "12": {
+      "native_samples": 267,
+      "challenge_targets": 259,
+      "flag_eligible_targets": 252
+    },
+    "13": {
+      "native_samples": 130,
+      "challenge_targets": 122,
+      "flag_eligible_targets": 121
+    },
+    "14": {
+      "native_samples": 166,
+      "challenge_targets": 158,
+      "flag_eligible_targets": 157
+    },
+    "15": {
+      "native_samples": 131,
+      "challenge_targets": 123,
+      "flag_eligible_targets": 123
+    },
+    "17": {
+      "native_samples": 374,
+      "challenge_targets": 366,
+      "flag_eligible_targets": 361
+    },
+    "18": {
+      "native_samples": 128,
+      "challenge_targets": 120,
+      "flag_eligible_targets": 117
+    },
+    "19": {
+      "native_samples": 98,
+      "challenge_targets": 90,
+      "flag_eligible_targets": 87
+    },
+    "20": {
+      "native_samples": 126,
+      "challenge_targets": 118,
+      "flag_eligible_targets": 116
+    },
+    "21": {
+      "native_samples": 96,
+      "challenge_targets": 88,
+      "flag_eligible_targets": 88
+    },
+    "22": {
+      "native_samples": 213,
+      "challenge_targets": 205,
+      "flag_eligible_targets": 201
+    },
+    "23": {
+      "native_samples": 83,
+      "challenge_targets": 75,
+      "flag_eligible_targets": 74
+    },
+    "24": {
+      "native_samples": 90,
+      "challenge_targets": 82,
+      "flag_eligible_targets": 82
+    },
+    "25": {
+      "native_samples": 84,
+      "challenge_targets": 76,
+      "flag_eligible_targets": 75
+    },
+    "26": {
+      "native_samples": 158,
+      "challenge_targets": 150,
+      "flag_eligible_targets": 149
+    },
+    "27": {
+      "native_samples": 85,
+      "challenge_targets": 77,
+      "flag_eligible_targets": 77
+    },
+    "28": {
+      "native_samples": 77,
+      "challenge_targets": 69,
+      "flag_eligible_targets": 67
+    },
+    "29": {
+      "native_samples": 147,
+      "challenge_targets": 139,
+      "flag_eligible_targets": 139
+    },
+    "30": {
+      "native_samples": 102,
+      "challenge_targets": 94,
+      "flag_eligible_targets": 94
+    },
+    "31": {
+      "native_samples": 140,
+      "challenge_targets": 132,
+      "flag_eligible_targets": 130
+    },
+    "32": {
+      "native_samples": 78,
+      "challenge_targets": 70,
+      "flag_eligible_targets": 70
+    },
+    "33": {
+      "native_samples": 79,
+      "challenge_targets": 71,
+      "flag_eligible_targets": 70
+    },
+    "34": {
+      "native_samples": 147,
+      "challenge_targets": 139,
+      "flag_eligible_targets": 139
+    },
+    "35": {
+      "native_samples": 113,
+      "challenge_targets": 105,
+      "flag_eligible_targets": 105
+    }
+  }
+}

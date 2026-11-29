@@ -1,0 +1,22 @@
+{
+  "scope": "Independent scalar replay from raw challenge/native GPS and 64-beam files on the original 23 development passes. Checked same-pass valid GPS, feature median, 24/40 split rules, frozen beam, radio pair, all predictions and binary outcomes. RF was read in pass order after the new actions for that pass had been chosen. Simultaneous bands independently recomputed using whole-pass draws and the centered maximum deviation.",
+  "protocol_sha256": "4b66aa576fb1a94ff41cc66f84a7b551f14a498893818226e3f25e5a62dcd46d",
+  "artifact_sha256": {
+    "folds.jsonl": "29ea9ac831c4249e665b89d14bf5c87a7b9e1dcef74286e6e902fb37dcb35416",
+    "actions.csv": "8edb5e9fdaa346cccb9f6db7730ab5950cdb3cde438dbd2f066232cb3e7079f2",
+    "outcomes.csv": "182a4234868c492e90286146315264cdb94af00a0eae7b7e34475ec5d951cb4b",
+    "summary.json": "7142840507bc03ecf60e0c55c5da66153bb92dec5e70cafe1a11513329588a50"
+  },
+  "eligible_actions_equal": 566,
+  "exact_scored_ids_and_decisions": 556,
+  "both_displacement_features_max_abs_difference_m": 0.0,
+  "simultaneous_intervals_max_abs_difference_pp": 0.0,
+  "verified_misses": {
+    "original": 239,
+    "availability": 239,
+    "history": 163,
+    "forward_radio": 123
+  },
+  "verified_fold_bin_rules": 60,
+  "training_split_threshold_max_difference_m": 8.673617379884035e-19
+}

@@ -1,0 +1,94 @@
+{
+  "score_utc": "2026-11-22T10:05:25.591316+00:00",
+  "freeze_sha256": "5e22ba6cdedfc07ad789a632ae657efadfdf31cc0b359aac51df232bf726a78b",
+  "scored_powers_sha256_float64_le": "17c4531ac450b6f984b33907a2f3362633984c8f0480d5bcda56e999c0841bd9",
+  "eligible": 814,
+  "passes": 8,
+  "index_audit": {
+    "side": "test",
+    "allowed_pass_ids": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "requested": 814,
+    "checked_width_64": 814,
+    "complete": 810,
+    "incomplete": {
+      "nonfinite": 4
+    },
+    "complete_with_tied_max": 0,
+    "label_slot_mismatches": 0,
+    "released_peak_mismatches": 0,
+    "native_manifest_sha256": "1c36c47de4042413d3bad9c2dc6b395519b4b912e30c4ddd69d5bbd6a93dd993",
+    "ordered_path_and_file_sha256": "8d543e6feac1ede19b6c11b7cfa58450c5c58c98dc201e5a964957579c8857a1"
+  },
+  "counts": {
+    "scored": 810,
+    "new_misses": 150,
+    "frozen_misses": 162,
+    "radio_misses": 75,
+    "changed_beam": 247,
+    "originally_switchable": 123,
+    "no_menu_hit": 39,
+    "new_switchable_misses": 111,
+    "recovered": 39,
+    "recovered_radio_succeeded": 32,
+    "recovered_radio_failed": 7,
+    "originally_switchable_radio_succeeded": 106,
+    "introduced": 27,
+    "introduced_radio_succeeded": 26,
+    "new_minus_frozen_count": -12,
+    "new_minus_radio_count": 75
+  },
+  "risk_pct": {
+    "new": 18.51851851851852,
+    "frozen": 20.0,
+    "radio": 9.25925925925926
+  },
+  "nominal_bootstrap": {
+    "new_minus_frozen": {
+      "estimate_pp": -1.4814814814814816,
+      "low_pp": -9.193492557978539,
+      "high_pp": 6.230529595015576
+    },
+    "new_minus_radio": {
+      "estimate_pp": 9.25925925925926,
+      "low_pp": 1.5472481827622009,
+      "high_pp": 16.971270335756316
+    }
+  },
+  "conservative": {
+    "new_minus_frozen": {
+      "estimate_pp": -1.4814814814814816,
+      "low_pp": -30.493827160493826,
+      "high_pp": 30.493827160493826
+    },
+    "new_minus_radio": {
+      "estimate_pp": 9.25925925925926,
+      "low_pp": -99.61795123224294,
+      "high_pp": 100.0
+    }
+  },
+  "equal_pass_estimates_pp": {
+    "new_minus_frozen": -2.9825440790445064,
+    "new_minus_radio": 8.62841935536516
+  },
+  "decisions": {
+    "nominal_bootstrap": {
+      "beats_frozen": false,
+      "matches_radio": false,
+      "joint": false
+    },
+    "conservative": {
+      "beats_frozen": false,
+      "matches_radio": false,
+      "joint": false
+    }
+  }
+}

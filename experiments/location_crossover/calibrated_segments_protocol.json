@@ -1,0 +1,14 @@
+{
+  "question": "What is the minimum calibrated location-report budget that matches the frozen two-probe reference in scenarios 3 and 8?",
+  "freeze_date_kst": "2026-11-21",
+  "status_at_freeze": "Original raw-road and full-GPS neural comparisons were known. The calibrated road methods had not been scored on the held-out passes. The requested scenarios were chosen after the neural comparison.",
+  "parent_sha256": "18cc91eaa3e913eaddef7d9992e12149ff8ab53ddbd30276e4423bceb5ae9253",
+  "policies_sha256": "36cba58ed13723bc4a8ec74be6a84487f13f79cd7166dae88211fc6e69979d21",
+  "raw_pass_misses_sha256": "c9ac6ebc85190f4dcb0c1a58e2a41cd114e947f5764c4a99866f99d42ae544ad",
+  "neural_pass_misses_sha256": "d4d38a6e394b7450ee2a5a271198f8db7428d68bef713c5efd2de536edcc2213",
+  "scenarios": [3, 8],
+  "gps_field": "unit2_loc_cal",
+  "design": "Use the dataset release's calibrated vehicle coordinates. For each scenario refit the road axis, equal-frequency segments, learned contiguous segments and assigned receive beams on exactly the original earlier passes, then score the original held-out passes. Retain every parent split, model setting, tie rule, zero-margin decision rule, 3 dB failure definition and frame weighting. Validate the pass IDs, radio pair, and per-pass frame and radio miss counts against the frozen raw run.",
+  "primary": "Repeat the original simultaneous within-scenario family for the calibrated input: 5 equal-minus-radio, 5 learned-minus-radio, 5 learned-minus-equal contrasts. Use the parent paired pass bootstrap with 100000 draws and the original seed. The point estimate is the first of 0,1,2,3,4 bits with risk difference <= 0; the lower and upper crossover endpoints are the first bits with lower and upper bands <= 0 respectively, or >4 when absent. The upper endpoint is the first demonstrated match. No monotonicity is assumed.",
+  "sensitivity": "Also calculate an expanded within-scenario band over the 15 primary calibrated road contrasts and the 17 previous raw-road and full-GPS neural contrasts for these two scenarios. Report any change to the bit intervals or demonstrated budgets. Both families are conditional on the policies and site; selection of scenarios after earlier studies restricts generalization."
+}

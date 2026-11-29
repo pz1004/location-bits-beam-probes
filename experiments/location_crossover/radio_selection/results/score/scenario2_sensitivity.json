@@ -1,0 +1,64 @@
+{
+  "scenario": 2,
+  "analysis": "Retrospective two-bit fixed-command sensitivity",
+  "estimand": "Expected sweep-weighted miss differences at the observed targets, pass sizes and commands",
+  "assumption": "RF outcomes independent across passes, with arbitrary within-pass dependence",
+  "interval": "Two-sided simultaneous 95% conditional Hoeffding bounds, four tails at 0.05/4 each",
+  "sweeps": 778,
+  "passes": 9,
+  "startup_sweeps": 9,
+  "continuing_sweeps": 769,
+  "fixed_pair_misses": 448,
+  "fixed_pair_startup_misses": 4,
+  "fixed_pair_continuing_misses": 444,
+  "encoders": {
+    "equal_frequency": {
+      "interval_pp": {
+        "estimate_pp": -19.151670951156813,
+        "low_pp": -100.0,
+        "high_pp": 86.31099648765938
+      },
+      "misses": 299,
+      "startup_misses": 3,
+      "continuing_misses": 296,
+      "net_saves": 149,
+      "continuing_net_saves": 148,
+      "passes_with_fewer_misses": 9,
+      "encoder_minus_fixed_misses_by_pass": {
+        "25": -20,
+        "26": -11,
+        "27": -13,
+        "28": -33,
+        "29": -5,
+        "30": -14,
+        "31": -22,
+        "32": -13,
+        "33": -18
+      }
+    },
+    "learned": {
+      "interval_pp": {
+        "estimate_pp": -16.066838046272494,
+        "low_pp": -77.76349614395886,
+        "high_pp": 77.35642373957417
+      },
+      "misses": 323,
+      "startup_misses": 3,
+      "continuing_misses": 320,
+      "net_saves": 125,
+      "continuing_net_saves": 124,
+      "passes_with_fewer_misses": 9,
+      "encoder_minus_fixed_misses_by_pass": {
+        "25": -12,
+        "26": -14,
+        "27": -8,
+        "28": -30,
+        "29": -3,
+        "30": -7,
+        "31": -23,
+        "32": -10,
+        "33": -18
+      }
+    }
+  }
+}

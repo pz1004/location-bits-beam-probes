@@ -1,0 +1,17 @@
+scenario,encoder,sweeps,guided_miss,parent_miss,menu_miss,same_menu_pair_miss,fixed_miss,selected_radio_miss,repair
+2,equal_frequency,778,265,299,250,429,448,336,34
+2,learned,778,263,323,243,419,448,336,60
+3,equal_frequency,369,86,110,77,110,110,89,24
+3,learned,369,68,108,64,107,110,89,40
+34,equal_frequency,810,63,168,37,88,75,63,105
+34,learned,810,51,162,39,101,75,63,111
+4,equal_frequency,403,86,141,63,128,127,112,55
+4,learned,403,78,130,67,127,127,112,52
+5,equal_frequency,544,232,264,215,316,311,248,32
+5,learned,544,204,249,196,316,311,248,45
+6,equal_frequency,186,49,55,49,76,76,81,6
+6,learned,186,45,46,43,79,76,81,1
+7,equal_frequency,162,26,41,16,31,32,32,15
+7,learned,162,22,38,10,29,32,32,16
+8,equal_frequency,907,251,350,238,379,367,367,99
+8,learned,907,249,358,238,379,367,367,109

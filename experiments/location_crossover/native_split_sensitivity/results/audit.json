@@ -1,0 +1,25 @@
+{
+  "native_manifest_sha256": "7e2a5ce7f3e2c55f035abdd135de88db789cf1871f5dac4c7722289b593aa678",
+  "training_pass_ids_identical": true,
+  "release_group_28_native_sequences": {
+    "28": 89,
+    "29": 69
+  },
+  "first_row_of_extra_native_sequence_0based": 2471,
+  "training_selected_depth": 63,
+  "test_sweeps": 778,
+  "ordered_radio_commands_changed": 30,
+  "first_last_changed_release_rows": [
+    2471,
+    2500
+  ],
+  "radio_new_misses": 0,
+  "radio_repairs": 0,
+  "native_reset_trace_verification": {
+    "decisions_checked": 778,
+    "unprobed_values_perturbed": 48236,
+    "perturbed_command_changes": 0,
+    "episodes_replayed_in_isolation": 10,
+    "isolated_episode_command_changes": 0
+  }
+}

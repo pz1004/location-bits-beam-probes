@@ -1,0 +1,17 @@
+scenario,encoder,sweeps,fixed_pair_misses,menu_misses,menu_covers_pair_miss,pair_covers_menu_miss,net_menu_advantage,wrong_choices,missed_possible_repairs,wrong_choices_on_pair_success,gps_wins,fixed_pair_wins,both_miss,both_succeed,gps_misses,gps_minus_fixed_misses
+2,equal_frequency,778,448,250,279,81,198,49,14,35,265,116,183,214,299,-149
+2,learned,778,448,243,210,5,205,80,6,74,204,79,244,251,323,-125
+3,equal_frequency,369,110,77,33,0,33,33,17,16,16,16,94,243,110,0
+3,learned,369,110,64,50,4,46,44,19,25,31,29,79,230,108,-2
+4,equal_frequency,403,127,63,68,4,64,78,32,46,36,50,91,226,141,14
+4,learned,403,127,67,60,0,60,63,26,37,34,37,93,239,130,3
+5,equal_frequency,544,311,215,111,15,96,49,34,15,77,30,234,203,264,-47
+5,learned,544,311,196,125,10,115,53,25,28,100,38,211,195,249,-62
+6,equal_frequency,186,76,49,29,2,27,6,4,2,25,4,51,106,55,-21
+6,learned,186,76,43,40,7,33,3,0,3,40,10,36,100,46,-30
+7,equal_frequency,162,32,16,16,0,16,25,11,14,5,14,27,116,41,9
+7,learned,162,32,10,24,2,22,28,14,14,10,16,22,114,38,6
+8,equal_frequency,907,367,238,164,35,129,112,42,70,122,105,245,435,350,-17
+8,learned,907,367,238,164,35,129,120,65,55,99,90,268,450,358,-9
+34,equal_frequency,810,75,37,44,6,38,131,10,121,34,127,41,608,168,93
+34,learned,810,75,39,44,8,36,123,17,106,27,114,48,621,162,87

@@ -1,0 +1,55 @@
+# Local environments and generated Python files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local editors and credentials
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*
+.netrc
+kaggle.json
+
+# Working manuscripts and precursor literature survey
+/output/
+/survey/
+/comments.md
+
+# Keep the public documentation in the root README. The blind protocol is a
+# byte-verified input to the original registration and must keep its path.
+/experiments/**/*.md
+!/experiments/location_crossover/scenario34_plan.md
+
+# Earlier exploratory work outside the submitted study.
+/experiments/location_crossover/geometry_pilot/
+/experiments/location_crossover/transfer_matched/
+/experiments/location_crossover/transfer_asymmetry/results/
+/experiments/location_crossover/transfer_asymmetry/*.png
+/experiments/location_crossover/transfer_asymmetry/plot.py
+/experiments/location_crossover/transfer_asymmetry/pass_weight_sensitivity.py
+/experiments/location_crossover/transfer_32_33/pose_*
+/experiments/location_crossover/acquisition_tracking/figures/
+/experiments/location_crossover/acquisition_tracking/plot_menu.py
+
+# External releases, optional weights, and regenerated analysis runs
+/data/
+/position-data/
+/deepsense-transfer/
+/runs/
+/.cache/
+*.npy
+*.npz
+*.zip
+*.ply
+*.onnx
+*.pth
+/experiments/location_crossover/geometry_pilot/results/camera_anchors_32.jpg
+/experiments/location_crossover/geometry_pilot/results/camera_anchors_33.jpg

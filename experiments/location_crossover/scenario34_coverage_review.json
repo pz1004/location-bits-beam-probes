@@ -1,0 +1,113 @@
+{
+  "design": "Each historical pass table defines a hypothetical iid population, uniform on its archived passes. Each outer study draws passes with replacement. Simultaneous coverage means that the two risk-difference bands both contain the known ratios of population total miss differences to sweeps.",
+  "eight_pass_inner": "Exact 95th percentile of the maximum absolute centered difference across both comparisons. All 6,435 multiplicity vectors are weighted by their ordered-draw counts out of 8^8.",
+  "original_pass_count_inner": "Original max-deviation band with sampled inner draws and successive integer seeds.",
+  "limits": "Simulation uncertainty quantifies repeated draws from these two empirical populations. These are neither coverage estimates for Scenario 34 nor corrected intervals for the original recordings. Inputs contain only previously published pass counts from Scenarios 32 and 33.",
+  "historical_examples": [
+    {
+      "fitted_on": 32,
+      "historical_target": 33,
+      "input_sha256": "d4f30492af7349785c7b3d7e729452f0627aa1cea45543eeab7c86e18e20057b",
+      "population_pass_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "known_joint_target_pp": {
+        "learned_minus_equal": -10.289047997878546,
+        "learned_minus_radio": -2.81092548395651
+      },
+      "eight_pass": {
+        "outer_seed": 20261188,
+        "outer_studies": 10000,
+        "joint_hits": 7511,
+        "joint_coverage_pct": 75.11,
+        "monte_carlo_se_pp": 0.43237575093892583,
+        "wilson_95_monte_carlo_pct": [
+          74.25302476154535,
+          75.94769084027926
+        ]
+      },
+      "original_pass_count": {
+        "passes_per_study": 18,
+        "outer_seed": 20261288,
+        "inner_seed_first_study": 20294121,
+        "inner_draws_per_study": 3000,
+        "outer_studies": 2000,
+        "joint_hits": 1846,
+        "joint_coverage_pct": 92.30000000000001,
+        "monte_carlo_se_pp": 0.5961165993327143,
+        "wilson_95_monte_carlo_pct": [
+          91.04884888455166,
+          93.38896891545436
+        ]
+      }
+    },
+    {
+      "fitted_on": 33,
+      "historical_target": 32,
+      "input_sha256": "35545ad43cf0431fd0411a172995ca7cb7695fb1b887144a18d1410f034c0a14",
+      "population_pass_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17
+      ],
+      "known_joint_target_pp": {
+        "learned_minus_equal": 6.446335078534031,
+        "learned_minus_radio": 9.325916230366492
+      },
+      "eight_pass": {
+        "outer_seed": 20261187,
+        "outer_studies": 10000,
+        "joint_hits": 6731,
+        "joint_coverage_pct": 67.31,
+        "monte_carlo_se_pp": 0.46908036624868454,
+        "wilson_95_monte_carlo_pct": [
+          66.38412486893101,
+          68.22258110747617
+        ]
+      },
+      "original_pass_count": {
+        "passes_per_study": 15,
+        "outer_seed": 20261287,
+        "inner_seed_first_study": 20293121,
+        "inner_draws_per_study": 3000,
+        "outer_studies": 2000,
+        "joint_hits": 1714,
+        "joint_coverage_pct": 85.7,
+        "monte_carlo_se_pp": 0.7827866886962246,
+        "wilson_95_monte_carlo_pct": [
+          84.09727185204538,
+          87.16585097207316
+        ]
+      }
+    }
+  ]
+}

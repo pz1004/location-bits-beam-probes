@@ -1,0 +1,15 @@
+scenario,mode,passes,sweeps,fixed_misses,selected_radio_misses,encoder,fixed_observed_bits,fixed_within_bits,fixed_adjusted_bits,selected_observed_bits,selected_within_bits,selected_bonferroni_within_bits,selected_adjusted_bits,selected_bonferroni_adjusted_bits
+2,63,9,778,448,336,equal_frequency,1,2,2,2,3,3,4,3
+2,63,9,778,448,336,learned,1,2,2,2,3,3,3,3
+3,63,13,369,110,89,equal_frequency,2,>4,>4,4,>4,>4,>4,>4
+3,63,13,369,110,89,learned,2,>4,>4,>4,>4,>4,>4,>4
+4,63,18,403,127,112,equal_frequency,3,4,>4,3,>4,>4,>4,>4
+4,63,18,403,127,112,learned,3,3,>4,3,>4,>4,>4,>4
+5,63,8,544,311,248,equal_frequency,2,>4,>4,3,>4,>4,>4,>4
+5,63,8,544,311,248,learned,2,>4,>4,3,>4,>4,>4,>4
+6,63,3,186,76,81,equal_frequency,2,>4,>4,1,>4,>4,>4,>4
+6,63,3,186,76,81,learned,1,>4,>4,1,>4,>4,>4,>4
+7,fixed,16,162,32,32,equal_frequency,>4,>4,>4,>4,>4,>4,>4,>4
+7,fixed,16,162,32,32,learned,>4,>4,>4,>4,>4,>4,>4,>4
+8,fixed,21,907,367,367,equal_frequency,2,>4,>4,2,>4,>4,>4,>4
+8,fixed,21,907,367,367,learned,2,>4,>4,2,>4,>4,>4,>4

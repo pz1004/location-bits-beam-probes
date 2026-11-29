@@ -1,0 +1,23 @@
+{
+  "scenario": 8,
+  "encoder": "equal_frequency",
+  "analysis": "post hoc",
+  "bits": 1,
+  "probes": 2,
+  "middle_cut": -3.665042522049988e-06,
+  "pair_below_cut": [
+    6,
+    16
+  ],
+  "pair_at_or_above_cut": [
+    47,
+    57
+  ],
+  "passes": 21,
+  "sweeps": 907,
+  "identical_stronger_powers": 907,
+  "identical_miss_flags": 907,
+  "recoded_misses": 251,
+  "best_fixed_pair_misses": 364,
+  "fewer_misses_than_best_fixed_pair": 113
+}

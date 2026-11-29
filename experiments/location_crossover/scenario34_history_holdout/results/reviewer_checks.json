@@ -1,0 +1,395 @@
+{
+  "original_blind_comparison": {
+    "freeze_sha256": "dc9a9983a8150ee899995679c56a53dd5c0ef604f75d4c085ef143a12c44ab08",
+    "actions_sha256": "10f3183051056b6083b109d352a75e513116dd83eee7a069800028809ab965ba",
+    "committed_actions": 814,
+    "scored_sweeps": 810,
+    "contributing_passes": 8,
+    "misses": {
+      "learned": 162,
+      "equal": 168,
+      "radio": 75
+    }
+  },
+  "post_hoc_beam_40_control": {
+    "comparison": "Post hoc. Choose beam 40 in bin 2 with at least three prior GPS timestamps. Use the frozen fine-GPS command elsewhere.",
+    "archive_sha256": {
+      "actions.csv": "d4e7547cce6e4b47fd115b89223d3986196362592fa4d158f9014ecb30895e81",
+      "freeze.json": "780a6f83bb1239a504708eb4a7b89b78ecb04a6b62f4b71317846067c10c371e",
+      "score/outcomes.csv": "4c3a6cec63f47df74d6d3285d13448ca44ffc8d3804507bda86b95c10836b620",
+      "score/summary.json": "1b55b389eb49618ba9caa73b9beb311c529c20874d19956f70161daf16429dc9",
+      "score/gap_sweeps.csv": "ce59da0b84b4c6bd8862eef5cd38cd7592a757a17f3962fa4f6f5e59cbe8fff1"
+    },
+    "blind_gap_sweeps_sha256": "4e712562d410a952c173a3eb459467a179bbc1a16b676dbfc3fc0fcde9a9779d",
+    "totals": {
+      "sweeps": 267,
+      "control_eligible": 90,
+      "history_chose_40_when_eligible": 58,
+      "fine_misses": 83,
+      "control_misses": 62,
+      "history_misses": 61,
+      "radio_misses": 44,
+      "differing_history_control_commands": 32,
+      "history_repairs_vs_control": 5,
+      "history_new_misses_vs_control": 4
+    },
+    "by_pass": [
+      {
+        "pass_id": 28,
+        "sweeps": 11,
+        "control_eligible": 0,
+        "history_chose_40_when_eligible": 0,
+        "fine_misses": 1,
+        "control_misses": 1,
+        "history_misses": 1,
+        "radio_misses": 0,
+        "differing_history_control_commands": 0,
+        "history_repairs_vs_control": 0,
+        "history_new_misses_vs_control": 0
+      },
+      {
+        "pass_id": 30,
+        "sweeps": 93,
+        "control_eligible": 12,
+        "history_chose_40_when_eligible": 0,
+        "fine_misses": 37,
+        "control_misses": 40,
+        "history_misses": 37,
+        "radio_misses": 39,
+        "differing_history_control_commands": 12,
+        "history_repairs_vs_control": 3,
+        "history_new_misses_vs_control": 0
+      },
+      {
+        "pass_id": 31,
+        "sweeps": 57,
+        "control_eligible": 37,
+        "history_chose_40_when_eligible": 37,
+        "fine_misses": 23,
+        "control_misses": 6,
+        "history_misses": 6,
+        "radio_misses": 3,
+        "differing_history_control_commands": 0,
+        "history_repairs_vs_control": 0,
+        "history_new_misses_vs_control": 0
+      },
+      {
+        "pass_id": 32,
+        "sweeps": 56,
+        "control_eligible": 30,
+        "history_chose_40_when_eligible": 10,
+        "fine_misses": 15,
+        "control_misses": 10,
+        "history_misses": 12,
+        "radio_misses": 2,
+        "differing_history_control_commands": 20,
+        "history_repairs_vs_control": 2,
+        "history_new_misses_vs_control": 4
+      },
+      {
+        "pass_id": 33,
+        "sweeps": 12,
+        "control_eligible": 0,
+        "history_chose_40_when_eligible": 0,
+        "fine_misses": 0,
+        "control_misses": 0,
+        "history_misses": 0,
+        "radio_misses": 0,
+        "differing_history_control_commands": 0,
+        "history_repairs_vs_control": 0,
+        "history_new_misses_vs_control": 0
+      },
+      {
+        "pass_id": 35,
+        "sweeps": 38,
+        "control_eligible": 11,
+        "history_chose_40_when_eligible": 11,
+        "fine_misses": 7,
+        "control_misses": 5,
+        "history_misses": 5,
+        "radio_misses": 0,
+        "differing_history_control_commands": 0,
+        "history_repairs_vs_control": 0,
+        "history_new_misses_vs_control": 0
+      }
+    ],
+    "passes_without_scored_targets": [
+      29,
+      34
+    ]
+  },
+  "training_pass_deletion": {
+    "training_rf_files_opened": 3329,
+    "complete_training_power_sha256_float64_le": "5552b7a13d07e078f7a59e7f95d4b1ad3a9acb74a060a1f71c5b3bf292d8d2db",
+    "full_bin_2_rule": {
+      "frozen": 24,
+      "availability": 24,
+      "split": {
+        "feature": "along_m",
+        "threshold_m": 0.00909889480894023,
+        "lower": 40,
+        "upper": 24
+      },
+      "complete_with_history": 252,
+      "support_passes": [
+        5,
+        7,
+        13,
+        15,
+        17,
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    "held_out_gps_actions_verified": 268,
+    "held_out_bin_2_actions_with_history": 90,
+    "full_history_switches_over_fine_gps": 58,
+    "refit_split_counts": {
+      "along_m": 4,
+      "cross_m": 4,
+      "no_split": 1
+    },
+    "training_pass_deletions": [
+      {
+        "omitted_training_pass": 5,
+        "omitted_eligible_training_sweeps": 17,
+        "refitted_bin_2_rule": {
+          "frozen": 24,
+          "availability": 40,
+          "split": {
+            "feature": "cross_m",
+            "threshold_m": 2.9988737490161514,
+            "lower": 40,
+            "upper": 24
+          },
+          "complete_with_history": 235,
+          "support_passes": [
+            7,
+            13,
+            15,
+            17,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        "active_commands_different_from_full_history": 14,
+        "active_commands_different_from_fine_gps": 72
+      },
+      {
+        "omitted_training_pass": 7,
+        "omitted_eligible_training_sweeps": 9,
+        "refitted_bin_2_rule": {
+          "frozen": 24,
+          "availability": 40,
+          "split": {
+            "feature": "along_m",
+            "threshold_m": 0.008925895552997772,
+            "lower": 40,
+            "upper": 24
+          },
+          "complete_with_history": 243,
+          "support_passes": [
+            5,
+            13,
+            15,
+            17,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        "active_commands_different_from_full_history": 0,
+        "active_commands_different_from_fine_gps": 58
+      },
+      {
+        "omitted_training_pass": 13,
+        "omitted_eligible_training_sweeps": 5,
+        "refitted_bin_2_rule": {
+          "frozen": 24,
+          "availability": 24,
+          "split": {
+            "feature": "along_m",
+            "threshold_m": 0.009781413068682096,
+            "lower": 40,
+            "upper": 24
+          },
+          "complete_with_history": 247,
+          "support_passes": [
+            5,
+            7,
+            15,
+            17,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        "active_commands_different_from_full_history": 0,
+        "active_commands_different_from_fine_gps": 58
+      },
+      {
+        "omitted_training_pass": 15,
+        "omitted_eligible_training_sweeps": 18,
+        "refitted_bin_2_rule": {
+          "frozen": 24,
+          "availability": 24,
+          "split": {
+            "feature": "cross_m",
+            "threshold_m": 0.00297065870767936,
+            "lower": 24,
+            "upper": 40
+          },
+          "complete_with_history": 234,
+          "support_passes": [
+            5,
+            7,
+            13,
+            17,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        "active_commands_different_from_full_history": 20,
+        "active_commands_different_from_fine_gps": 78
+      },
+      {
+        "omitted_training_pass": 17,
+        "omitted_eligible_training_sweeps": 113,
+        "refitted_bin_2_rule": {
+          "frozen": 24,
+          "availability": 24,
+          "split": null,
+          "complete_with_history": 139,
+          "support_passes": [
+            5,
+            7,
+            13,
+            15,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        "active_commands_different_from_full_history": 58,
+        "active_commands_different_from_fine_gps": 0
+      },
+      {
+        "omitted_training_pass": 23,
+        "omitted_eligible_training_sweeps": 43,
+        "refitted_bin_2_rule": {
+          "frozen": 24,
+          "availability": 40,
+          "split": {
+            "feature": "cross_m",
+            "threshold_m": 0.0025090136196653234,
+            "lower": 24,
+            "upper": 40
+          },
+          "complete_with_history": 209,
+          "support_passes": [
+            5,
+            7,
+            13,
+            15,
+            17,
+            24,
+            25,
+            26
+          ]
+        },
+        "active_commands_different_from_full_history": 20,
+        "active_commands_different_from_fine_gps": 78
+      },
+      {
+        "omitted_training_pass": 24,
+        "omitted_eligible_training_sweeps": 9,
+        "refitted_bin_2_rule": {
+          "frozen": 24,
+          "availability": 40,
+          "split": {
+            "feature": "along_m",
+            "threshold_m": 0.007121662261738229,
+            "lower": 40,
+            "upper": 24
+          },
+          "complete_with_history": 243,
+          "support_passes": [
+            5,
+            7,
+            13,
+            15,
+            17,
+            23,
+            25,
+            26
+          ]
+        },
+        "active_commands_different_from_full_history": 0,
+        "active_commands_different_from_fine_gps": 58
+      },
+      {
+        "omitted_training_pass": 25,
+        "omitted_eligible_training_sweeps": 24,
+        "refitted_bin_2_rule": {
+          "frozen": 24,
+          "availability": 40,
+          "split": {
+            "feature": "cross_m",
+            "threshold_m": 0.0027721230648063136,
+            "lower": 24,
+            "upper": 40
+          },
+          "complete_with_history": 228,
+          "support_passes": [
+            5,
+            7,
+            13,
+            15,
+            17,
+            23,
+            24,
+            26
+          ]
+        },
+        "active_commands_different_from_full_history": 20,
+        "active_commands_different_from_fine_gps": 78
+      },
+      {
+        "omitted_training_pass": 26,
+        "omitted_eligible_training_sweeps": 14,
+        "refitted_bin_2_rule": {
+          "frozen": 24,
+          "availability": 40,
+          "split": {
+            "feature": "along_m",
+            "threshold_m": 0.007184560462989522,
+            "lower": 40,
+            "upper": 24
+          },
+          "complete_with_history": 238,
+          "support_passes": [
+            5,
+            7,
+            13,
+            15,
+            17,
+            23,
+            24,
+            25
+          ]
+        },
+        "active_commands_different_from_full_history": 0,
+        "active_commands_different_from_fine_gps": 58
+      }
+    ]
+  }
+}

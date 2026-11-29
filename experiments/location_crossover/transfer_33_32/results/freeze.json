@@ -1,0 +1,89 @@
+{
+  "freeze_utc": "2026-11-21T13:50:45.414457+00:00",
+  "train": 33,
+  "test": 32,
+  "train_gps_eligible": 3809,
+  "train_scored_for_fit": 3771,
+  "train_pass_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "target_actions": 3076,
+  "beam_index_base": 0,
+  "models": {
+    "projection": {
+      "center_lat_lon": [
+        33.424184548996244,
+        -111.93500585454841
+      ],
+      "east_scale": 0.8346154309737008,
+      "axis": [
+        0.9831666943714881,
+        -0.18271084006878452
+      ]
+    },
+    "radio_pair": [
+      14,
+      21
+    ],
+    "equal": {
+      "cuts": [
+        -7.49416039771812e-05,
+        1.5676891430585795e-05,
+        0.00010639291400395223
+      ],
+      "beams": [
+        27,
+        21,
+        19,
+        11
+      ]
+    },
+    "learned": {
+      "cuts": [
+        -0.00010221328149564355,
+        4.4905971810405156e-05,
+        0.00013930315131234532
+      ],
+      "beams": [
+        32,
+        22,
+        15,
+        8
+      ]
+    }
+  },
+  "code_and_input_sha256": {
+    "experiments/location_crossover/transfer_32_33/protocol.json": "8ecf094978c009d492e5b05ddf4242884f7f2f8d14500cfa2e1b00c12a7a217a",
+    "experiments/location_crossover/transfer_32_33/clock_check.py": "8f148e9096cad5e108d0071eec30a43ab6ebbb4e6b8f6e063cc6fcd2cdeea3a2",
+    "experiments/location_crossover/transfer_32_33/index_check.py": "3d011d4ee237e20afaa2064896164e126eefc8063dadc5456fcd90b5280bbaf8",
+    "experiments/location_crossover/transfer_32_33/replay.py": "c9a6a7e7957eb3b9a89ab7945746e61a6e8367c978d72de90bb7d6a29694a20d",
+    "experiments/location_crossover/run.py": "49b2a07b32d4d1d1d09cb5c30f26f4703c500a6039272a0274faab7bb0e74cb7",
+    "experiments/location_crossover/intervals.py": "00ba3fc017ef3ccfa7abdd5ea9401b5997ca7b86fab416577569c3d875571c9c",
+    "experiments/location_crossover/protocol.json": "18cc91eaa3e913eaddef7d9992e12149ff8ab53ddbd30276e4423bceb5ae9253",
+    "baselines/road_segments.py": "d59003a65c4fd670887346bed6f12f0dc6887bd2988c3c9a81a272c99ca6d231",
+    "baselines/location_bits.py": "512fec05b78c59ac02c6793f7d11c2dd8ab7a7c794836b7471465871133091a5",
+    "32/scenario32/scenario32_dev.csv": "955e124d1c18a0f1e48c4e87a218a9dd93d23132ef74f10738bd890528a54ecf",
+    "33/scenario33/scenario33_dev.csv": "855c0753ddac43ea06426735075ace8318ececdc1ae9d1369dfdbf19cdabf1d3",
+    "ml_challenge_dev_radar_pos.csv": "3201fc170831bf7c35bd411c74be53a5025f492f19fe05d07331429062e6823c",
+    "reverse/protocol.json": "e727ca67e9e4ef8951dcfd73d523dcc2821b63ba9869aad374bdf9f5a32217af",
+    "reverse/replay.py": "9e98c1518fa24e256c33320769136087977a373fe5e18ead7c9020e853f71522"
+  },
+  "action_sha256": "be963898368b541b66275168408ed53fc74d47548ddc4935637ebdfadab36731"
+}

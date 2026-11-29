@@ -1,0 +1,30 @@
+{
+  "name": "Location-report crossover for one-shot roadside receive-beam acquisition",
+  "freeze_date_kst": "2026-11-21",
+  "status_at_freeze": "Pilot scenarios 1 and 9 had been scored. Scenarios 2 through 8 had not been scored for this comparison.",
+  "dataset": "https://github.com/jmoraispk/Position-Beam-Prediction",
+  "commit": "a95188eb527b94cc93d83e0b56d0f8cc27ae4dbf",
+  "frozen_source_sha256": {
+    "baselines/location_bits.py": "512fec05b78c59ac02c6793f7d11c2dd8ab7a7c794836b7471465871133091a5",
+    "baselines/road_segments.py": "d59003a65c4fd670887346bed6f12f0dc6887bd2988c3c9a81a272c99ca6d231"
+  },
+  "scenarios": [2, 3, 4, 5, 6, 7, 8],
+  "bits": [0, 1, 2, 3, 4],
+  "split": "Fit separately in each scenario on its earliest floor(3G/4) of G complete pass IDs in recording order. Score all frames of the remaining complete passes. Fix all models before test scoring. Do not tune on or combine test scenarios.",
+  "features": "Raw unit2_loc projected onto the training-only road axis as in baselines/location_bits.py. Both ends are assumed to know the scenario-specific encoder, and an existing control channel carries the fixed-length bin ID before probing. Each frame is a hypothetical acquisition with no history.",
+  "failure_threshold_db": 3.0,
+  "risk": "Frame-weighted fraction of test acquisitions whose raw linear best-of-64 power divided by best preselected probed power exceeds 3 dB (10 log10). Count equality as success. No noise-floor correction.",
+  "radio_reference": "At zero location bits, preselect the distinct pair of beams with the greatest training-frame coverage at the loss threshold, enumerating all 2016 pairs. Use the lexicographically earliest pair in ties. Use the better of those two measurements on each test frame.",
+  "equal_frequency": "At budget b take training quantiles j/2^b along the road, remove duplicate cut coordinates, and assign coordinates equal to a cut to the right. Choose the most covering single beam per segment on training data, lowest index on a tie. Use the train-global best single beam in empty segments.",
+  "learned": "Learn at most 2^b contiguous intervals by dynamic programming over the distinct training coordinate quantiles j/64, j=1..63. Keep the lowest cut with a particular nonempty training split. Require at least max(5, ceil(0.01*N)) training observations per segment, or one segment if N is smaller. Maximize total training-frame coverage. On ties use fewer segments, then the earliest predecessor, then the lowest beam index. Equal-to-cut coordinates go right. Charge the fixed budget b regardless of unused codes.",
+  "margin_pp": 0.0,
+  "crossover": "For each method and scenario, delta_b is one-probe risk at b bits minus the fixed no-location two-probe risk. The observed crossover is the smallest tested b with delta_b <= 0. If no tested b qualifies, report >4. Do not enforce monotonicity on held-out outcomes.",
+  "confidence": 0.95,
+  "bootstrap_draws": 100000,
+  "bootstrap_seed_base": 20261121,
+  "minimum_test_passes_for_bootstrap": 8,
+  "uncertainty": "Within each scenario, condition on fitted models. Resample G_test complete held-out passes with replacement per draw, using numpy.random.default_rng(bootstrap_seed_base + scenario).integers(G_test, size=(bootstrap_draws, G_test)). Keep all frames and shared draws for every comparison. Recompute ratio-of-summed-counts differences on each draw. Include both methods versus radio and learned minus equal-frequency at all 5 budgets in one family. Use the 95th percentile (higher order statistic) of the maximum absolute centered difference over the family as a common half-width. Intersect each two-sided band with [-1,1]. Model-identical zero-bit learned-minus-equal contrast is identically zero. Bands are approximate, simultaneous within a scenario, with no claim of simultaneous coverage across seven scenarios. The working sampling assumption is exchangeability of held-out passes within a scenario.",
+  "crossover_interval": "Invert the simultaneous bands. The lower endpoint is the first b with lower band <= 0, and the upper endpoint is the first b with upper band <= 0. Use >4 if the relevant endpoint is absent. The upper endpoint is the smallest budget demonstrated to match. An upper endpoint >4 alone means no demonstrated match. Lower endpoint >4 supports no crossover in the tested range.",
+  "small_sample": "With fewer than eight held-out passes, report the point estimates and use the full parameter ranges for uncertainty: risk differences [-1,1] and budget [0,>4]. The common zero-bit between-method difference remains exactly zero. No bootstrap precision claim for this case.",
+  "outputs": "Publish the observed crossover and uncertainty range for both methods, test-pass and frame counts, fixed-pair risk, all risks and paired difference bands by bit budget, per-pass miss counts, and the fitted cuts and beam indices for audit."
+}

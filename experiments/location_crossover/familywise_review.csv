@@ -1,0 +1,15 @@
+scenario,method,test_passes,original_demonstrated_bits,seven_scenario_demonstrated_bits,seven_scenario_smallest_upper_vs_radio_pp
+2,equal_frequency,9,2,2,-18.640093786635404
+2,learned,9,2,2,-14.784052655530006
+3,equal_frequency,13,>4,>4,2.8044108027287176
+3,learned,13,>4,>4,3.346416222782918
+4,equal_frequency,18,4,>4,0.4637989944525994
+4,learned,18,3,>4,0.9600769100853543
+5,equal_frequency,8,>4,>4,8.979457541771572
+5,learned,8,>4,>4,10.450045777065686
+6,equal_frequency,3,>4,>4,100.0
+6,learned,3,>4,>4,100.0
+7,equal_frequency,16,>4,>4,14.033761652809273
+7,learned,16,>4,>4,12.799193751574705
+8,equal_frequency,21,>4,>4,3.5861551335513537
+8,learned,21,>4,>4,1.6015906352051572

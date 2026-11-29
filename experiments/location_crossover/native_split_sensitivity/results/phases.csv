@@ -1,0 +1,7 @@
+case,phase,sweeps,radio_restarts,fixed,selected,equal_frequency,learned
+released_groups_released_actions,cluster_first_target,9,9,4,4,3,3
+released_groups_released_actions,continuation,769,0,444,332,296,320
+native_sequences_released_actions,cluster_first_target,10,9,5,5,3,3
+native_sequences_released_actions,continuation,768,0,443,331,296,320
+native_sequences_native_reset,cluster_first_target,10,10,5,5,3,3
+native_sequences_native_reset,continuation,768,0,443,331,296,320

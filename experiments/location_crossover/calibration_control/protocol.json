@@ -1,0 +1,12 @@
+{
+  "status": "Retrospective coordinate-input control on the previously inspected held-out cohorts",
+  "scenarios": [3, 8],
+  "calibrated_policy_sha256": "3701e27566f92097b39e3b257aca938d479f681d18c2b975ce1e8668a8c23108",
+  "raw_policy_sha256": "36cba58ed13723bc4a8ec74be6a84487f13f79cd7166dae88211fc6e69979d21",
+  "raw_passes_sha256": "c9ac6ebc85190f4dcb0c1a58e2a41cd114e947f5764c4a99866f99d42ae544ad",
+  "calibrated_passes_sha256": "728a3621be5ddafec1a95078ebd861ab8bd006286dbc9eb246f07cc505ead217",
+  "radio_sweeps_sha256": "57d532c2cb5aba82ec3fe88e8dde8c9fa65000ed0daabd04d9ca11dcb7e4c6ca",
+  "estimator": "In a common local north/east frame centered at the mean raw training latitude, compute released calibrated minus raw GPS for each training sweep. Average within each training pass, then take the componentwise median over those pass means. Apply exactly that one translation to every raw test location in the translated arm.",
+  "coordinate_arms": "Hold the calibrated map, its training-only road projection, learned cuts and one beam per code fixed for all three test inputs: raw, raw plus the training-median translation, released calibrated. Apply the archived raw map to raw GPS separately to reproduce raw/raw reference counts. Keep the training-selected radio pair fixed throughout.",
+  "uncertainty": "Use the parent paired whole-pass 100000-draw bootstrap, sweep weighting and original seed. Joint max-absolute-deviation bands within each scenario cover translated minus raw, released minus raw, and released minus translated across both encoders and all five budgets of the fixed calibrated map. At zero bits all three input arms have identical commands by design. Retain zero-width bands for these structural zeros. These descriptive retrospective intervals condition on fitted maps and translation and do not cover selection across scenarios."
+}

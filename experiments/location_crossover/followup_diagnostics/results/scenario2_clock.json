@@ -1,0 +1,20 @@
+{
+  "mirror": "https://www.kaggle.com/datasets/haythemkrid/deepsense6g-scenario-02/versions/1",
+  "zip_sha256": "61f92eb0e3b1bcc8b2ba35737a59fdfe7ba639f63ded6a94c61e7cb32d11f5de",
+  "manifest_sha256": "7e2a5ce7f3e2c55f035abdd135de88db789cf1871f5dac4c7722289b593aa678",
+  "gathered_rows_matching_native_index_minus_one_gps_and_reversed_power": 2974,
+  "native_sequences": 34,
+  "gathered_passes": 33,
+  "native_heldout_sequences": 10,
+  "gathered_heldout_passes": 9,
+  "extra_native_boundaries_at_gathered_rows": [
+    2471
+  ],
+  "native_pass_integer_second_groups": 439,
+  "groups_with_multiple_rows": 421,
+  "groups_matching_j_times_floor_1000_over_n": 439,
+  "whole_seconds_matching_camera_filenames": 2974,
+  "gps_fixes": {
+    "3D": 2974
+  }
+}

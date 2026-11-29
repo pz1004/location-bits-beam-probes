@@ -1,0 +1,199 @@
+{
+ "freeze_sha256": "787c3208078d0834335345b8eff0d0d323e4e9e6adfa76dc059b3413bd47dadc",
+ "tracker_checks": {
+  "2": {
+   "decisions_checked": 778,
+   "unprobed_values_perturbed": 48236,
+   "perturbed_command_changes": 0,
+   "episodes_replayed_in_isolation": 9,
+   "isolated_episode_command_changes": 0
+  },
+  "34": {
+   "decisions_checked": 810,
+   "unprobed_values_perturbed": 50220,
+   "perturbed_command_changes": 0,
+   "episodes_replayed_in_isolation": 24,
+   "isolated_episode_command_changes": 0
+  },
+  "3": {
+   "decisions_checked": 369,
+   "unprobed_values_perturbed": 22878,
+   "perturbed_command_changes": 0,
+   "episodes_replayed_in_isolation": 13,
+   "isolated_episode_command_changes": 0
+  },
+  "4": {
+   "decisions_checked": 403,
+   "unprobed_values_perturbed": 24986,
+   "perturbed_command_changes": 0,
+   "episodes_replayed_in_isolation": 18,
+   "isolated_episode_command_changes": 0
+  },
+  "5": {
+   "decisions_checked": 544,
+   "unprobed_values_perturbed": 33728,
+   "perturbed_command_changes": 0,
+   "episodes_replayed_in_isolation": 8,
+   "isolated_episode_command_changes": 0
+  },
+  "6": {
+   "decisions_checked": 186,
+   "unprobed_values_perturbed": 11532,
+   "perturbed_command_changes": 0,
+   "episodes_replayed_in_isolation": 3,
+   "isolated_episode_command_changes": 0
+  },
+  "7": {
+   "decisions_checked": 162,
+   "unprobed_values_perturbed": 10044,
+   "perturbed_command_changes": 0,
+   "episodes_replayed_in_isolation": 16,
+   "isolated_episode_command_changes": 0
+  },
+  "8": {
+   "decisions_checked": 907,
+   "unprobed_values_perturbed": 56234,
+   "perturbed_command_changes": 0,
+   "episodes_replayed_in_isolation": 21,
+   "isolated_episode_command_changes": 0
+  }
+ },
+ "receiver_location_review": {
+  "gps_coordinate_groups": [
+   {
+    "coordinates": [
+     33.42034722222222,
+     -111.92915277777779
+    ],
+    "scenarios": [
+     1,
+     2
+    ]
+   },
+   {
+    "coordinates": [
+     33.41820833333333,
+     -111.92610277777779
+    ],
+    "scenarios": [
+     3,
+     4
+    ]
+   },
+   {
+    "coordinates": [
+     33.42069305555555,
+     -111.929175
+    ],
+    "scenarios": [
+     5
+    ]
+   },
+   {
+    "coordinates": [
+     33.42613333333333,
+     -111.92967222222222
+    ],
+    "scenarios": [
+     6
+    ]
+   },
+   {
+    "coordinates": [
+     33.25874861111111,
+     -111.85917777777777
+    ],
+    "scenarios": [
+     7
+    ]
+   },
+   {
+    "coordinates": [
+     33.41932083333333,
+     -111.92902222222223
+    ],
+    "scenarios": [
+     8,
+     9
+    ]
+   }
+  ],
+  "distinct_coordinates_in_2_to_8": 6,
+  "test_recordings_sharing_design_coordinates": [
+   2,
+   8
+  ],
+  "remaining_recordings": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "both_encoders_beat_all_fixed_pairs": [
+   5,
+   6
+  ],
+  "seven_recording_adjusted_matches_among_remaining": []
+ },
+ "original_scenario_2": {
+  "passes": 9,
+  "sweeps": 778,
+  "radio_misses": 448,
+  "equal_frequency": {
+   "one_bit_misses": 426,
+   "two_bit_misses": 299,
+   "first_observed_bits": 1,
+   "first_demonstrated_bits": 2,
+   "two_bit_minus_radio_pp": -19.151670951156813,
+   "simultaneous_95_ci_pp": [
+    -29.490750687123562,
+    -8.812591215190062
+   ]
+  },
+  "learned": {
+   "one_bit_misses": 427,
+   "two_bit_misses": 323,
+   "first_observed_bits": 1,
+   "first_demonstrated_bits": 2,
+   "two_bit_minus_radio_pp": -16.066838046272494,
+   "simultaneous_95_ci_pp": [
+    -26.405917782239243,
+    -5.727758310305744
+   ]
+  }
+ },
+ "original_scenario_34": {
+  "passes": 8,
+  "sweeps": 810,
+  "misses": {
+   "learned": 162,
+   "equal": 168,
+   "radio": 75
+  },
+  "nominal_bootstrap": {
+   "learned_minus_equal": {
+    "estimate_pp": -0.7407407407407408,
+    "low_pp": -7.7458033573141485,
+    "high_pp": 6.2643218758326675
+   },
+   "learned_minus_radio": {
+    "estimate_pp": 10.74074074074074,
+    "low_pp": 3.7356781241673325,
+    "high_pp": 17.74580335731415
+   }
+  },
+  "conservative": {
+   "learned_minus_equal": {
+    "estimate_pp": -0.7407407407407408,
+    "low_pp": -69.25925925925925,
+    "high_pp": 69.25925925925925
+   },
+   "learned_minus_radio": {
+    "estimate_pp": 10.74074074074074,
+    "low_pp": -98.13646975076146,
+    "high_pp": 100.0
+   }
+  }
+ }
+}
