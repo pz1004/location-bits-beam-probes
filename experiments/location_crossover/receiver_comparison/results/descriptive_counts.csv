@@ -1,0 +1,9 @@
+cohort,scenarios,encoder,sweeps,one_probe_misses,guided_misses,fixed_radio_misses,selected_radio_misses,one_minus_selected_pp,guided_minus_selected_pp
+all_same_epoch,2 3 4 5 6 7 8,equal_frequency,3349,1260,995,1471,1265,-0.149298298,-8.062108092
+all_same_epoch,2 3 4 5 6 7 8,learned,3349,1252,929,1471,1265,-0.388175575,-10.032845626
+without_design_sites,3 4 5 6 7,equal_frequency,1664,611,479,656,562,2.944711538,-4.987980769
+without_design_sites,3 4 5 6 7,learned,1664,571,417,656,562,0.540865385,-8.713942308
+earlier_gps,34,equal_frequency,810,168,63,75,63,12.962962963,0.000000000
+earlier_gps,34,learned,810,162,51,75,63,12.222222222,-1.481481481
+without_design_sites_plus_earlier_gps,3 4 5 6 7 34,equal_frequency,2474,779,542,731,625,6.224737268,-3.354890865
+without_design_sites_plus_earlier_gps,3 4 5 6 7 34,learned,2474,733,468,731,625,4.365400162,-6.345998383

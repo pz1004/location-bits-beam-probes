@@ -1,6 +1,6 @@
 # How many location bits match a second receive-beam probe?
 
-This repository replays public DeepSense 6G roadside measurements. A vehicle sends a fixed-length road-segment ID. A receiver with the same map probes the assigned beam. The primary radio comparator uses zero location bits, probes the same two training-selected beams on each target, and keeps the stronger measurement. A miss is a power loss **greater than 3 dB** relative to the strongest of 64 beams in that sweep. All policies use the same eligible targets.
+This repository replays public DeepSense 6G roadside measurements to ask whether a short GPS message can save one receive-beam probe and what it adds when the receiver uses both probes. The vehicle and receiver share a road-segment map. The original radio comparator uses zero location bits, probes the same two training-selected beams on each target, and keeps the stronger measurement. A miss is a power loss **greater than 3 dB** relative to the strongest of 64 beams in that sweep. The receivers are scored on the same eligible targets.
 
 ## Findings
 
@@ -11,10 +11,10 @@ This repository replays public DeepSense 6G roadside measurements. A vehicle sen
 
 - **Scenario 2.** One bit first beat fixed radio by observed count (426 and 427 misses). Two bits first met the prespecified rule for both encoders, a simultaneous upper 95% limit at or below zero for GPS minus radio. Both encoders won on all nine held-out passes. Only Scenario 2 retained a match after adjustment across seven recordings. [Pass counts](experiments/location_crossover/results/pass_misses.csv) · [Adjusted results](experiments/location_crossover/familywise_review.csv)
 - **Blind Scenario 34.** The first 23 available passes trained the policies. Earlier GPS determined the commands for the last eight before test RF was opened. Learned GPS incurred 87 excess misses, or +10.74 percentage points. The nominal simultaneous pass-bootstrap interval was [+3.74, +17.75] and the conservative conditional interval was [−98.14, +100]. Only two bits were tested. The crossover budget remains unknown. [Blind scores and intervals](experiments/location_crossover/scenario34_results/score/results.json)
-- **Tracking and guided probing, retrospective.** With one GPS probe, neither two-bit encoder established adjusted superiority over validation-selected radio across eight recordings. Against Scenario 2’s depth-63 tracker, equal-frequency GPS first qualified at four bits under the common-width band and three under the Bonferroni sensitivity, with either pass grouping. In Scenario 34, spending a second GPS-guided probe repaired 111 of 123 wrong learned choices. Guided GPS missed 51/810 versus 63/810 for tracking (adjusted interval [−6.19, +3.23] percentage points). Tracking had lower mean loss, 0.88 vs. 1.05 dB. [Budget and grouping results](experiments/location_crossover/native_split_sensitivity/results/crossovers.csv) · [Guided comparisons](experiments/location_crossover/guided_probes/results/inference/contrasts.csv) · [Loss distributions](experiments/location_crossover/loss_distributions/results/)
-- **Finite-cohort minima, post hoc.** A fixed decoder with one bit and one probe can command at most two beams. Probing both covers every success of that decoder. Both frozen two-bit encoders beat all 2,016 fixed pairs on each of Scenarios 2, 5, 6 and 8, establishing an exact two-bit minimum on those sweeps. With **two** guided probes in Scenario 8, one bit identified the unordered pair and reproduced all 907 equal-frequency powers, with 251 misses versus 364 for the best fixed pair in hindsight. Only Scenario 8 showed adjusted guided superiority, against fixed radio. [All pairs](experiments/location_crossover/all_pairs_review.csv) · [One-bit recoding](experiments/location_crossover/guided_probes/scenario8_recoding.json)
+- **Using both probes, retrospective.** With two probes each, learned GPS had fewer observed misses than validation-selected radio in eight of eight recordings. Equal-frequency GPS won seven and tied one. Only Scenario 8 cleared the adjusted superiority rule, against fixed radio. On the 1,664 same-epoch sweeps outside design-shared locations, one-probe GPS incurred 49 / 9 more misses than selected radio, while guided two-probe GPS saved 83 / 145 (equal-frequency / learned). In earlier-GPS Scenario 34, guided learned GPS missed 51/810 versus 63/810 for tracking, yet had higher mean loss, 1.05 vs. 0.88 dB. [Guided comparisons](experiments/location_crossover/guided_probes/results/inference/contrasts.csv) · [Paired uncertainty and site sensitivity](experiments/location_crossover/receiver_comparison/results/)
+- **How many messages name the actions, post hoc.** Four of the 16 frozen guided maps use only two distinct unordered beam pairs. One bit reproduced every stronger-beam power for learned GPS in Scenario 3, both encoders in Scenario 4 and equal-frequency GPS in Scenario 8. These maps saved 39, 36, 44 and 113 misses, respectively, against the best of 2,016 fixed pairs in hindsight. Scenarios 3 and 4 share a receiver location. With **one probe** and a fixed decoder, beating every fixed pair on the recorded cohorts required two bits in Scenarios 2, 5, 6 and 8. [Action codebooks and outcomes](experiments/location_crossover/guided_probes/recoding_results/) · [All fixed pairs](experiments/location_crossover/all_pairs_review.csv)
 
-Scenarios 2 and 8 each shared a receiver location with a design recording. The nominal bootstrap conditions on fitted policies and resamples held-out passes within a recording. With few passes it can undercover. The conservative interval assumes independent passes and conditions on committed commands. Probe counts and relative power loss were measured. A deployment claim about time saved would also require message delivery, switching and dwell times.
+Scenarios 2 and 8 each shared a receiver location with a design recording. With equal weight per same-epoch recording, the two guided encoders reduced 3 dB misses against selected radio by 7.58 and 10.02 percentage points. The nominal pass-bootstrap intervals excluded zero for both. The independent-pass bounds allowed effects of either sign. The bootstrap conditions on the fitted policies and can undercover with few passes. The original blind bound used the committed commands. The retrospective bound for adaptive radio allows its commands to vary with earlier powers. Probe counts and relative power loss were measured. A deployment claim about time saved would also require message delivery, switching and dwell times. [Pooled comparisons](experiments/location_crossover/receiver_comparison/results/pooled.csv)
 
 ## Verify the archive offline
 
@@ -27,7 +27,16 @@ python -m pip install -r requirements.txt
 python -m experiments.location_crossover.reproduce
 ```
 
-The verifier checks original code, policy and action digests, reconstructs the two primary comparisons, and regenerates the seven-recording adjustment, guided intervals and power-loss tables. It also repeats the Scenario 8 recoding and the retrospective Scenario 34 history-versus-beam-40 check (61 vs. 62 misses on 267 sweeps). It uses temporary outputs and exits with an error on disagreement. For the primary counts and both blind interval families as JSON, run `python -m experiments.location_crossover.verify_archive`.
+The verifier checks original code, policy and action digests and regenerates the primary comparisons, guided intervals, paired loss estimates, recording and receiver-location sensitivities, and all 16 action codebooks. It also repeats the retrospective Scenario 34 history-versus-beam-40 check (61 vs. 62 misses on 267 sweeps). Outputs are temporary and discrepancies stop the replay. For the primary counts and both blind interval families as JSON, run `python -m experiments.location_crossover.verify_archive`.
+
+To keep the results of the action-code and paired-outcome checks, choose fresh output directories.
+
+```sh
+python -m experiments.location_crossover.guided_probes.action_codes --output runs/guided-codes
+python -m experiments.location_crossover.receiver_comparison.replay --output runs/receiver-comparison
+diff -r experiments/location_crossover/guided_probes/recoding_results runs/guided-codes
+diff -r experiments/location_crossover/receiver_comparison/results runs/receiver-comparison
+```
 
 ## Replay from public measurements
 
@@ -70,7 +79,12 @@ runs/neural-env/bin/python -m experiments.location_crossover.full_gps \
 diff -r experiments/location_crossover/full_gps_results runs/full-gps
 ```
 
-The values in Figure 1 come from the Scenario 2 rows of the [fixed-pair budget results](experiments/location_crossover/results/risk_by_budget.csv) and the [adjusted tracker contrasts](experiments/location_crossover/budget_radio/results/contrasts.csv). To render Figure 2, install Matplotlib 3.11.2 in a plotting environment and run `python -m experiments.location_crossover.loss_distributions.plot --output runs/frozen_policy_loss.pdf`.
+The Scenario 2 crossover figure uses the [fixed-pair budget results](experiments/location_crossover/results/risk_by_budget.csv) and [adjusted tracker contrasts](experiments/location_crossover/budget_radio/results/contrasts.csv). To render the loss curves and Scenario 3 action map, install Matplotlib 3.11.2 in a plotting environment and run the two commands below.
+
+```sh
+python -m experiments.location_crossover.loss_distributions.plot --output runs/frozen_policy_loss.pdf
+python -m experiments.location_crossover.guided_probes.plot_mapping --output runs/scenario3_pair_map.pdf
+```
 
 ## Repository map
 
@@ -79,7 +93,7 @@ The values in Figure 1 come from the Scenario 2 rows of the [fixed-pair budget r
 | Encoder implementations, chronological split and decision rule | [Baselines](baselines/) · [Primary protocol](experiments/location_crossover/protocol.json) · [Fitted maps and results](experiments/location_crossover/results/) |
 | Original blind commitment and evaluated sweeps | [Registered protocol](experiments/location_crossover/scenario34_plan.md) · [Registration](experiments/location_crossover/scenario34_results/registration.json) · [Freeze](experiments/location_crossover/scenario34_results/freeze.json) · [814 commands](experiments/location_crossover/scenario34_results/actions.csv) · [810 scored targets](experiments/location_crossover/scenario34_results/score/target_outcomes.csv) |
 | Radio tracker, selection folds and fixed GPS budgets | [Tracker settings, per-pass and per-sweep results](experiments/location_crossover/acquisition_tracking/results/) · [Radio selection](experiments/location_crossover/radio_selection/results/) · [Zero through four bits](experiments/location_crossover/budget_radio/results/) |
-| Second guided probe and continuous loss | [Frozen pairs and common target IDs](experiments/location_crossover/guided_probes/results/) · [Mean and tail losses](experiments/location_crossover/loss_distributions/results/) · [Loss-figure code](experiments/location_crossover/loss_distributions/plot.py) |
+| Second guided probe and continuous loss | [Frozen pairs and common target IDs](experiments/location_crossover/guided_probes/results/) · [Action-code audit](experiments/location_crossover/guided_probes/recoding_results/) · [Paired intervals and weighting sensitivities](experiments/location_crossover/receiver_comparison/results/) · [Mean and tail losses](experiments/location_crossover/loss_distributions/results/) · [Loss-figure code](experiments/location_crossover/loss_distributions/plot.py) |
 | GPS input checks and retrospective subgroups | [Calibration](experiments/location_crossover/calibration_control/results/) · [Scenario 2 fix lag](experiments/location_crossover/recorded_gps_lag/results/) · [Scenario 34 paired earlier fixes](experiments/location_crossover/acquisition_tracking/results/score/lag_summary.json) · [History control](experiments/location_crossover/scenario34_history_holdout/results/reviewer_checks.json) |
 | Endpoint selectivity, few-pass coverage and independent-session inventory | [Endpoint and clock checks](experiments/location_crossover/followup_diagnostics/results/) · [Coverage simulation](experiments/location_crossover/scenario34_coverage_review.json) · [GPS-only session audit](experiments/location_crossover/session_feasibility/inventory.json) |
 

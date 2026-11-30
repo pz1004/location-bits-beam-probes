@@ -1,0 +1,12 @@
+{
+  "status": "Retrospective. All policies and target IDs are held fixed.",
+  "source": "guided_probes/results/sweeps.csv",
+  "source_sha256": "195e80b48bbbf15303315818cecfbd36b63068958491174cd309f5dfd0a7ca26",
+  "grouping": "Released pass IDs within each recording. Scenario 34 is reported separately.",
+  "estimates": "GPS minus radio, two transmitted GPS bits. Ratio of paired pass totals to sweeps within recording; pools weight recordings equally or each sweep equally.",
+  "bootstrap": "100000 draws per recording, seed 20261121 + scenario. Independent whole-pass resampling within fixed recordings, shared across policies and endpoints. Each draw recalculates the relevant ratio(s).",
+  "bands": "Nominal 95% bootstrap using the higher quantile of maximum centered absolute deviations for the two encoders at each endpoint, GPS probe count, comparator and cohort separately. No joint claim across endpoints, cohorts or settings. Rates clipped to [-100,100] pp.",
+  "few_passes": "For a single recording with fewer than eight passes, rate limits are the full range and dB limits are omitted. The fixed-recording pooled resampling includes all constituent passes, including the three in Scenario 6.",
+  "bounded": "Independent passes conditional on sizes and fitted policies. Hoeffding with error .05/4 per tail and contrast, half-width 100 sqrt(2 log(4/.05) sum(w_g^2)) pp. w_g is the observed pass contribution to the stated weighting. Each pass contributes a difference in [-100w_g,100w_g]; no conditioning on realized adaptive commands. Fixed-size conditional estimand can differ from the variable-size bootstrap estimand.",
+  "sensitivity": "Each stationary receiver coordinate removed in turn. Scenarios 3 and 4 share one coordinate; Scenarios 2 and 8 respectively share with design Scenarios 1 and 9. Site deletions and pass deletions are descriptive sensitivity checks. No model for new sites, sessions or refitting."
+}

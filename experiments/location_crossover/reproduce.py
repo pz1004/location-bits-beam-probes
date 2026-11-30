@@ -97,13 +97,15 @@ def archive_checks(work):
     replay(work, "familywise_review", "familywise_review.csv")
     replay(work, "guided_probes.inference", "guided_probes/results/inference")
     replay(work, "loss_distributions.replay", "loss_distributions/results")
+    replay(work, "guided_probes.action_codes", "guided_probes/recoding_results")
+    replay(work, "receiver_comparison.replay", "receiver_comparison/results")
     recoded = check_recoding()
     require_equal(recoded, read_json(HERE / "guided_probes/scenario8_recoding.json"), "one-bit guided recoding")
     control = verify_control()
     saved = read_json(HERE / "scenario34_history_holdout/results/reviewer_checks.json")
     require_equal(control, saved["post_hoc_beam_40_control"], "history versus beam 40")
-    print("Verified frozen records, seven-recording adjustment, guided intervals, loss distributions, "
-          "Scenario 8 recoding and Scenario 34 history control.")
+    print("Verified frozen records, seven-recording adjustment, guided intervals, all 16 action codes, "
+          "paired losses, recording and location sensitivities, and Scenario 34 history control.")
 
 
 def fresh_blind(work, data):
@@ -134,6 +136,10 @@ def measurement_checks(work, position, native, native_zip):
     replay(work, "all_pairs_review", "all_pairs_review.csv", *shared)
     for module in ("acquisition_tracking", "radio_selection", "guided_probes"):
         replay(work, f"{module}.replay", f"{module}/results", "run", *shared)
+    replay(work / "refitted", "guided_probes.action_codes", "guided_probes/recoding_results",
+           "--results", work / "guided_probes.replay")
+    replay(work / "refitted", "receiver_comparison.replay", "receiver_comparison/results",
+           "--sweeps", work / "guided_probes.replay/sweeps.csv")
     replay(work, "budget_radio.replay", "budget_radio/results", "--position-data", position)
     replay(work, "calibrated_segments", "calibrated_segments_results", "--data", position)
     replay(work, "calibration_control.replay", "calibration_control/results", "--data", position)

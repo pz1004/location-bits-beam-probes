@@ -1,0 +1,17 @@
+scenario,encoder,distinct_pairs,bits,passes,sweeps,recoded_misses,best_fixed_pair_misses,fewer_misses_than_best_fixed_pair
+2,equal_frequency,3,2,9,778,265,410,145
+2,learned,3,2,9,778,263,410,147
+3,equal_frequency,3,2,13,369,86,107,21
+3,learned,2,1,13,369,68,107,39
+4,equal_frequency,2,1,18,403,86,122,36
+4,learned,2,1,18,403,78,122,44
+5,equal_frequency,3,2,8,544,232,311,79
+5,learned,3,2,8,544,204,311,107
+6,equal_frequency,4,2,3,186,49,70,21
+6,learned,4,2,3,186,45,70,25
+7,equal_frequency,3,2,16,162,26,26,0
+7,learned,3,2,16,162,22,26,4
+8,equal_frequency,2,1,21,907,251,364,113
+8,learned,3,2,21,907,249,364,115
+34,equal_frequency,3,2,8,810,63,59,-4
+34,learned,3,2,8,810,51,59,8
