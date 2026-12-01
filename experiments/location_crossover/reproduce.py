@@ -123,6 +123,8 @@ def archive_checks(work):
     replay(work, "loss_distributions.replay", "loss_distributions/results")
     replay(work, "guided_probes.action_codes", "guided_probes/recoding_results")
     replay(work, "receiver_comparison.replay", "receiver_comparison/results")
+    replay(work, "recording_profiles.replay", "recording_profiles/results")
+    replay(work, "pass_sensitivity.replay", "pass_sensitivity/results")
     replay(work, "transfer_asymmetry.pass_weight_sensitivity", "transfer_asymmetry/results/pass_weight_sensitivity.csv")
     replay(work, "power_correction.replay", "power_correction/results", "--archived-features")
     run("hybrid_challenger.verify")
@@ -178,6 +180,8 @@ def measurement_checks(work, position, native, native_zip):
     replay(work, "run", "results", "--data", position)
     fresh_blind(work, native)
     replay(work, "all_pairs_review", "all_pairs_review.csv", *shared)
+    replay(work, "recording_profiles.replay", "recording_profiles/results",
+           "--measurements", position, native)
     for module in ("acquisition_tracking", "radio_selection", "guided_probes"):
         replay(work, f"{module}.replay", f"{module}/results", "run", *shared)
     replay(work / "refitted", "guided_probes.action_codes", "guided_probes/recoding_results",

@@ -1,0 +1,41 @@
+cohort,scenarios,analysis,comparison,encoder,mean_pp,tau_pp,mean_low_pp,mean_high_pp,prediction_low_pp,prediction_high_pp
+all,2 3 4 5 6 7 8,guided_pair,same_menu,equal_frequency,-12.0293573,5.8557065,-17.7163300,-6.3423847,-28.2242144,4.1654997
+all,2 3 4 5 6 7 8,guided_pair,same_menu,learned,-14.1422382,5.5921385,-19.6114586,-8.6730179,-29.6230150,1.3385386
+all,2 3 4 5 6 7 8,guided_pair,selected,equal_frequency,-8.3741304,4.9986733,-13.8113562,-2.9369046,-22.4360260,5.6877652
+all,2 3 4 5 6 7 8,guided_pair,selected,learned,-10.6353664,4.3747512,-15.2312553,-6.0394774,-22.8736674,1.6029347
+all,2 3 4 5 6 7 8,guided_tracker,matched,equal_frequency,-11.2848008,5.6950509,-16.8676353,-5.7019664,-27.0555308,4.4859292
+all,2 3 4 5 6 7 8,guided_tracker,matched,learned,-12.5624960,6.5652555,-18.9726878,-6.1523041,-30.7329723,5.6079803
+all,2 3 4 5 6 7 8,guided_tracker,selected,equal_frequency,-9.0781445,4.5123790,-14.1401418,-4.0161472,-21.8384889,3.6821999
+all,2 3 4 5 6 7 8,guided_tracker,selected,learned,-11.3023152,4.3207908,-15.9767175,-6.6279129,-23.4463987,0.8417683
+all,2 3 4 5 6 7 8,one_probe,selected,equal_frequency,-0.2557357,7.0654591,-7.3880621,6.8765906,-19.9029421,19.3914706
+all,2 3 4 5 6 7 8,one_probe,selected,learned,-1.5584959,8.0579516,-9.3809097,6.2639179,-23.8427042,20.7257124
+without_s6,2 3 4 5 7 8,guided_pair,same_menu,equal_frequency,-11.7253625,6.2659075,-18.5804674,-4.8702577,-30.6323552,7.1816302
+without_s6,2 3 4 5 7 8,guided_pair,same_menu,learned,-13.4772127,5.8365557,-19.9401173,-7.0143082,-31.1216212,4.1671957
+without_s6,2 3 4 5 7 8,guided_pair,selected,equal_frequency,-6.9692177,3.9999650,-11.8563155,-2.0821200,-19.2654987,5.3270632
+without_s6,2 3 4 5 7 8,guided_pair,selected,learned,-9.2700323,2.5496652,-12.4626866,-6.0773780,-17.1442522,-1.3958125
+without_s6,2 3 4 5 7 8,guided_tracker,matched,equal_frequency,-11.3196373,6.0315924,-18.0067589,-4.6325156,-29.5571855,6.9179110
+without_s6,2 3 4 5 7 8,guided_tracker,matched,learned,-12.1773321,6.8943186,-19.7562600,-4.5984042,-32.9959107,8.6412465
+without_s6,2 3 4 5 7 8,guided_tracker,selected,equal_frequency,-7.8378803,3.6473787,-12.5438830,-3.1318776,-19.1686643,3.4929037
+without_s6,2 3 4 5 7 8,guided_tracker,selected,learned,-10.0560292,2.9216610,-13.7870265,-6.3250320,-19.1136795,-0.9983790
+without_s6,2 3 4 5 7 8,one_probe,selected,equal_frequency,1.9600912,4.0323909,-3.2339686,7.1541510,-10.5625412,14.4827236
+without_s6,2 3 4 5 7 8,one_probe,selected,learned,0.8211513,1.5997007,-2.1807893,3.8230920,-4.6779014,6.3202041
+unique_coordinates_keep_s3,2 3 5 6 7 8,guided_pair,same_menu,equal_frequency,-12.2830882,6.3569596,-19.2283323,-5.3378442,-31.4608198,6.8946434
+unique_coordinates_keep_s3,2 3 5 6 7 8,guided_pair,same_menu,learned,-14.4756600,6.0852074,-21.1610989,-7.7902211,-32.8492762,3.8979562
+unique_coordinates_keep_s3,2 3 5 6 7 8,guided_pair,selected,equal_frequency,-8.5829094,5.5287626,-15.2961170,-1.8697019,-25.5595529,8.3937340
+unique_coordinates_keep_s3,2 3 5 6 7 8,guided_pair,selected,learned,-10.9393231,4.7470660,-16.5408443,-5.3378020,-25.4415799,3.5629336
+unique_coordinates_keep_s3,2 3 5 6 7 8,guided_tracker,matched,equal_frequency,-11.4607866,6.2932939,-18.3896529,-4.5319202,-30.4689918,7.5474187
+unique_coordinates_keep_s3,2 3 5 6 7 8,guided_tracker,matched,learned,-12.9984554,7.2139924,-20.9037391,-5.0931718,-34.7717148,8.7748040
+unique_coordinates_keep_s3,2 3 5 6 7 8,guided_tracker,selected,equal_frequency,-8.9517618,5.2157703,-15.3772283,-2.5262953,-25.0101640,7.1066404
+unique_coordinates_keep_s3,2 3 5 6 7 8,guided_tracker,selected,learned,-11.6748595,4.6949056,-17.4262064,-5.9235127,-26.1145017,2.7647827
+unique_coordinates_keep_s3,2 3 5 6 7 8,one_probe,selected,equal_frequency,-1.5872120,6.8774833,-9.5896315,6.4152075,-22.5472626,19.3728387
+unique_coordinates_keep_s3,2 3 5 6 7 8,one_probe,selected,learned,-2.5942916,8.3486868,-11.8254152,6.6368321,-27.8273224,22.6387393
+unique_coordinates_keep_s4,2 4 5 6 7 8,guided_pair,same_menu,equal_frequency,-13.0766607,5.8481968,-19.5464196,-6.6069017,-30.7536830,4.6003616
+unique_coordinates_keep_s4,2 4 5 6 7 8,guided_pair,same_menu,learned,-14.7871522,5.9545792,-21.3420623,-8.2322421,-32.7718670,3.1975626
+unique_coordinates_keep_s4,2 4 5 6 7 8,guided_pair,selected,equal_frequency,-9.3039921,4.7434678,-15.1176817,-3.4903025,-23.8943180,5.2863338
+unique_coordinates_keep_s4,2 4 5 6 7 8,guided_pair,selected,learned,-11.1814363,4.4388429,-16.3835181,-5.9793545,-24.7260159,2.3631433
+unique_coordinates_keep_s4,2 4 5 6 7 8,guided_tracker,matched,equal_frequency,-12.4333296,5.4746920,-18.6034472,-6.2632121,-29.0302485,4.1635892
+unique_coordinates_keep_s4,2 4 5 6 7 8,guided_tracker,matched,learned,-13.1159180,7.1683106,-20.9692425,-5.2625935,-34.7504961,8.5186601
+unique_coordinates_keep_s4,2 4 5 6 7 8,guided_tracker,selected,equal_frequency,-10.0654431,4.0302097,-15.0530285,-5.0778577,-22.4843122,2.3534259
+unique_coordinates_keep_s4,2 4 5 6 7 8,guided_tracker,selected,learned,-12.0654758,4.1224953,-17.0213357,-7.1096160,-24.7011438,0.5701921
+unique_coordinates_keep_s4,2 4 5 6 7 8,one_probe,selected,equal_frequency,-1.0094940,7.3566076,-9.3288985,7.3099105,-23.3238740,21.3048859
+unique_coordinates_keep_s4,2 4 5 6 7 8,one_probe,selected,learned,-2.3853983,8.3450661,-11.4766349,6.7058383,-27.5498551,22.7790585
