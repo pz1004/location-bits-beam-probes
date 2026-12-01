@@ -1,7 +1,9 @@
 """Verify the manuscript archive offline, or refit the NumPy analyses on public measurements."""
 
 import argparse
+import csv
 import json
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -64,6 +66,27 @@ def verify_freezes():
                         "results/policies.json": calibrated["raw_maps_sha256"]})
     history = read_json(HERE / "scenario34_history_holdout/results/freeze.json")
     check_hashes(HERE, history["source_sha256"])
+    for direction in ("transfer_32_33", "transfer_33_32"):
+        archive = HERE / direction / "results"
+        check_hashes(archive, {"freeze.json": read_json(archive / "results.json")["freeze_sha256"],
+                               "actions.csv": read_json(archive / "freeze.json")["action_sha256"]})
+
+
+def verify_camera_coverage():
+    geometry = HERE / "geometry_pilot/results"
+    audit = read_json(geometry / "epoch_direction_review.json")
+    inputs = audit["frozen_input_sha256"]
+    primary_path = HERE / "transfer_matched/results/pairs.csv"
+    camera_path = geometry / "camera_pairs.csv"
+    for path, name in ((primary_path, "primary"), (camera_path, "camera")):
+        require_equal(digest(path), inputs[name], path.name)
+    keys = ("id32", "id33", "pass32", "pass33", "direction")
+    with primary_path.open(newline="") as f:
+        primary = {tuple(r[k] for k in keys) for r in csv.DictReader(f) if r["design"] == "primary"}
+    with camera_path.open(newline="") as f:
+        visible = {tuple(r[k] for k in keys) for r in csv.DictReader(f)}
+    require_equal((len(primary), len(visible), visible.issubset(primary)), (727, 71, True),
+                  "camera coverage of the matched transfer pairs")
 
 
 def run(module, *args):
@@ -89,6 +112,7 @@ def replay(work, module, archive, *args):
 
 def archive_checks(work):
     verify_freezes()
+    verify_camera_coverage()
     primary = scenario_2()
     blind = scenario_34()
     print(f"Scenario 2: equal-frequency {primary['equal_frequency']['two_bit_misses']}, "
@@ -99,13 +123,16 @@ def archive_checks(work):
     replay(work, "loss_distributions.replay", "loss_distributions/results")
     replay(work, "guided_probes.action_codes", "guided_probes/recoding_results")
     replay(work, "receiver_comparison.replay", "receiver_comparison/results")
+    replay(work, "transfer_asymmetry.pass_weight_sensitivity", "transfer_asymmetry/results/pass_weight_sensitivity.csv")
+    replay(work, "power_correction.replay", "power_correction/results", "--archived-features")
+    run("hybrid_challenger.verify")
     recoded = check_recoding()
     require_equal(recoded, read_json(HERE / "guided_probes/scenario8_recoding.json"), "one-bit guided recoding")
     control = verify_control()
     saved = read_json(HERE / "scenario34_history_holdout/results/reviewer_checks.json")
     require_equal(control, saved["post_hoc_beam_40_control"], "history versus beam 40")
-    print("Verified frozen records, seven-recording adjustment, guided intervals, all 16 action codes, "
-          "paired losses, recording and location sensitivities, and Scenario 34 history control.")
+    print("Verified frozen records, transfer weights, guided and hybrid contrasts, all 16 action codes, "
+          "power-correction sensitivity, paired losses, site sensitivities, and Scenario 34 history control.")
 
 
 def fresh_blind(work, data):
@@ -129,6 +156,23 @@ def fresh_blind(work, data):
         require_equal(actual, saved, name)
 
 
+def transfer_checks(work, data):
+    for direction in ("transfer_32_33", "transfer_33_32"):
+        archive = HERE / direction / "results"
+        output = work / direction
+        output.mkdir()
+        saved = read_json(archive / "results.json")
+        for name in ("freeze.json", "actions.csv"):
+            shutil.copyfile(archive / name, output / name)
+        run(f"{direction}.replay", "score", "--data", data, "--output", output,
+            "--freeze-sha256", saved["freeze_sha256"])
+        compare_files(output / "pass_misses.csv", archive / "pass_misses.csv")
+        actual = read_json(output / "results.json")
+        del actual["score_utc"], saved["score_utc"]
+        require_equal(actual, saved, direction)
+    print("Both cross-recording scores and simultaneous intervals match the original freezes.")
+
+
 def measurement_checks(work, position, native, native_zip):
     shared = ("--position-data", position, "--transfer-data", native)
     replay(work, "run", "results", "--data", position)
@@ -140,6 +184,8 @@ def measurement_checks(work, position, native, native_zip):
            "--results", work / "guided_probes.replay")
     replay(work / "refitted", "receiver_comparison.replay", "receiver_comparison/results",
            "--sweeps", work / "guided_probes.replay/sweeps.csv")
+    replay(work, "hybrid_challenger.replay", "hybrid_challenger/results", *shared)
+    replay(work / "refitted", "power_correction.replay", "power_correction/results", *shared)
     replay(work, "budget_radio.replay", "budget_radio/results", "--position-data", position)
     replay(work, "calibrated_segments", "calibrated_segments_results", "--data", position)
     replay(work, "calibration_control.replay", "calibration_control/results", "--data", position)
@@ -163,12 +209,16 @@ def main():
     parser.add_argument("--measurements", nargs=3, type=Path,
                         metavar=("POSITION_DIR", "NATIVE_DIR", "SCENARIO2_ZIP"),
                         help="Also run the NumPy replays on locally supplied upstream measurements.")
+    parser.add_argument("--transfer-data", type=Path, metavar="NATIVE_DIR",
+                        help="Also score the original 32↔33 transfer freezes on native measurements.")
     args = parser.parse_args()
     with TemporaryDirectory(prefix="location-bits-replay-") as scratch:
         work = Path(scratch)
         archive_checks(work)
         if args.measurements:
             measurement_checks(work, *args.measurements)
+        if args.transfer_data:
+            transfer_checks(work, args.transfer_data)
 
 
 if __name__ == "__main__":

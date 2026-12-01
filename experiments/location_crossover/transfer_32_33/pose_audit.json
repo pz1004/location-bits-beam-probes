@@ -1,0 +1,85 @@
+{
+  "scope": "Relative placement of Unit 1 LiDAR coordinate frames. These measurements do not establish per-run LiDAR-to-array extrinsics or a physical beam permutation.",
+  "coordinates": "p33 = R(rotvec_rad) @ p32 + translation_m. Yaw is the third angle of the xyz Euler decomposition. Point coordinates and residuals are in metres.",
+  "sources": {
+    "32": "https://api.kaggle.com/v1/datasets/download/haythemkrid/deepsense6g-scenario-32",
+    "33": "https://api.kaggle.com/v1/datasets/download/haythemkrid/deepsense6g-scenario-33"
+  },
+  "hardware": "https://deepsense6g.net/data-collection",
+  "members_sha256": {
+    "scenario32/unit1/lidar_data/lidar_data_1.ply": "acac52b8b5bce289b3d41c015c367b243c7780dc883558edc79d37d57a40abf0",
+    "scenario32/unit1/lidar_data/lidar_data_111.ply": "03fda9672252577f84ae65914a4b5adad587bb2fd6a934b47ce1a3e1ce009a25",
+    "scenario32/unit1/lidar_data/lidar_data_1000.ply": "8bd24466911c915e518183641469d4582096154ccc823b7cc2ca5395ba8b5831",
+    "scenario33/unit1/lidar_data/lidar_data_1.ply": "1ed48ce0e5bfd085740f174d5163334b68dee2583c7edac218cedd86fcc3bca0",
+    "scenario33/unit1/lidar_data/lidar_data_111.ply": "66b11615fc5166d406894d90b0774c3207a954284ff87f90237de1ad116f29c2",
+    "scenario33/unit1/lidar_data/lidar_data_1000.ply": "6bb1388ab453e210e56cd2bab9a1471db033132ded32519788e1dab58185f708"
+  },
+  "fit_pair": [
+    1,
+    1
+  ],
+  "validation_pairs": [
+    [
+      111,
+      111
+    ],
+    [
+      1000,
+      1000
+    ]
+  ],
+  "frame1_rotation_vector_rad": [
+    -0.004806553803278513,
+    -0.002157134670648381,
+    -0.5378326078126945
+  ],
+  "frame1_translation_m": [
+    0.46678180114817724,
+    -2.9642438233541077,
+    0.0039457346788445355
+  ],
+  "pairs": [
+    {
+      "frame32": 1,
+      "frame33": 1,
+      "points32": 3121,
+      "points33": 3934,
+      "independent_fit_yaw_degrees": -30.81522760818787,
+      "independent_fit_translation_m": [
+        0.46678180114817724,
+        -2.9642438233541077,
+        0.0039457346788445355
+      ],
+      "median_nearest_distance_identity_m": 2.7219288865430484,
+      "median_nearest_distance_frame1_transform_m": 0.217109792313355
+    },
+    {
+      "frame32": 111,
+      "frame33": 111,
+      "points32": 3104,
+      "points33": 3901,
+      "independent_fit_yaw_degrees": -30.823499194973113,
+      "independent_fit_translation_m": [
+        0.4658702519244416,
+        -2.965869897946479,
+        -0.009762909612613103
+      ],
+      "median_nearest_distance_identity_m": 2.6125986351200767,
+      "median_nearest_distance_frame1_transform_m": 0.22015406957356584
+    },
+    {
+      "frame32": 1000,
+      "frame33": 1000,
+      "points32": 3304,
+      "points33": 4083,
+      "independent_fit_yaw_degrees": -30.798701084070956,
+      "independent_fit_translation_m": [
+        0.4573633924867164,
+        -2.9607655152044887,
+        -0.10332659899932525
+      ],
+      "median_nearest_distance_identity_m": 2.709238370709647,
+      "median_nearest_distance_frame1_transform_m": 0.22286717678634876
+    }
+  ]
+}

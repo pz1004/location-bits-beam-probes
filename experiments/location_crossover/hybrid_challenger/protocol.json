@@ -1,0 +1,13 @@
+{
+  "status": "Retrospective comparison on previously scored recordings, specified before calculating the hybrid outcomes.",
+  "scenarios": [2, 3, 4, 5, 6, 7, 8, 34],
+  "cohort": "Original complete common evaluation sweeps on the held-out passes. Scenarios 2 through 8 use same-epoch raw GPS. Scenario 34 uses the committed earlier t-3 measured fix with valid t-4 fallback.",
+  "startup": "Use the original training-selected fixed pair at every start. Reuse the original timeline, including pass changes and skipped target IDs. In 34 also reset after a gap above the frozen limit, at every tied timestamp and immediately afterward.",
+  "arms": "Each arm forms a separate RF history. On continuation retain the stronger previous probe (lower beam index on ties) and challenge it with the priority beam, falling back to the second priority if the first equals the incumbent. Both probes are distinct. No current RF is available until both probes are fixed.",
+  "hybrid": "Use the frozen guided table in its original order (segment primary, guided second). Charge two transmitted segment bits and two probes; there is no location dependence at resets.",
+  "matched": "Zero location bits, two probes. For each encoder fit a single ordered pair of distinct priorities from its original four menu beams by replaying all 12 orders on original training passes, using the same startup and resets. Minimize pooled 3 dB misses and break ties by lexicographically increasing beam indices.",
+  "reference": "Use the archived independently forward-validation-selected radio choice, fixed pair or tracker. Both controls have zero location bits. Only the matched control isolates replacing location-independent priorities with location-conditioned priorities at a common challenger menu.",
+  "endpoints": "3 dB misses and mean per-sweep raw power loss in dB. Each sweep has equal weight within recording. Report starts and continuations separately and overall.",
+  "inference": "Compare hybrid minus matched (primary retrospective contrast) and hybrid minus selected radio (separate secondary family). For each endpoint and comparator, use shared 100000 paired whole-pass draws with the primary protocol seed. Use the higher quantile of the maximum absolute centered deviations over both encoders at 0.95 and 1-0.05/8. With fewer than eight passes use full range for misses and omit dB limits. Descriptive win/tie/loss counts and pass deletions per recording. For same-epoch recordings also report two-encoder 95% bands for each endpoint/comparator pooled with equal recording or equal sweep weights, independent pass draws per fixed recording; exclude 34 from pools.",
+  "guided_freeze_sha256": "cdbdf0222d2107ebe25586b80f71bbcc413fe30b221ecaa2ebef57add3440e9d"
+}

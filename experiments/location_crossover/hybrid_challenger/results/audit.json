@@ -1,0 +1,339 @@
+{
+ "freeze_sha256": "b3fd451baf04bf63e156b35fc65d809d4e19f12f96532ed1f4f2965f41fd1772",
+ "reconciled_sources_sha256": {
+  "protocol.json": "18cc91eaa3e913eaddef7d9992e12149ff8ab53ddbd30276e4423bceb5ae9253",
+  "results/policies.json": "36cba58ed13723bc4a8ec74be6a84487f13f79cd7166dae88211fc6e69979d21",
+  "results/pass_misses.csv": "c9ac6ebc85190f4dcb0c1a58e2a41cd114e947f5764c4a99866f99d42ae544ad",
+  "radio_selection/results/freeze.json": "295b54a5b196f06b629186396a480aa0ceabbf8ab2be56e89637f998b0ef2471",
+  "radio_selection/results/score/sweeps.csv": "57d532c2cb5aba82ec3fe88e8dde8c9fa65000ed0daabd04d9ca11dcb7e4c6ca",
+  "acquisition_tracking/results/freeze.json": "787c3208078d0834335345b8eff0d0d323e4e9e6adfa76dc059b3413bd47dadc",
+  "acquisition_tracking/results/score/tracker_sweeps.csv": "dcc6e535f238eac4fd172ef978433d574661adf090958d1a5a45807bfb848242",
+  "scenario34_results/freeze.json": "dc9a9983a8150ee899995679c56a53dd5c0ef604f75d4c085ef143a12c44ab08",
+  "scenario34_results/actions.csv": "10f3183051056b6083b109d352a75e513116dd83eee7a069800028809ab965ba",
+  "guided_probes/results/freeze.json": "cdbdf0222d2107ebe25586b80f71bbcc413fe30b221ecaa2ebef57add3440e9d",
+  "guided_probes/results/actions.csv": "0f6b7ae739f77ecde52572d418654986ccbd22190ad4cf58f7dc6e8106f108bd",
+  "guided_probes/results/sweeps.csv": "195e80b48bbbf15303315818cecfbd36b63068958491174cd309f5dfd0a7ca26"
+ },
+ "verified_traces": [
+  {
+   "scenario": 2,
+   "encoder": "equal_frequency",
+   "arm": "hybrid",
+   "sweeps": 778,
+   "episodes": 9,
+   "unprobed_values_perturbed": 48236,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 2,
+   "encoder": "equal_frequency",
+   "arm": "matched",
+   "sweeps": 778,
+   "episodes": 9,
+   "unprobed_values_perturbed": 48236,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 2,
+   "encoder": "learned",
+   "arm": "hybrid",
+   "sweeps": 778,
+   "episodes": 9,
+   "unprobed_values_perturbed": 48236,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 2,
+   "encoder": "learned",
+   "arm": "matched",
+   "sweeps": 778,
+   "episodes": 9,
+   "unprobed_values_perturbed": 48236,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 3,
+   "encoder": "equal_frequency",
+   "arm": "hybrid",
+   "sweeps": 369,
+   "episodes": 13,
+   "unprobed_values_perturbed": 22878,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 3,
+   "encoder": "equal_frequency",
+   "arm": "matched",
+   "sweeps": 369,
+   "episodes": 13,
+   "unprobed_values_perturbed": 22878,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 3,
+   "encoder": "learned",
+   "arm": "hybrid",
+   "sweeps": 369,
+   "episodes": 13,
+   "unprobed_values_perturbed": 22878,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 3,
+   "encoder": "learned",
+   "arm": "matched",
+   "sweeps": 369,
+   "episodes": 13,
+   "unprobed_values_perturbed": 22878,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 4,
+   "encoder": "equal_frequency",
+   "arm": "hybrid",
+   "sweeps": 403,
+   "episodes": 18,
+   "unprobed_values_perturbed": 24986,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 4,
+   "encoder": "equal_frequency",
+   "arm": "matched",
+   "sweeps": 403,
+   "episodes": 18,
+   "unprobed_values_perturbed": 24986,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 4,
+   "encoder": "learned",
+   "arm": "hybrid",
+   "sweeps": 403,
+   "episodes": 18,
+   "unprobed_values_perturbed": 24986,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 4,
+   "encoder": "learned",
+   "arm": "matched",
+   "sweeps": 403,
+   "episodes": 18,
+   "unprobed_values_perturbed": 24986,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 5,
+   "encoder": "equal_frequency",
+   "arm": "hybrid",
+   "sweeps": 544,
+   "episodes": 8,
+   "unprobed_values_perturbed": 33728,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 5,
+   "encoder": "equal_frequency",
+   "arm": "matched",
+   "sweeps": 544,
+   "episodes": 8,
+   "unprobed_values_perturbed": 33728,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 5,
+   "encoder": "learned",
+   "arm": "hybrid",
+   "sweeps": 544,
+   "episodes": 8,
+   "unprobed_values_perturbed": 33728,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 5,
+   "encoder": "learned",
+   "arm": "matched",
+   "sweeps": 544,
+   "episodes": 8,
+   "unprobed_values_perturbed": 33728,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 6,
+   "encoder": "equal_frequency",
+   "arm": "hybrid",
+   "sweeps": 186,
+   "episodes": 3,
+   "unprobed_values_perturbed": 11532,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 6,
+   "encoder": "equal_frequency",
+   "arm": "matched",
+   "sweeps": 186,
+   "episodes": 3,
+   "unprobed_values_perturbed": 11532,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 6,
+   "encoder": "learned",
+   "arm": "hybrid",
+   "sweeps": 186,
+   "episodes": 3,
+   "unprobed_values_perturbed": 11532,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 6,
+   "encoder": "learned",
+   "arm": "matched",
+   "sweeps": 186,
+   "episodes": 3,
+   "unprobed_values_perturbed": 11532,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 7,
+   "encoder": "equal_frequency",
+   "arm": "hybrid",
+   "sweeps": 162,
+   "episodes": 16,
+   "unprobed_values_perturbed": 10044,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 7,
+   "encoder": "equal_frequency",
+   "arm": "matched",
+   "sweeps": 162,
+   "episodes": 16,
+   "unprobed_values_perturbed": 10044,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 7,
+   "encoder": "learned",
+   "arm": "hybrid",
+   "sweeps": 162,
+   "episodes": 16,
+   "unprobed_values_perturbed": 10044,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 7,
+   "encoder": "learned",
+   "arm": "matched",
+   "sweeps": 162,
+   "episodes": 16,
+   "unprobed_values_perturbed": 10044,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 8,
+   "encoder": "equal_frequency",
+   "arm": "hybrid",
+   "sweeps": 907,
+   "episodes": 21,
+   "unprobed_values_perturbed": 56234,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 8,
+   "encoder": "equal_frequency",
+   "arm": "matched",
+   "sweeps": 907,
+   "episodes": 21,
+   "unprobed_values_perturbed": 56234,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 8,
+   "encoder": "learned",
+   "arm": "hybrid",
+   "sweeps": 907,
+   "episodes": 21,
+   "unprobed_values_perturbed": 56234,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 8,
+   "encoder": "learned",
+   "arm": "matched",
+   "sweeps": 907,
+   "episodes": 21,
+   "unprobed_values_perturbed": 56234,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 34,
+   "encoder": "equal_frequency",
+   "arm": "hybrid",
+   "sweeps": 810,
+   "episodes": 24,
+   "unprobed_values_perturbed": 50220,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 34,
+   "encoder": "equal_frequency",
+   "arm": "matched",
+   "sweeps": 810,
+   "episodes": 24,
+   "unprobed_values_perturbed": 50220,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 34,
+   "encoder": "learned",
+   "arm": "hybrid",
+   "sweeps": 810,
+   "episodes": 24,
+   "unprobed_values_perturbed": 50220,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  },
+  {
+   "scenario": 34,
+   "encoder": "learned",
+   "arm": "matched",
+   "sweeps": 810,
+   "episodes": 24,
+   "unprobed_values_perturbed": 50220,
+   "altered_commands": 0,
+   "altered_retained_powers": 0
+  }
+ ]
+}

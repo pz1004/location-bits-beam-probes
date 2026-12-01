@@ -1,0 +1,2198 @@
+{
+ "protocol": {
+  "status": "Retrospective comparison on previously scored recordings, specified before calculating the hybrid outcomes.",
+  "scenarios": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   34
+  ],
+  "cohort": "Original complete common evaluation sweeps on the held-out passes. Scenarios 2 through 8 use same-epoch raw GPS. Scenario 34 uses the committed earlier t-3 measured fix with valid t-4 fallback.",
+  "startup": "Use the original training-selected fixed pair at every start. Reuse the original timeline, including pass changes and skipped target IDs. In 34 also reset after a gap above the frozen limit, at every tied timestamp and immediately afterward.",
+  "arms": "Each arm forms a separate RF history. On continuation retain the stronger previous probe (lower beam index on ties) and challenge it with the priority beam, falling back to the second priority if the first equals the incumbent. Both probes are distinct. No current RF is available until both probes are fixed.",
+  "hybrid": "Use the frozen guided table in its original order (segment primary, guided second). Charge two transmitted segment bits and two probes; there is no location dependence at resets.",
+  "matched": "Zero location bits, two probes. For each encoder fit a single ordered pair of distinct priorities from its original four menu beams by replaying all 12 orders on original training passes, using the same startup and resets. Minimize pooled 3 dB misses and break ties by lexicographically increasing beam indices.",
+  "reference": "Use the archived independently forward-validation-selected radio choice, fixed pair or tracker. Both controls have zero location bits. Only the matched control isolates replacing location-independent priorities with location-conditioned priorities at a common challenger menu.",
+  "endpoints": "3 dB misses and mean per-sweep raw power loss in dB. Each sweep has equal weight within recording. Report starts and continuations separately and overall.",
+  "inference": "Compare hybrid minus matched (primary retrospective contrast) and hybrid minus selected radio (separate secondary family). For each endpoint and comparator, use shared 100000 paired whole-pass draws with the primary protocol seed. Use the higher quantile of the maximum absolute centered deviations over both encoders at 0.95 and 1-0.05/8. With fewer than eight passes use full range for misses and omit dB limits. Descriptive win/tie/loss counts and pass deletions per recording. For same-epoch recordings also report two-encoder 95% bands for each endpoint/comparator pooled with equal recording or equal sweep weights, independent pass draws per fixed recording; exclude 34 from pools.",
+  "guided_freeze_sha256": "cdbdf0222d2107ebe25586b80f71bbcc413fe30b221ecaa2ebef57add3440e9d"
+ },
+ "implementation_sha256": {
+  "protocol.json": "d39a9ccde1eec66a0e27d99852d67c334fabcd70808e93bd85a95c7aa6a727fe",
+  "policy.py": "553857f4f8acd2f4e875efb711be7637d71d0cf4318ebf100609b465af8e1c31",
+  "analysis.py": "be28998bd62d594573f6195cacbd21e9676a884613e797603ca2a2e9a1348945",
+  "replay.py": "c09f9f599c9ad8ffdfc845bd595338ae85eefbbdec172bbefd54b6ed3cf19858"
+ },
+ "original_freezes_and_actions_sha256": {
+  "results/policies.json": "36cba58ed13723bc4a8ec74be6a84487f13f79cd7166dae88211fc6e69979d21",
+  "radio_selection/results/freeze.json": "295b54a5b196f06b629186396a480aa0ceabbf8ab2be56e89637f998b0ef2471",
+  "acquisition_tracking/results/freeze.json": "787c3208078d0834335345b8eff0d0d323e4e9e6adfa76dc059b3413bd47dadc",
+  "scenario34_results/freeze.json": "dc9a9983a8150ee899995679c56a53dd5c0ef604f75d4c085ef143a12c44ab08",
+  "scenario34_results/actions.csv": "10f3183051056b6083b109d352a75e513116dd83eee7a069800028809ab965ba"
+ },
+ "guided_actions_sha256": "0f6b7ae739f77ecde52572d418654986ccbd22190ad4cf58f7dc6e8106f108bd",
+ "scenarios": {
+  "2": {
+   "startup_pair": [
+    42,
+    49
+   ],
+   "gap_us": null,
+   "training_passes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   "training_sweeps": 2196,
+   "training_restarts": 24,
+   "training_ids_sha256_i64le": "53c4686fc28be3ed7ac566c06c94fe5300c091f3e15ab5705ce50176ecd13caf",
+   "training_powers_sha256_f64le": "be221a4401261d2be9facb1f738a68a2015de1e474afe52d321aa803fa9d5409",
+   "models": {
+    "equal_frequency": {
+     "order": [
+      8,
+      47
+     ],
+     "candidates": [
+      {
+       "order": [
+        8,
+        26
+       ],
+       "training_misses": 1461
+      },
+      {
+       "order": [
+        8,
+        47
+       ],
+       "training_misses": 1250
+      },
+      {
+       "order": [
+        8,
+        58
+       ],
+       "training_misses": 1522
+      },
+      {
+       "order": [
+        26,
+        8
+       ],
+       "training_misses": 1461
+      },
+      {
+       "order": [
+        26,
+        47
+       ],
+       "training_misses": 1355
+      },
+      {
+       "order": [
+        26,
+        58
+       ],
+       "training_misses": 1602
+      },
+      {
+       "order": [
+        47,
+        8
+       ],
+       "training_misses": 1317
+      },
+      {
+       "order": [
+        47,
+        26
+       ],
+       "training_misses": 1334
+      },
+      {
+       "order": [
+        47,
+        58
+       ],
+       "training_misses": 1309
+      },
+      {
+       "order": [
+        58,
+        8
+       ],
+       "training_misses": 1563
+      },
+      {
+       "order": [
+        58,
+        26
+       ],
+       "training_misses": 1583
+      },
+      {
+       "order": [
+        58,
+        47
+       ],
+       "training_misses": 1274
+      }
+     ],
+     "priorities_by_segment": [
+      [
+       8,
+       26
+      ],
+      [
+       26,
+       47
+      ],
+      [
+       47,
+       58
+      ],
+      [
+       58,
+       47
+      ]
+     ]
+    },
+    "learned": {
+     "order": [
+      8,
+      48
+     ],
+     "candidates": [
+      {
+       "order": [
+        8,
+        42
+       ],
+       "training_misses": 1313
+      },
+      {
+       "order": [
+        8,
+        48
+       ],
+       "training_misses": 1260
+      },
+      {
+       "order": [
+        8,
+        58
+       ],
+       "training_misses": 1522
+      },
+      {
+       "order": [
+        42,
+        8
+       ],
+       "training_misses": 1390
+      },
+      {
+       "order": [
+        42,
+        48
+       ],
+       "training_misses": 1265
+      },
+      {
+       "order": [
+        42,
+        58
+       ],
+       "training_misses": 1486
+      },
+      {
+       "order": [
+        48,
+        8
+       ],
+       "training_misses": 1300
+      },
+      {
+       "order": [
+        48,
+        42
+       ],
+       "training_misses": 1263
+      },
+      {
+       "order": [
+        48,
+        58
+       ],
+       "training_misses": 1299
+      },
+      {
+       "order": [
+        58,
+        8
+       ],
+       "training_misses": 1563
+      },
+      {
+       "order": [
+        58,
+        42
+       ],
+       "training_misses": 1416
+      },
+      {
+       "order": [
+        58,
+        48
+       ],
+       "training_misses": 1288
+      }
+     ],
+     "priorities_by_segment": [
+      [
+       8,
+       42
+      ],
+      [
+       42,
+       48
+      ],
+      [
+       48,
+       42
+      ],
+      [
+       58,
+       48
+      ]
+     ]
+    }
+   }
+  },
+  "3": {
+   "startup_pair": [
+    8,
+    48
+   ],
+   "gap_us": null,
+   "training_passes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+   ],
+   "training_sweeps": 1118,
+   "training_restarts": 39,
+   "training_ids_sha256_i64le": "2db878fdf5ec4d6de108f3f64cd41e4365dc863425cf72c2c439c0e0893fb822",
+   "training_powers_sha256_f64le": "4df0b203fa7e6f15f00b9520eea2c5a60a9de50129f8ebfd0018a70a8a1879cb",
+   "models": {
+    "equal_frequency": {
+     "order": [
+      25,
+      8
+     ],
+     "candidates": [
+      {
+       "order": [
+        8,
+        25
+       ],
+       "training_misses": 387
+      },
+      {
+       "order": [
+        8,
+        48
+       ],
+       "training_misses": 384
+      },
+      {
+       "order": [
+        8,
+        49
+       ],
+       "training_misses": 382
+      },
+      {
+       "order": [
+        25,
+        8
+       ],
+       "training_misses": 372
+      },
+      {
+       "order": [
+        25,
+        48
+       ],
+       "training_misses": 392
+      },
+      {
+       "order": [
+        25,
+        49
+       ],
+       "training_misses": 390
+      },
+      {
+       "order": [
+        48,
+        8
+       ],
+       "training_misses": 384
+      },
+      {
+       "order": [
+        48,
+        25
+       ],
+       "training_misses": 402
+      },
+      {
+       "order": [
+        48,
+        49
+       ],
+       "training_misses": 509
+      },
+      {
+       "order": [
+        49,
+        8
+       ],
+       "training_misses": 383
+      },
+      {
+       "order": [
+        49,
+        25
+       ],
+       "training_misses": 409
+      },
+      {
+       "order": [
+        49,
+        48
+       ],
+       "training_misses": 496
+      }
+     ],
+     "priorities_by_segment": [
+      [
+       49,
+       25
+      ],
+      [
+       25,
+       8
+      ],
+      [
+       48,
+       8
+      ],
+      [
+       8,
+       25
+      ]
+     ]
+    },
+    "learned": {
+     "order": [
+      25,
+      8
+     ],
+     "candidates": [
+      {
+       "order": [
+        8,
+        25
+       ],
+       "training_misses": 387
+      },
+      {
+       "order": [
+        8,
+        49
+       ],
+       "training_misses": 382
+      },
+      {
+       "order": [
+        8,
+        60
+       ],
+       "training_misses": 452
+      },
+      {
+       "order": [
+        25,
+        8
+       ],
+       "training_misses": 372
+      },
+      {
+       "order": [
+        25,
+        49
+       ],
+       "training_misses": 390
+      },
+      {
+       "order": [
+        25,
+        60
+       ],
+       "training_misses": 434
+      },
+      {
+       "order": [
+        49,
+        8
+       ],
+       "training_misses": 383
+      },
+      {
+       "order": [
+        49,
+        25
+       ],
+       "training_misses": 409
+      },
+      {
+       "order": [
+        49,
+        60
+       ],
+       "training_misses": 466
+      },
+      {
+       "order": [
+        60,
+        8
+       ],
+       "training_misses": 411
+      },
+      {
+       "order": [
+        60,
+        25
+       ],
+       "training_misses": 420
+      },
+      {
+       "order": [
+        60,
+        49
+       ],
+       "training_misses": 459
+      }
+     ],
+     "priorities_by_segment": [
+      [
+       49,
+       60
+      ],
+      [
+       25,
+       8
+      ],
+      [
+       60,
+       49
+      ],
+      [
+       8,
+       25
+      ]
+     ]
+    }
+   }
+  },
+  "4": {
+   "startup_pair": [
+    8,
+    48
+   ],
+   "gap_us": null,
+   "training_passes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54
+   ],
+   "training_sweeps": 1464,
+   "training_restarts": 54,
+   "training_ids_sha256_i64le": "62d2bae35faa5ce1658ca85e2078127f016c81aedd0582cd9370a8f53495d185",
+   "training_powers_sha256_f64le": "d11898784cba71e7870b1fd78f78a848bd08692fedaafecea38ce88c07a31bcb",
+   "models": {
+    "equal_frequency": {
+     "order": [
+      25,
+      8
+     ],
+     "candidates": [
+      {
+       "order": [
+        8,
+        25
+       ],
+       "training_misses": 378
+      },
+      {
+       "order": [
+        8,
+        50
+       ],
+       "training_misses": 395
+      },
+      {
+       "order": [
+        8,
+        58
+       ],
+       "training_misses": 440
+      },
+      {
+       "order": [
+        25,
+        8
+       ],
+       "training_misses": 369
+      },
+      {
+       "order": [
+        25,
+        50
+       ],
+       "training_misses": 406
+      },
+      {
+       "order": [
+        25,
+        58
+       ],
+       "training_misses": 440
+      },
+      {
+       "order": [
+        50,
+        8
+       ],
+       "training_misses": 387
+      },
+      {
+       "order": [
+        50,
+        25
+       ],
+       "training_misses": 404
+      },
+      {
+       "order": [
+        50,
+        58
+       ],
+       "training_misses": 506
+      },
+      {
+       "order": [
+        58,
+        8
+       ],
+       "training_misses": 393
+      },
+      {
+       "order": [
+        58,
+        25
+       ],
+       "training_misses": 413
+      },
+      {
+       "order": [
+        58,
+        50
+       ],
+       "training_misses": 461
+      }
+     ],
+     "priorities_by_segment": [
+      [
+       50,
+       58
+      ],
+      [
+       25,
+       8
+      ],
+      [
+       58,
+       50
+      ],
+      [
+       8,
+       25
+      ]
+     ]
+    },
+    "learned": {
+     "order": [
+      25,
+      8
+     ],
+     "candidates": [
+      {
+       "order": [
+        8,
+        25
+       ],
+       "training_misses": 378
+      },
+      {
+       "order": [
+        8,
+        48
+       ],
+       "training_misses": 387
+      },
+      {
+       "order": [
+        8,
+        58
+       ],
+       "training_misses": 440
+      },
+      {
+       "order": [
+        25,
+        8
+       ],
+       "training_misses": 369
+      },
+      {
+       "order": [
+        25,
+        48
+       ],
+       "training_misses": 408
+      },
+      {
+       "order": [
+        25,
+        58
+       ],
+       "training_misses": 440
+      },
+      {
+       "order": [
+        48,
+        8
+       ],
+       "training_misses": 387
+      },
+      {
+       "order": [
+        48,
+        25
+       ],
+       "training_misses": 419
+      },
+      {
+       "order": [
+        48,
+        58
+       ],
+       "training_misses": 461
+      },
+      {
+       "order": [
+        58,
+        8
+       ],
+       "training_misses": 393
+      },
+      {
+       "order": [
+        58,
+        25
+       ],
+       "training_misses": 413
+      },
+      {
+       "order": [
+        58,
+        48
+       ],
+       "training_misses": 460
+      }
+     ],
+     "priorities_by_segment": [
+      [
+       58,
+       48
+      ],
+      [
+       25,
+       8
+      ],
+      [
+       48,
+       58
+      ],
+      [
+       8,
+       25
+      ]
+     ]
+    }
+   }
+  },
+  "5": {
+   "startup_pair": [
+    8,
+    58
+   ],
+   "gap_us": null,
+   "training_passes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "training_sweeps": 1756,
+   "training_restarts": 21,
+   "training_ids_sha256_i64le": "7c08471de71cc636f8ebee7ca8a84c633ccff1fb5a8201489077ac87adc04474",
+   "training_powers_sha256_f64le": "0ea8380b63f6ac587c6096f0cd780fcc4044da82239817c3f997dacbe0081b9e",
+   "models": {
+    "equal_frequency": {
+     "order": [
+      9,
+      26
+     ],
+     "candidates": [
+      {
+       "order": [
+        9,
+        26
+       ],
+       "training_misses": 969
+      },
+      {
+       "order": [
+        9,
+        37
+       ],
+       "training_misses": 1051
+      },
+      {
+       "order": [
+        9,
+        58
+       ],
+       "training_misses": 1060
+      },
+      {
+       "order": [
+        26,
+        9
+       ],
+       "training_misses": 979
+      },
+      {
+       "order": [
+        26,
+        37
+       ],
+       "training_misses": 975
+      },
+      {
+       "order": [
+        26,
+        58
+       ],
+       "training_misses": 1014
+      },
+      {
+       "order": [
+        37,
+        9
+       ],
+       "training_misses": 987
+      },
+      {
+       "order": [
+        37,
+        26
+       ],
+       "training_misses": 978
+      },
+      {
+       "order": [
+        37,
+        58
+       ],
+       "training_misses": 1039
+      },
+      {
+       "order": [
+        58,
+        9
+       ],
+       "training_misses": 1071
+      },
+      {
+       "order": [
+        58,
+        26
+       ],
+       "training_misses": 1018
+      },
+      {
+       "order": [
+        58,
+        37
+       ],
+       "training_misses": 1039
+      }
+     ],
+     "priorities_by_segment": [
+      [
+       9,
+       58
+      ],
+      [
+       26,
+       37
+      ],
+      [
+       37,
+       26
+      ],
+      [
+       58,
+       37
+      ]
+     ]
+    },
+    "learned": {
+     "order": [
+      18,
+      36
+     ],
+     "candidates": [
+      {
+       "order": [
+        9,
+        18
+       ],
+       "training_misses": 987
+      },
+      {
+       "order": [
+        9,
+        36
+       ],
+       "training_misses": 1022
+      },
+      {
+       "order": [
+        9,
+        58
+       ],
+       "training_misses": 1060
+      },
+      {
+       "order": [
+        18,
+        9
+       ],
+       "training_misses": 996
+      },
+      {
+       "order": [
+        18,
+        36
+       ],
+       "training_misses": 932
+      },
+      {
+       "order": [
+        18,
+        58
+       ],
+       "training_misses": 1038
+      },
+      {
+       "order": [
+        36,
+        9
+       ],
+       "training_misses": 960
+      },
+      {
+       "order": [
+        36,
+        18
+       ],
+       "training_misses": 945
+      },
+      {
+       "order": [
+        36,
+        58
+       ],
+       "training_misses": 1008
+      },
+      {
+       "order": [
+        58,
+        9
+       ],
+       "training_misses": 1071
+      },
+      {
+       "order": [
+        58,
+        18
+       ],
+       "training_misses": 1057
+      },
+      {
+       "order": [
+        58,
+        36
+       ],
+       "training_misses": 1012
+      }
+     ],
+     "priorities_by_segment": [
+      [
+       9,
+       18
+      ],
+      [
+       18,
+       9
+      ],
+      [
+       36,
+       18
+      ],
+      [
+       58,
+       36
+      ]
+     ]
+    }
+   }
+  },
+  "6": {
+   "startup_pair": [
+    9,
+    44
+   ],
+   "gap_us": null,
+   "training_passes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "training_sweeps": 729,
+   "training_restarts": 9,
+   "training_ids_sha256_i64le": "70dde75944e21d87142565b41896d3a1277621ff614ad8b51c8648aacd8bbe75",
+   "training_powers_sha256_f64le": "db09ffd82bd5b499b2443ceffbc9260530db18ee6d5b0c08852fe017084c1f3d",
+   "models": {
+    "equal_frequency": {
+     "order": [
+      31,
+      45
+     ],
+     "candidates": [
+      {
+       "order": [
+        9,
+        31
+       ],
+       "training_misses": 259
+      },
+      {
+       "order": [
+        9,
+        45
+       ],
+       "training_misses": 253
+      },
+      {
+       "order": [
+        9,
+        55
+       ],
+       "training_misses": 286
+      },
+      {
+       "order": [
+        31,
+        9
+       ],
+       "training_misses": 259
+      },
+      {
+       "order": [
+        31,
+        45
+       ],
+       "training_misses": 214
+      },
+      {
+       "order": [
+        31,
+        55
+       ],
+       "training_misses": 248
+      },
+      {
+       "order": [
+        45,
+        9
+       ],
+       "training_misses": 254
+      },
+      {
+       "order": [
+        45,
+        31
+       ],
+       "training_misses": 215
+      },
+      {
+       "order": [
+        45,
+        55
+       ],
+       "training_misses": 251
+      },
+      {
+       "order": [
+        55,
+        9
+       ],
+       "training_misses": 285
+      },
+      {
+       "order": [
+        55,
+        31
+       ],
+       "training_misses": 246
+      },
+      {
+       "order": [
+        55,
+        45
+       ],
+       "training_misses": 247
+      }
+     ],
+     "priorities_by_segment": [
+      [
+       9,
+       45
+      ],
+      [
+       31,
+       45
+      ],
+      [
+       45,
+       55
+      ],
+      [
+       55,
+       9
+      ]
+     ]
+    },
+    "learned": {
+     "order": [
+      24,
+      48
+     ],
+     "candidates": [
+      {
+       "order": [
+        9,
+        24
+       ],
+       "training_misses": 266
+      },
+      {
+       "order": [
+        9,
+        37
+       ],
+       "training_misses": 263
+      },
+      {
+       "order": [
+        9,
+        48
+       ],
+       "training_misses": 249
+      },
+      {
+       "order": [
+        24,
+        9
+       ],
+       "training_misses": 266
+      },
+      {
+       "order": [
+        24,
+        37
+       ],
+       "training_misses": 230
+      },
+      {
+       "order": [
+        24,
+        48
+       ],
+       "training_misses": 216
+      },
+      {
+       "order": [
+        37,
+        9
+       ],
+       "training_misses": 261
+      },
+      {
+       "order": [
+        37,
+        24
+       ],
+       "training_misses": 228
+      },
+      {
+       "order": [
+        37,
+        48
+       ],
+       "training_misses": 216
+      },
+      {
+       "order": [
+        48,
+        9
+       ],
+       "training_misses": 249
+      },
+      {
+       "order": [
+        48,
+        24
+       ],
+       "training_misses": 219
+      },
+      {
+       "order": [
+        48,
+        37
+       ],
+       "training_misses": 218
+      }
+     ],
+     "priorities_by_segment": [
+      [
+       9,
+       48
+      ],
+      [
+       24,
+       9
+      ],
+      [
+       37,
+       9
+      ],
+      [
+       48,
+       37
+      ]
+     ]
+    }
+   }
+  },
+  "7": {
+   "startup_pair": [
+    10,
+    23
+   ],
+   "gap_us": null,
+   "training_passes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "training_sweeps": 694,
+   "training_restarts": 46,
+   "training_ids_sha256_i64le": "149a1b026d663f0bc34e0141838daba4dac89ef49ddbcb4533987184ce0dfa15",
+   "training_powers_sha256_f64le": "65ebe684c67a4992448d57821c5437134e30d780cbe890279654dc3b36170fb2",
+   "models": {
+    "equal_frequency": {
+     "order": [
+      12,
+      24
+     ],
+     "candidates": [
+      {
+       "order": [
+        1,
+        12
+       ],
+       "training_misses": 120
+      },
+      {
+       "order": [
+        1,
+        24
+       ],
+       "training_misses": 116
+      },
+      {
+       "order": [
+        1,
+        41
+       ],
+       "training_misses": 133
+      },
+      {
+       "order": [
+        12,
+        1
+       ],
+       "training_misses": 115
+      },
+      {
+       "order": [
+        12,
+        24
+       ],
+       "training_misses": 86
+      },
+      {
+       "order": [
+        12,
+        41
+       ],
+       "training_misses": 110
+      },
+      {
+       "order": [
+        24,
+        1
+       ],
+       "training_misses": 102
+      },
+      {
+       "order": [
+        24,
+        12
+       ],
+       "training_misses": 89
+      },
+      {
+       "order": [
+        24,
+        41
+       ],
+       "training_misses": 100
+      },
+      {
+       "order": [
+        41,
+        1
+       ],
+       "training_misses": 131
+      },
+      {
+       "order": [
+        41,
+        12
+       ],
+       "training_misses": 117
+      },
+      {
+       "order": [
+        41,
+        24
+       ],
+       "training_misses": 119
+      }
+     ],
+     "priorities_by_segment": [
+      [
+       1,
+       12
+      ],
+      [
+       41,
+       12
+      ],
+      [
+       24,
+       41
+      ],
+      [
+       12,
+       1
+      ]
+     ]
+    },
+    "learned": {
+     "order": [
+      25,
+      36
+     ],
+     "candidates": [
+      {
+       "order": [
+        6,
+        15
+       ],
+       "training_misses": 115
+      },
+      {
+       "order": [
+        6,
+        25
+       ],
+       "training_misses": 107
+      },
+      {
+       "order": [
+        6,
+        36
+       ],
+       "training_misses": 111
+      },
+      {
+       "order": [
+        15,
+        6
+       ],
+       "training_misses": 109
+      },
+      {
+       "order": [
+        15,
+        25
+       ],
+       "training_misses": 86
+      },
+      {
+       "order": [
+        15,
+        36
+       ],
+       "training_misses": 94
+      },
+      {
+       "order": [
+        25,
+        6
+       ],
+       "training_misses": 97
+      },
+      {
+       "order": [
+        25,
+        15
+       ],
+       "training_misses": 94
+      },
+      {
+       "order": [
+        25,
+        36
+       ],
+       "training_misses": 77
+      },
+      {
+       "order": [
+        36,
+        6
+       ],
+       "training_misses": 101
+      },
+      {
+       "order": [
+        36,
+        15
+       ],
+       "training_misses": 98
+      },
+      {
+       "order": [
+        36,
+        25
+       ],
+       "training_misses": 81
+      }
+     ],
+     "priorities_by_segment": [
+      [
+       36,
+       25
+      ],
+      [
+       25,
+       36
+      ],
+      [
+       15,
+       36
+      ],
+      [
+       6,
+       15
+      ]
+     ]
+    }
+   }
+  },
+  "8": {
+   "startup_pair": [
+    8,
+    57
+   ],
+   "gap_us": null,
+   "training_passes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62
+   ],
+   "training_sweeps": 3136,
+   "training_restarts": 62,
+   "training_ids_sha256_i64le": "62a1edff6fa3674cb8c157868f837c29d54740e1132370e307eb8fc61ddcc58f",
+   "training_powers_sha256_f64le": "52483e621a3d8290f96f9b391de875a9026a84553afbb9366cc917c70474f56a",
+   "models": {
+    "equal_frequency": {
+     "order": [
+      16,
+      57
+     ],
+     "candidates": [
+      {
+       "order": [
+        6,
+        16
+       ],
+       "training_misses": 1471
+      },
+      {
+       "order": [
+        6,
+        47
+       ],
+       "training_misses": 1434
+      },
+      {
+       "order": [
+        6,
+        57
+       ],
+       "training_misses": 1401
+      },
+      {
+       "order": [
+        16,
+        6
+       ],
+       "training_misses": 1483
+      },
+      {
+       "order": [
+        16,
+        47
+       ],
+       "training_misses": 1373
+      },
+      {
+       "order": [
+        16,
+        57
+       ],
+       "training_misses": 1349
+      },
+      {
+       "order": [
+        47,
+        6
+       ],
+       "training_misses": 1425
+      },
+      {
+       "order": [
+        47,
+        16
+       ],
+       "training_misses": 1381
+      },
+      {
+       "order": [
+        47,
+        57
+       ],
+       "training_misses": 1668
+      },
+      {
+       "order": [
+        57,
+        6
+       ],
+       "training_misses": 1393
+      },
+      {
+       "order": [
+        57,
+        16
+       ],
+       "training_misses": 1349
+      },
+      {
+       "order": [
+        57,
+        47
+       ],
+       "training_misses": 1669
+      }
+     ],
+     "priorities_by_segment": [
+      [
+       6,
+       16
+      ],
+      [
+       16,
+       6
+      ],
+      [
+       47,
+       57
+      ],
+      [
+       57,
+       47
+      ]
+     ]
+    },
+    "learned": {
+     "order": [
+      16,
+      57
+     ],
+     "candidates": [
+      {
+       "order": [
+        6,
+        16
+       ],
+       "training_misses": 1471
+      },
+      {
+       "order": [
+        6,
+        47
+       ],
+       "training_misses": 1434
+      },
+      {
+       "order": [
+        6,
+        57
+       ],
+       "training_misses": 1401
+      },
+      {
+       "order": [
+        16,
+        6
+       ],
+       "training_misses": 1483
+      },
+      {
+       "order": [
+        16,
+        47
+       ],
+       "training_misses": 1373
+      },
+      {
+       "order": [
+        16,
+        57
+       ],
+       "training_misses": 1349
+      },
+      {
+       "order": [
+        47,
+        6
+       ],
+       "training_misses": 1425
+      },
+      {
+       "order": [
+        47,
+        16
+       ],
+       "training_misses": 1381
+      },
+      {
+       "order": [
+        47,
+        57
+       ],
+       "training_misses": 1668
+      },
+      {
+       "order": [
+        57,
+        6
+       ],
+       "training_misses": 1393
+      },
+      {
+       "order": [
+        57,
+        16
+       ],
+       "training_misses": 1349
+      },
+      {
+       "order": [
+        57,
+        47
+       ],
+       "training_misses": 1669
+      }
+     ],
+     "priorities_by_segment": [
+      [
+       6,
+       16
+      ],
+      [
+       16,
+       6
+      ],
+      [
+       47,
+       16
+      ],
+      [
+       57,
+       47
+      ]
+     ]
+    }
+   }
+  },
+  "34": {
+   "startup_pair": [
+    23,
+    39
+   ],
+   "gap_us": 279879.0,
+   "training_passes": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "training_sweeps": 3291,
+   "training_restarts": 138,
+   "training_ids_sha256_i64le": "8f57ad33384ea960c5b009fe8d1fa75b95d25ed235092ef0351492173a610985",
+   "training_powers_sha256_f64le": "5552b7a13d07e078f7a59e7f95d4b1ad3a9acb74a060a1f71c5b3bf292d8d2db",
+   "models": {
+    "equal_frequency": {
+     "order": [
+      32,
+      40
+     ],
+     "candidates": [
+      {
+       "order": [
+        25,
+        27
+       ],
+       "training_misses": 442
+      },
+      {
+       "order": [
+        25,
+        32
+       ],
+       "training_misses": 278
+      },
+      {
+       "order": [
+        25,
+        40
+       ],
+       "training_misses": 337
+      },
+      {
+       "order": [
+        27,
+        25
+       ],
+       "training_misses": 437
+      },
+      {
+       "order": [
+        27,
+        32
+       ],
+       "training_misses": 314
+      },
+      {
+       "order": [
+        27,
+        40
+       ],
+       "training_misses": 341
+      },
+      {
+       "order": [
+        32,
+        25
+       ],
+       "training_misses": 283
+      },
+      {
+       "order": [
+        32,
+        27
+       ],
+       "training_misses": 305
+      },
+      {
+       "order": [
+        32,
+        40
+       ],
+       "training_misses": 229
+      },
+      {
+       "order": [
+        40,
+        25
+       ],
+       "training_misses": 396
+      },
+      {
+       "order": [
+        40,
+        27
+       ],
+       "training_misses": 406
+      },
+      {
+       "order": [
+        40,
+        32
+       ],
+       "training_misses": 330
+      }
+     ],
+     "priorities_by_segment": [
+      [
+       40,
+       32
+      ],
+      [
+       32,
+       40
+      ],
+      [
+       27,
+       25
+      ],
+      [
+       25,
+       32
+      ]
+     ]
+    },
+    "learned": {
+     "order": [
+      24,
+      40
+     ],
+     "candidates": [
+      {
+       "order": [
+        24,
+        27
+       ],
+       "training_misses": 375
+      },
+      {
+       "order": [
+        24,
+        36
+       ],
+       "training_misses": 422
+      },
+      {
+       "order": [
+        24,
+        40
+       ],
+       "training_misses": 337
+      },
+      {
+       "order": [
+        27,
+        24
+       ],
+       "training_misses": 404
+      },
+      {
+       "order": [
+        27,
+        36
+       ],
+       "training_misses": 363
+      },
+      {
+       "order": [
+        27,
+        40
+       ],
+       "training_misses": 341
+      },
+      {
+       "order": [
+        36,
+        24
+       ],
+       "training_misses": 520
+      },
+      {
+       "order": [
+        36,
+        27
+       ],
+       "training_misses": 432
+      },
+      {
+       "order": [
+        36,
+        40
+       ],
+       "training_misses": 349
+      },
+      {
+       "order": [
+        40,
+        24
+       ],
+       "training_misses": 397
+      },
+      {
+       "order": [
+        40,
+        27
+       ],
+       "training_misses": 406
+      },
+      {
+       "order": [
+        40,
+        36
+       ],
+       "training_misses": 388
+      }
+     ],
+     "priorities_by_segment": [
+      [
+       40,
+       36
+      ],
+      [
+       36,
+       40
+      ],
+      [
+       27,
+       36
+      ],
+      [
+       24,
+       27
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

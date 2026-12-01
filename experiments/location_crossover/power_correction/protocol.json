@@ -1,0 +1,12 @@
+{
+  "status": "Retrospective rescoring of previously inspected sweeps. All location and radio commands, evaluation IDs and original raw-power comparisons remain fixed.",
+  "half_min": "Following the executable upstream convention, let f be one half of the minimum among 64 raw powers on a sweep. Count a miss when chosen_power - f < (peak_power - f) * 10^(-3/10), taking the stronger commanded power for two probes. Equality is success. Only the scorer reads the whole vector. The offset is an empirical correction, not a measured noise floor or SNR.",
+  "upstream_source": "https://github.com/jmoraispk/Position-Beam-Prediction/blob/a95188eb527b94cc93d83e0b56d0f8cc27ae4dbf/2-normalize_split_train_test_plot.py#L356-L375",
+  "means": "For each retained power, use the ratio of corrected peak to corrected retained power. Report mean of per-sweep 10 log10(ratio) and separately 10 log10(mean(ratio)). A zero retained power with positive peak is an infinite loss and a miss. The original complete sweep requires strictly positive peak.",
+  "families": "100,000 paired whole-pass resamples. For one-probe GPS vs fixed radio over 0-4 bits, repeat the original 15-contrast within-recording family in Scenarios 2-8. For Scenario 34 additionally reproduce both original blind interval methods on learned minus equal and learned minus fixed. For each retroactive two-bit comparison, separate two-encoder family by probe count, comparator and scoring convention. For the hybrid, reuse both two-encoder families for each comparator and endpoint. Adjust across eight recordings using the 1-0.05/8 quantile for retrospective miss comparisons. The raw and corrected columns are alternate scoring conventions, with no joint inference across the two.",
+  "sweep_features_sha256": "efb609dc8b3244a5432757db5c90e06ce431aa7e60ec671a695388e107401509",
+  "sources_sha256": {
+    "guided_probes/results/sweeps.csv": "195e80b48bbbf15303315818cecfbd36b63068958491174cd309f5dfd0a7ca26",
+    "hybrid_challenger/results/sweeps.csv": "8e87796bee082bef8bfdefe718551522f090170a39febbf7edf0ab8faedc7e89"
+  }
+}

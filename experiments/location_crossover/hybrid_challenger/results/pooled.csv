@@ -1,0 +1,33 @@
+cohort,scenarios,sweeps,weighting,encoder,comparator,endpoint,difference,nominal_low,nominal_high
+all_same_epoch,2 3 4 5 6 7 8,3349,equal_recording,equal_frequency,matched,miss_pp,-11.161859283,-13.334935900,-8.988782665
+all_same_epoch,2 3 4 5 6 7 8,3349,equal_recording,learned,matched,miss_pp,-12.989204618,-15.162281235,-10.816128000
+all_same_epoch,2 3 4 5 6 7 8,3349,equal_recording,equal_frequency,selected,miss_pp,-8.011146492,-10.724521272,-5.297771712
+all_same_epoch,2 3 4 5 6 7 8,3349,equal_recording,learned,selected,miss_pp,-10.483671361,-13.197046141,-7.770296582
+all_same_epoch,2 3 4 5 6 7 8,3349,equal_recording,equal_frequency,matched,mean_loss_db,-0.598475890,-0.690239587,-0.506712192
+all_same_epoch,2 3 4 5 6 7 8,3349,equal_recording,learned,matched,mean_loss_db,-0.680659629,-0.772423327,-0.588895932
+all_same_epoch,2 3 4 5 6 7 8,3349,equal_recording,equal_frequency,selected,mean_loss_db,-0.433811973,-0.564966420,-0.302657527
+all_same_epoch,2 3 4 5 6 7 8,3349,equal_recording,learned,selected,mean_loss_db,-0.545232854,-0.676387301,-0.414078408
+all_same_epoch,2 3 4 5 6 7 8,3349,equal_sweep,equal_frequency,matched,miss_pp,-13.436846820,-15.420223363,-11.453470277
+all_same_epoch,2 3 4 5 6 7 8,3349,equal_sweep,learned,matched,miss_pp,-15.198566736,-17.181943279,-13.215190193
+all_same_epoch,2 3 4 5 6 7 8,3349,equal_sweep,equal_frequency,selected,miss_pp,-8.510002986,-11.291445687,-5.728560285
+all_same_epoch,2 3 4 5 6 7 8,3349,equal_sweep,learned,selected,miss_pp,-10.779337116,-13.560779817,-7.997894415
+all_same_epoch,2 3 4 5 6 7 8,3349,equal_sweep,equal_frequency,matched,mean_loss_db,-0.736934497,-0.832421159,-0.641447835
+all_same_epoch,2 3 4 5 6 7 8,3349,equal_sweep,learned,matched,mean_loss_db,-0.816300855,-0.911787517,-0.720814193
+all_same_epoch,2 3 4 5 6 7 8,3349,equal_sweep,equal_frequency,selected,mean_loss_db,-0.524178082,-0.665998327,-0.382357837
+all_same_epoch,2 3 4 5 6 7 8,3349,equal_sweep,learned,selected,mean_loss_db,-0.621201837,-0.763022082,-0.479381592
+excluding_design_shared,3 4 5 6 7,1664,equal_recording,equal_frequency,matched,miss_pp,-8.566122245,-11.318628019,-5.813616471
+excluding_design_shared,3 4 5 6 7,1664,equal_recording,learned,matched,miss_pp,-10.654141587,-13.406647361,-7.901635814
+excluding_design_shared,3 4 5 6 7,1664,equal_recording,equal_frequency,selected,miss_pp,-6.836185380,-10.286459024,-3.385911736
+excluding_design_shared,3 4 5 6 7,1664,equal_recording,learned,selected,miss_pp,-9.647507484,-13.097781128,-6.197233840
+excluding_design_shared,3 4 5 6 7,1664,equal_recording,equal_frequency,matched,mean_loss_db,-0.440620753,-0.555206140,-0.326035365
+excluding_design_shared,3 4 5 6 7,1664,equal_recording,learned,matched,mean_loss_db,-0.535064005,-0.649649392,-0.420478617
+excluding_design_shared,3 4 5 6 7,1664,equal_recording,equal_frequency,selected,mean_loss_db,-0.318546967,-0.485238066,-0.151855869
+excluding_design_shared,3 4 5 6 7,1664,equal_recording,learned,selected,mean_loss_db,-0.454925440,-0.621616538,-0.288234342
+excluding_design_shared,3 4 5 6 7,1664,equal_sweep,equal_frequency,matched,miss_pp,-9.435096154,-11.855811404,-7.014380904
+excluding_design_shared,3 4 5 6 7,1664,equal_sweep,learned,matched,miss_pp,-11.778846154,-14.199561404,-9.358130904
+excluding_design_shared,3 4 5 6 7,1664,equal_sweep,equal_frequency,selected,miss_pp,-5.889423077,-10.112060535,-1.666785619
+excluding_design_shared,3 4 5 6 7,1664,equal_sweep,learned,selected,miss_pp,-8.834134615,-13.056772073,-4.611497157
+excluding_design_shared,3 4 5 6 7,1664,equal_sweep,equal_frequency,matched,mean_loss_db,-0.494186478,-0.610239175,-0.378133781
+excluding_design_shared,3 4 5 6 7,1664,equal_sweep,learned,matched,mean_loss_db,-0.599365473,-0.715418170,-0.483312776
+excluding_design_shared,3 4 5 6 7,1664,equal_sweep,equal_frequency,selected,mean_loss_db,-0.323955481,-0.561038087,-0.086872876
+excluding_design_shared,3 4 5 6 7,1664,equal_sweep,learned,selected,mean_loss_db,-0.467017381,-0.704099986,-0.229934776

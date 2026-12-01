@@ -33,20 +33,20 @@ def plot(output):
     edges = [left, *cuts, right]
 
     plt.rcParams.update({"font.family": "STIXGeneral", "font.size": 9, "pdf.fonttype": 42})
-    fig, ax = plt.subplots(figsize=(4.76, 1.12))
-    fig.subplots_adjust(left=0.205, right=0.985, bottom=0.025, top=0.968)
+    fig, ax = plt.subplots(figsize=(4.76, 1.18))
+    fig.subplots_adjust(left=0.25, right=0.985, bottom=0.035, top=0.968)
     ax.set(xlim=(left, right), ylim=(0, 1))
     ax.axis("off")
 
-    ax.text((left + right) / 2, 0.98, "Projected road position (m from training mean)",
+    ax.text((left + right) / 2, 0.98, "Vehicle projects GPS fix onto road (m from training mean)",
             ha="center", va="top")
     ax.annotate("", xy=(right, 0.60), xytext=(left, 0.60),
                 arrowprops={"arrowstyle": "<->", "shrinkA": 0, "shrinkB": 0, "lw": 0.65})
     for cut in cuts:
         ax.plot([cut, cut], [0.039, 0.64], lw=0.57, color="0.70")
         ax.text(cut, 0.675, f"{cut:.1f}".replace("-", "−"), ha="center", va="bottom")
-    for label, level in [("Bit sent", 0.402), ("Beams probed", 0.135)]:
-        ax.text(-0.245, level, label, ha="left", va="center", transform=ax.transAxes)
+    for label, level in [("Vehicle sends bit", 0.402), ("Receiver probes", 0.135)]:
+        ax.text(-0.325, level, label, ha="left", va="center", transform=ax.transAxes)
     for left_edge, right_edge, pair in zip(edges[:-1], edges[1:], pairs):
         midpoint = (left_edge + right_edge) / 2
         ax.text(midpoint, 0.402, str(codebook.index(pair)), ha="center", va="center",

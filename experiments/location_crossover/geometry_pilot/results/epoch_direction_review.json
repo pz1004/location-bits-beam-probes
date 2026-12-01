@@ -1,0 +1,138 @@
+{
+  "definitions": "Pre-probe GPS uses the original fixes. Grouped-target GPS uses valid non-interpolated native fixes in both target records. The camera value is the post-sweep detector-box lower midpoint on its separately landmarked road plane. GPS and camera estimate offsets on their respective road axes. All signed offsets are 33 minus 32, rightward positive. Both position calipers use 0.50 m along-road and 2.00 m horizontal.",
+  "interpretation": "Exploratory complete-case summaries conditional on these pairs. Grouped records do not specify GPS/acquisition time within a sweep, antenna-to-body offsets or absolute reference accuracy. Direction standardization uses the retained pairs within each direction, leaving within-direction selection unresolved.",
+  "frozen_input_sha256": {
+    "camera": "50609d5c3dd8b0768ae4ec0cbd60177b2f2b2ab15313ce4f27f8c9c61256a571",
+    "primary": "d6ccd39418bbdc2a70ad46932af20c7937b17eb1829a46da18670554670834df",
+    "projection": "1e6f959fb75f1f4cb30cbdbaf22e2d4b2cd55fbb570b4a5709b2a50720cabf8b"
+  },
+  "groups": {
+    "both": {
+      "original": {
+        "pairs": 727,
+        "passes32": 15,
+        "passes33": 14
+      },
+      "visible": {
+        "pairs": 71,
+        "passes32": 14,
+        "passes33": 9
+      },
+      "retention_fraction": 0.09766162310866575,
+      "visible_median_offsets": {
+        "preprobe_gps_m": 1.1253611194986477,
+        "camera_ground_contact_m": -0.18076009317541056
+      },
+      "same_grouped_epoch": {
+        "pairs": 63,
+        "passes32": 13,
+        "passes33": 9,
+        "median_offsets": {
+          "preprobe_gps_m": 1.1378002418233715,
+          "camera_ground_contact_m": -0.15517304348317645,
+          "grouped_target_gps_m": 1.2393433909213762
+        },
+        "gps_position_matches": {
+          "pairs": 30,
+          "passes32": 10,
+          "passes33": 8
+        },
+        "camera_position_matches": {
+          "pairs": 8,
+          "passes32": 5,
+          "passes33": 3
+        },
+        "both_position_matches": {
+          "pairs": 4,
+          "passes32": 3,
+          "passes33": 2
+        }
+      }
+    },
+    "increasing": {
+      "original": {
+        "pairs": 621,
+        "passes32": 7,
+        "passes33": 8
+      },
+      "visible": {
+        "pairs": 26,
+        "passes32": 6,
+        "passes33": 3
+      },
+      "retention_fraction": 0.04186795491143317,
+      "visible_median_offsets": {
+        "preprobe_gps_m": 1.1034859538325148,
+        "camera_ground_contact_m": 0.958270289231643
+      },
+      "same_grouped_epoch": {
+        "pairs": 23,
+        "passes32": 5,
+        "passes33": 3,
+        "median_offsets": {
+          "preprobe_gps_m": 1.1153011149264183,
+          "camera_ground_contact_m": 0.9208019837889562,
+          "grouped_target_gps_m": 1.2045761950105192
+        },
+        "gps_position_matches": {
+          "pairs": 13,
+          "passes32": 4,
+          "passes33": 3
+        },
+        "camera_position_matches": {
+          "pairs": 7,
+          "passes32": 4,
+          "passes33": 2
+        },
+        "both_position_matches": {
+          "pairs": 4,
+          "passes32": 3,
+          "passes33": 2
+        }
+      }
+    },
+    "decreasing": {
+      "original": {
+        "pairs": 106,
+        "passes32": 8,
+        "passes33": 6
+      },
+      "visible": {
+        "pairs": 45,
+        "passes32": 8,
+        "passes33": 6
+      },
+      "retention_fraction": 0.42452830188679247,
+      "visible_median_offsets": {
+        "preprobe_gps_m": 1.2410087328036874,
+        "camera_ground_contact_m": -0.6303886916196726
+      },
+      "same_grouped_epoch": {
+        "pairs": 40,
+        "passes32": 8,
+        "passes33": 6,
+        "median_offsets": {
+          "preprobe_gps_m": 1.2875899697919881,
+          "camera_ground_contact_m": -0.6245484645498123,
+          "grouped_target_gps_m": 1.2655183760452602
+        },
+        "gps_position_matches": {
+          "pairs": 17,
+          "passes32": 6,
+          "passes33": 5
+        },
+        "camera_position_matches": {
+          "pairs": 1,
+          "passes32": 1,
+          "passes33": 1
+        },
+        "both_position_matches": {
+          "pairs": 0,
+          "passes32": 0,
+          "passes33": 0
+        }
+      }
+    }
+  },
+  "camera_median_at_original_direction_mix_m": 0.7734959622633168
+}

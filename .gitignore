@@ -29,13 +29,20 @@ kaggle.json
 !/experiments/location_crossover/scenario34_plan.md
 
 # Earlier exploratory work outside the submitted study.
-/experiments/location_crossover/geometry_pilot/
-/experiments/location_crossover/transfer_matched/
-/experiments/location_crossover/transfer_asymmetry/results/
+/experiments/location_crossover/geometry_pilot/*
+!/experiments/location_crossover/geometry_pilot/results/
+/experiments/location_crossover/geometry_pilot/results/*
+!/experiments/location_crossover/geometry_pilot/results/camera_pairs.csv
+!/experiments/location_crossover/geometry_pilot/results/epoch_direction_review.json
+/experiments/location_crossover/transfer_matched/*
+!/experiments/location_crossover/transfer_matched/protocol.json
+!/experiments/location_crossover/transfer_matched/results/
+/experiments/location_crossover/transfer_matched/results/*
+!/experiments/location_crossover/transfer_matched/results/pairs.csv
+/experiments/location_crossover/transfer_asymmetry/results/*
+!/experiments/location_crossover/transfer_asymmetry/results/pass_weight_sensitivity.csv
 /experiments/location_crossover/transfer_asymmetry/*.png
 /experiments/location_crossover/transfer_asymmetry/plot.py
-/experiments/location_crossover/transfer_asymmetry/pass_weight_sensitivity.py
-/experiments/location_crossover/transfer_32_33/pose_*
 /experiments/location_crossover/acquisition_tracking/figures/
 /experiments/location_crossover/acquisition_tracking/plot_menu.py
 

@@ -1,0 +1,54 @@
+{
+ "raw": {
+  "nominal_bootstrap": {
+   "learned_minus_equal": {
+    "estimate_pp": -0.7407407407407408,
+    "low_pp": -7.7458033573141485,
+    "high_pp": 6.2643218758326675
+   },
+   "learned_minus_radio": {
+    "estimate_pp": 10.74074074074074,
+    "low_pp": 3.7356781241673325,
+    "high_pp": 17.74580335731415
+   }
+  },
+  "conservative": {
+   "learned_minus_equal": {
+    "estimate_pp": -0.7407407407407408,
+    "low_pp": -69.25925925925925,
+    "high_pp": 69.25925925925925
+   },
+   "learned_minus_radio": {
+    "estimate_pp": 10.74074074074074,
+    "low_pp": -98.13646975076146,
+    "high_pp": 100.0
+   }
+  }
+ },
+ "half_min": {
+  "nominal_bootstrap": {
+   "learned_minus_equal": {
+    "estimate_pp": -3.0864197530864197,
+    "low_pp": -11.513063451047948,
+    "high_pp": 5.340223944875108
+   },
+   "learned_minus_radio": {
+    "estimate_pp": 11.728395061728394,
+    "low_pp": 3.3017513637668667,
+    "high_pp": 20.155038759689923
+   }
+  },
+  "conservative": {
+   "learned_minus_equal": {
+    "estimate_pp": -3.0864197530864197,
+    "low_pp": -69.25925925925925,
+    "high_pp": 69.25925925925925
+   },
+   "learned_minus_radio": {
+    "estimate_pp": 11.728395061728394,
+    "low_pp": -97.14881542977382,
+    "high_pp": 100.0
+   }
+  }
+ }
+}
