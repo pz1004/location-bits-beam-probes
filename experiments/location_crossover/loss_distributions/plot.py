@@ -15,8 +15,8 @@ HERE = Path(__file__).resolve().parent
 LINES = (
     ("equal_frequency", "Equal-frequency GPS", "#005D62", "-", "s"),
     ("learned", "Learned GPS", "#9D482D", "-", "o"),
-    ("fixed", "Fixed radio pair", "#161616", (0, (4, 2)), None),
-    ("selected_radio", "Selected radio tracker", "#353535", (0, (1, 1.5)), None),
+    ("fixed", "Fixed radio", "#161616", (0, (4, 2)), None),
+    ("selected_radio", "Radio tracker", "#353535", (0, (1, 1.5)), None),
 )
 
 
@@ -50,7 +50,7 @@ def plot(curve_csv, output):
                     markeredgewidth=0.7, clip_on=False)
         for reference in (1, 3, 6):
             ax.axvline(reference, color="0.80", linewidth=0.5, zorder=0)
-        title = "one GPS probe" if gps_probes == 1 else "two GPS probes"
+        title = "one-probe GPS" if gps_probes == 1 else "guided pair"
         ax.set_title(f"({letter}) Scenario {scenario}, {title}", loc="left",
                      fontweight="bold", fontsize=9.4, pad=3)
         ax.set(xlim=(0, limit), xticks=(0, 1, 3, 6, 8, 10), ylim=(0, 101), yticks=(0, 25, 50, 75, 100))

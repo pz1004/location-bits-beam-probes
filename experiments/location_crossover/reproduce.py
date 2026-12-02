@@ -124,7 +124,10 @@ def archive_checks(work):
     replay(work, "guided_probes.action_codes", "guided_probes/recoding_results")
     replay(work, "receiver_comparison.replay", "receiver_comparison/results")
     replay(work, "recording_profiles.replay", "recording_profiles/results")
+    replay(work, "recording_selectivity.replay", "recording_selectivity/results")
     replay(work, "pass_sensitivity.replay", "pass_sensitivity/results")
+    run("full_coordinate_s34.verify")
+    run("recorded_row_lags.verify")
     replay(work, "transfer_asymmetry.pass_weight_sensitivity", "transfer_asymmetry/results/pass_weight_sensitivity.csv")
     replay(work, "power_correction.replay", "power_correction/results", "--archived-features")
     run("hybrid_challenger.verify")
@@ -134,7 +137,8 @@ def archive_checks(work):
     saved = read_json(HERE / "scenario34_history_holdout/results/reviewer_checks.json")
     require_equal(control, saved["post_hoc_beam_40_control"], "history versus beam 40")
     print("Verified frozen records, transfer weights, guided and hybrid contrasts, all 16 action codes, "
-          "power-correction sensitivity, paired losses, site sensitivities, and Scenario 34 history control.")
+          "power-correction sensitivity, paired losses, profile-stratified outcomes and rank associations, "
+          "site sensitivities, and Scenario 34 history control.")
 
 
 def fresh_blind(work, data):
@@ -189,6 +193,9 @@ def measurement_checks(work, position, native, native_zip):
     replay(work / "refitted", "receiver_comparison.replay", "receiver_comparison/results",
            "--sweeps", work / "guided_probes.replay/sweeps.csv")
     replay(work, "hybrid_challenger.replay", "hybrid_challenger/results", *shared)
+    replay(work / "refitted", "recording_selectivity.replay", "recording_selectivity/results", "--inputs",
+           work / "recording_profiles.replay/sweeps.csv", work / "guided_probes.replay/sweeps.csv",
+           work / "hybrid_challenger.replay/sweeps.csv")
     replay(work / "refitted", "power_correction.replay", "power_correction/results", *shared)
     replay(work, "budget_radio.replay", "budget_radio/results", "--position-data", position)
     replay(work, "calibrated_segments", "calibrated_segments_results", "--data", position)
@@ -197,6 +204,8 @@ def measurement_checks(work, position, native, native_zip):
            "--position-data", position, "--native", native_zip)
     replay(work, "recorded_gps_lag.replay", "recorded_gps_lag/results",
            "--position-data", position, "--native-zip", native_zip)
+    replay(work, "recorded_row_lags.replay", "recorded_row_lags/results", "--position-data", position)
+    run("full_coordinate_s34.verify", "--native-data", native)
     diagnostics = work / "diagnostics"
     run("followup_diagnostics.replay", *shared, "--output", diagnostics)
     run("followup_diagnostics.scenario2_clock", "--position-data", position, "--native-zip", native_zip,

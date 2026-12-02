@@ -1,0 +1,66 @@
+{
+  "status": "Retrospective. Original Scenario 34 test outcomes were previously known.",
+  "model_code_sha256": "85accbc0eec791b4098f33486ce15898dda13e8a778771633b0c0160cd4d37ef",
+  "neural_protocol_sha256": "5b9ee1611527ee6086b0ce829897571122b84dde970448e78ad4426637b7492c",
+  "training_code_sha256": "29114c84821909c90c290fd6fc39ca52f7eb75f52ba2c05685c23c2d58d3d1a4",
+  "replay_sha256": "3840c2f5ac322b69e9923ba24017bd1c4d1ac886cdd528f948ef6501013ffada",
+  "torch": "2.0.1+cpu",
+  "numpy": "1.26.4",
+  "original_freeze_sha256": "dc9a9983a8150ee899995679c56a53dd5c0ef604f75d4c085ef143a12c44ab08",
+  "inputs": "Original raw 2-D GPS at t-3 if valid, otherwise t-4. No external calibration.",
+  "fit_pass_ids": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "validation_pass_ids": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "test_pass_ids": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "fit_targets": 2640,
+  "validation_targets": 651,
+  "test_gps_eligible": 814,
+  "action_sha256": "64d9589ac2340c8cd0c9c74aed8d619cea7e151dd088475e825b6ff9afa2d6ce",
+  "model": {
+    "seed": 0,
+    "best_epoch": 46,
+    "validation_accuracy": 0.30261136712749614,
+    "scaler_min": [
+      33.423612425,
+      -111.9351756683333
+    ],
+    "scaler_max": [
+      33.42444977333334,
+      -111.9347165916667
+    ],
+    "num_parameters": 83008
+  }
+}

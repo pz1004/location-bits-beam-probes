@@ -1,0 +1,16 @@
+{
+  "status": "Retrospective sensitivity to recorded row order only. No new model fit.",
+  "lags_rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "common_targets": "Held-out target and previous five consecutive release indices within the same released group. Only raw unit2_loc is used. No clock or fix-quality fields accompany these arrays; unreleased acquisitions, native pass boundaries and elapsed time cannot be reconstructed.",
+  "ci": "Original shared whole-pass bootstrap. Ten lag-minus-zero contrasts (two encoders, five nonzero lags) jointly within each recording. No across-recording adjustment. Full range below eight groups.",
+  "policy_sha256": "36cba58ed13723bc4a8ec74be6a84487f13f79cd7166dae88211fc6e69979d21",
+  "archive_sweep_sha256": "4f4af3632e5b284054d23619e3a8a405b4320e591f16d01b1fd0c1015b4a9932",
+  "source_rows": "Zero-based. The GPS source for lag L and target i is release row i-L."
+}

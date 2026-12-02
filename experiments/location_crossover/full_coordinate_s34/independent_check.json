@@ -1,0 +1,20 @@
+{
+  "eligible": 814,
+  "scored": 810,
+  "scored_distinct_beams": 42,
+  "scored_exact_peak": 246,
+  "native_slot_index_base": 0,
+  "distinct_passes_fit_validation_test": [
+    17,
+    6,
+    8
+  ],
+  "training_and_scoring_rf_id_overlap": 0,
+  "interval_family": "Three full-coordinate-minus-comparator contrasts, common maximum absolute centered deviation, 100000 shared whole-pass draws, seed 20261155, nominal within-recording 95%.",
+  "scored_targets_sharing_optimization_gps_coordinates_exactly": 0,
+  "scored_targets_to_nearest_optimization_gps_median_m": 0.1826220702369143,
+  "scored_targets_to_nearest_optimization_gps_p90_m": 0.8305958968835108,
+  "scored_targets_to_nearest_optimization_gps_max_m": 2.2126328921989242,
+  "scored_targets_within_1m_of_optimization_fix": 748,
+  "development_and_scored_gps_source_id_overlap": 0
+}
