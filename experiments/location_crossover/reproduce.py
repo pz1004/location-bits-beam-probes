@@ -127,6 +127,7 @@ def archive_checks(work):
     replay(work, "recording_selectivity.replay", "recording_selectivity/results")
     replay(work, "pass_sensitivity.replay", "pass_sensitivity/results")
     run("full_coordinate_s34.verify")
+    run("scenario34_payload.verify")
     run("recorded_row_lags.verify")
     replay(work, "transfer_asymmetry.pass_weight_sensitivity", "transfer_asymmetry/results/pass_weight_sensitivity.csv")
     replay(work, "power_correction.replay", "power_correction/results", "--archived-features")
@@ -183,6 +184,7 @@ def measurement_checks(work, position, native, native_zip):
     shared = ("--position-data", position, "--transfer-data", native)
     replay(work, "run", "results", "--data", position)
     fresh_blind(work, native)
+    replay(work, "scenario34_payload.replay", "scenario34_payload/results", "--native-data", native)
     replay(work, "all_pairs_review", "all_pairs_review.csv", *shared)
     replay(work, "recording_profiles.replay", "recording_profiles/results",
            "--measurements", position, native)
