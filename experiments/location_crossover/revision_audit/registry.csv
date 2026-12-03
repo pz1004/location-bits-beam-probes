@@ -1,0 +1,31 @@
+decision_date_kst,recordings,analysis,status,evaluation_rf_at_design,evidence
+2026-11-21,1 and 9,design pilot,design,pilot viewed,protocol.json
+2026-11-21,2-8,one probe vs fixed pair over 0-4 bits,prespecified,unscored,protocol.json
+2026-11-21,2-8,full-coordinate reference,retrospective,primary outcomes viewed,full_gps_protocol.json
+2026-11-21,3 and 8,calibrated segment maps,retrospective,primary outcomes viewed,calibrated_segments_protocol.json
+2026-11-21,32 to 33,source-fitted fixed pair and segment maps,transfer commands frozen,blinded index audit before target scoring,transfer_32_33/protocol.json
+2026-11-21,33 to 32,reverse source transfer,transfer commands frozen,target previously used as training source,transfer_33_32/protocol.json
+2026-11-21 to 22,32 and 33,same-position reversal and camera geometry,retrospective,transfer outcomes viewed,transfer_matched/protocol.json
+2026-11-22,34,optimized vs quantile and fixed pair at 2 bits,blind prespecified,test RF unopened,scenario34_results/registration.json
+2026-11-22,2-8,across-recording adjustment,retrospective,primary outcomes viewed,familywise_review.csv
+2026-11-22,34,segment 4 and 24/40 GPS history,retrospective,holdout outcomes informed design,scenario34_history_holdout/protocol.json
+2026-11-23,2-8 and 34,all-pairs enumeration,retrospective,primary outcomes viewed,all_pairs_review.csv
+2026-11-25 to 26,2-8 and 34,RF tracker and fixed vs tracking validation selection,retrospective,original test RF exposed,radio_selection/results/freeze.json
+2026-11-26,2-8 and 34,two-probe stateless pairs and loss distributions,retrospective,original test RF exposed,guided_probes/results/freeze.json
+2026-11-26,2 and 34,native grouping and lag,retrospective,original test RF exposed,acquisition_tracking/results/
+2026-12-01,2-8 and 34,location-guided tracker vs ordered menu pair,retrospective,original test RF exposed,hybrid_challenger/protocol.json
+2026-12-01,2-8 and 34,within-sweep half-minimum scoring,retrospective,original test RF exposed,power_correction/protocol.json
+2026-12-02,2-8 and 34,flat-share association and earlier-row lags,retrospective,original test RF exposed,recording_selectivity/results/
+2026-12-02,34,full-coordinate predictor on lagged inputs,retrospective,original test RF exposed,full_coordinate_s34/results/freeze.json
+2026-12-03,34,one- through six-bit road and 2-D cell comparisons,retrospective,original test RF exposed,scenario34_payload/results/freeze.json
+2026-12-03,2-8 and 34,exact hindsight floors and fitted road/cell/menu index,retrospective,original test RF exposed,payload_floor/results/
+2026-12-03,2-8 and 34,menu-ranked RF control and decomposition,retrospective,original test RF exposed,round4_inference/results/menu_freeze.json
+2026-12-03,32 and 33,restricted wild bootstrap coverage experiment,retrospective,known empirical populations,round4_inference/results/calibration.json
+2026-12-03,2-8 and 34,sign-flip effect intervals,retrospective,original test RF exposed,round4_inference/results/
+2026-12-03,2-8 and 34,training floors SNR gates loss and modeled rate,retrospective,original test RF exposed,snr_endpoint/results/
+2026-12-03,2 and 34; 32 and 33,best-beam geometry,retrospective,primary or transfer outcomes viewed,snr_endpoint/figures.py
+2026-12-03,34,compression of frozen neural output,retrospective,original test RF exposed,scenario34_class_menu/protocol.json
+2026-12-03,31,prior-access audit and metadata only,prospective fallback,earlier access per gate; no new test RF scoring,revision_audit/gate31.json
+2026-12-04,2-8 and 34,common depth-three zero-bit tracker and pass signs,retrospective,original evaluation RF and validation-selected comparisons viewed,revision_audit/reviewer_checks.json
+2026-12-04,34,neural-class and geographic menus on the same gated targets with pass deletion,retrospective,original evaluation RF and ungated menu comparisons viewed,revision_audit/reviewer_checks.json
+2026-12-04,2-8 and 34,adjacent-index RF tracker and equal-recording tracking decomposition,retrospective,primary outcomes and tracking comparisons viewed,adjacent_tracker/protocol.json

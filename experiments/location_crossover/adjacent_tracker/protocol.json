@@ -1,0 +1,10 @@
+{
+  "status": "Retrospective baseline; the primary recordings and comparison results had been examined.",
+  "startup_source": "round4_inference/results/menu_freeze.json",
+  "startup_source_sha256": "b36ce606596618fc2d95dbcc5dbd69fa87758d2241d10f917a1ae94608b64636",
+  "indices": 64,
+  "neighbor_offset_order": [-1, 1],
+  "endpoint": "Strictly more than 3 dB below the sweep maximum, scored after the two commands.",
+  "rule": "Reset to the same two training-selected beams at every original episode start. Retain the stronger of the previous two commands, ties to the lower native index. Cycle through the offsets in order while the incumbent persists and restart the cycle when it changes. At either edge repeat the sole valid neighbor. No wrap or conversion to angular coordinates.",
+  "scope": "Zero location bits, two probes on every sweep, no validation-selected direction or other fitted neighbor setting."
+}

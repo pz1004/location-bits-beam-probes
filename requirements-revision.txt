@@ -1,0 +1,4 @@
+# Python 3.11, reproducible measurement replay and plots.
+-r requirements.txt
+scipy==1.15.3
+matplotlib==3.11.2

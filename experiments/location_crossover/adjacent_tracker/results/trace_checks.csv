@@ -1,0 +1,9 @@
+scenario,decisions_checked,unprobed_values_perturbed,perturbed_command_changes,episodes_replayed_in_isolation,isolated_episode_command_changes
+2,778,48236,0,9,0
+3,369,22878,0,13,0
+4,403,24986,0,18,0
+5,544,33728,0,8,0
+6,186,11532,0,3,0
+7,162,10044,0,16,0
+8,907,56234,0,21,0
+34,810,50220,0,24,0

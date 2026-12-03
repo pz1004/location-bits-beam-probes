@@ -13,12 +13,12 @@ from matplotlib.lines import Line2D
 
 HERE = Path(__file__).resolve().parent
 STYLES = {
-    "equal_frequency": ("Equal-frequency GPS", "#005D62", "s", "white"),
-    "learned": ("Learned GPS", "#9D482D", "o", "#9D482D"),
+    "equal_frequency": ("Quantile segments", "#005D62", "s", "white"),
+    "learned": ("Coverage-optimized segments", "#9D482D", "o", "#9D482D"),
 }
 PANELS = (
-    ("one_probe_minus_fixed_radio", "(a)  One-probe GPS minus fixed radio"),
-    ("gps_guided_tracker_minus_matched_tracker", "(b)  GPS-guided tracker minus matched tracker"),
+    ("one_probe_minus_fixed_radio", "(a)  One-probe GPS minus RF-only fixed pair"),
+    ("gps_guided_tracker_minus_matched_tracker", "(b)  GPS-guided tracker minus ordered-pair control"),
 )
 # Labels attach to the midpoint between encoders. Offsets keep recordings
 # 3, 4 and 6 legible where their flat-sweep shares fall close together.

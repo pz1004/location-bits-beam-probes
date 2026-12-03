@@ -1,0 +1,122 @@
+[
+  {
+    "fit": 32,
+    "target": 33,
+    "passes": 18,
+    "seed": 20261188,
+    "population_differences_pp": [
+      -10.289047997878546,
+      -2.81092548395651
+    ],
+    "bootstrap": {
+      "outer_studies": 10000,
+      "joint_hits": 7511,
+      "joint_coverage_pct": 75.11,
+      "monte_carlo_se_pp": 0.43237575093892583,
+      "wilson_95_monte_carlo_pct": [
+        74.25302476154535,
+        75.94769084027926
+      ]
+    },
+    "cluster_t_bonferroni": {
+      "outer_studies": 10000,
+      "joint_hits": 6234,
+      "joint_coverage_pct": 62.339999999999996,
+      "monte_carlo_se_pp": 0.48453321867545884,
+      "wilson_95_monte_carlo_pct": [
+        61.38576433101171,
+        63.284758589199996
+      ]
+    },
+    "exact_joint_signflip_set": {
+      "outer_studies": 10000,
+      "joint_hits": 5793,
+      "joint_coverage_pct": 57.93000000000001,
+      "monte_carlo_se_pp": 0.4936714595761031,
+      "wilson_95_monte_carlo_pct": [
+        56.95955761143353,
+        58.89435217440754
+      ]
+    },
+    "simultaneous_rectangle": {
+      "outer_studies": 10000,
+      "joint_hits": 7776,
+      "joint_coverage_pct": 77.75999999999999,
+      "monte_carlo_se_pp": 0.4158584374519772,
+      "wilson_95_monte_carlo_pct": [
+        76.93435943545607,
+        78.56432097500394
+      ]
+    },
+    "marginal_signflip_bonferroni": {
+      "outer_studies": 10000,
+      "joint_hits": 6909,
+      "joint_coverage_pct": 69.08999999999999,
+      "monte_carlo_se_pp": 0.4621224837637745,
+      "wilson_95_monte_carlo_pct": [
+        68.17707029557599,
+        69.98826864663157
+      ]
+    }
+  },
+  {
+    "fit": 33,
+    "target": 32,
+    "passes": 15,
+    "seed": 20261187,
+    "population_differences_pp": [
+      6.446335078534031,
+      9.325916230366492
+    ],
+    "bootstrap": {
+      "outer_studies": 10000,
+      "joint_hits": 6731,
+      "joint_coverage_pct": 67.31,
+      "monte_carlo_se_pp": 0.46908036624868454,
+      "wilson_95_monte_carlo_pct": [
+        66.38412486893101,
+        68.22258110747617
+      ]
+    },
+    "cluster_t_bonferroni": {
+      "outer_studies": 10000,
+      "joint_hits": 6869,
+      "joint_coverage_pct": 68.69,
+      "monte_carlo_se_pp": 0.4637546657447233,
+      "wilson_95_monte_carlo_pct": [
+        67.77402682169323,
+        69.59161931921088
+      ]
+    },
+    "exact_joint_signflip_set": {
+      "outer_studies": 10000,
+      "joint_hits": 7354,
+      "joint_coverage_pct": 73.54,
+      "monte_carlo_se_pp": 0.44111998367791044,
+      "wilson_95_monte_carlo_pct": [
+        72.66650015034453,
+        74.39542120636402
+      ]
+    },
+    "simultaneous_rectangle": {
+      "outer_studies": 10000,
+      "joint_hits": 7779,
+      "joint_coverage_pct": 77.79,
+      "monte_carlo_se_pp": 0.4156580204928085,
+      "wilson_95_monte_carlo_pct": [
+        76.96474046565507,
+        78.59391690490274
+      ]
+    },
+    "marginal_signflip_bonferroni": {
+      "outer_studies": 10000,
+      "joint_hits": 7538,
+      "joint_coverage_pct": 75.38,
+      "monte_carlo_se_pp": 0.43079642524050726,
+      "wilson_95_monte_carlo_pct": [
+        74.52601451747093,
+        76.21449372523354
+      ]
+    }
+  }
+]

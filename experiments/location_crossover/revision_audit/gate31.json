@@ -1,0 +1,12 @@
+{
+  "decision_date": "2026-12-03",
+  "decision": "Use the plan's prior-access fallback. No confirmatory Scenario 31 RF scoring.",
+  "evidence": [
+    {"record": "session_feasibility/challenge_test.json", "access": "Before this revision the official challenge test index, 300 Scenario 31 windows and the stationary receiver coordinate were read."},
+    {"record": "project research logs, November 21–23", "access": "The literature search returned Scenario 31 beam-performance summaries before this revision. Dataset directories and the challenge catalog were examined."},
+    {"record": "scenario31_metadata.json", "access": "The native metadata has 52 groups and a 39/13 split. The development index used for Scenario 34 has no Scenario 31 windows on either side."}
+  ],
+  "audit_scope": "Local project files including ignored run products, candidate native-cache filenames, available Git history, project research and command histories. These records establish prior access to the recording and published results. They do not establish that the present policies had previously been scored on native Scenario 31 test RF.",
+  "rule": "The written gate asks for an unopened recording. The prospective protocol is retained for a genuinely unseen roadside session. No other geometry substituted.",
+  "new_rf_access": "No Scenario 31 beam vector, peak value or beam label was used or scored in this revision."
+}

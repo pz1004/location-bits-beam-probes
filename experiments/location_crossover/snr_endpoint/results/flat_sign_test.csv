@@ -1,0 +1,5 @@
+scenario,policy,sweeps,passes,mean_floor_offset_db,passes_below,passes_equal,passes_above,p_lower_one_sided
+34,equal_frequency,373,8,0.12107279810835501,0,0,8,1.0
+34,learned,373,8,0.040932432776049285,2,0,6,0.96484375
+34,fixed,373,8,0.1661773673522653,0,0,8,1.0
+34,selected_radio,373,8,0.35815949386796886,0,0,8,1.0

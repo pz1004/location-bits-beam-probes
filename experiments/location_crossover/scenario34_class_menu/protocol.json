@@ -1,0 +1,9 @@
+{
+  "decided_utc": "2026-12-03T07:16:00Z",
+  "status": "Retrospective on previously examined Scenario 34 outcomes. Rule specified before running any remapped evaluation.",
+  "scope": "Original 23 development passes only, with the unaltered published-network implementation and its original checkpoint selection. Reproduce the checkpoint with the original seed, train/validation split, scaling, epochs, and labels. Predict a class at each raw lagged GPS fix (without training-input quantization at prediction time). Require that every original eligible evaluation class and checkpoint metadata agree.",
+  "training": "Pool all 3291 complete development sweeps, including the network's training and validation passes. For each of the 64 predicted classes count training sweeps covered by each measured beam, inclusive 3 dB. Starting with an empty menu, add the beam with greatest gain in summed best per-class coverage, tie by smallest beam index. Save the nested menus at 2,4,8,16,32,64 beams. Assign each nonempty class its highest-coverage menu beam, tie by smallest beam index. Empty classes get the menu beam covering the most training sweeps in total, tie by smallest beam index.",
+  "budgets": [1,2,3,4,5,6],
+  "benchmark": "Also score the original unremapped NN class transmitted as a six-bit beam ID.",
+  "score": "Score the same 810 original complete evaluation sweeps. No hyperparameter selection, alternative menu rules or retuning. Report miss counts, pass wins/ties/losses against identity and both RF comparators. Compare against the identity's three misses to give a tested upper bound on the minimum GPS-only payload."
+}

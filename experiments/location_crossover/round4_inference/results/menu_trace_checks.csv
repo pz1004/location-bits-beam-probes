@@ -1,0 +1,17 @@
+scenario,encoder,decisions,isolated_episodes,unprobed_values_changed,differing_commands,differing_retained_powers
+2,equal_frequency,778,9,48236,0,0
+2,learned,778,9,48236,0,0
+3,equal_frequency,369,13,22878,0,0
+3,learned,369,13,22878,0,0
+4,equal_frequency,403,18,24986,0,0
+4,learned,403,18,24986,0,0
+5,equal_frequency,544,8,33728,0,0
+5,learned,544,8,33728,0,0
+6,equal_frequency,186,3,11532,0,0
+6,learned,186,3,11532,0,0
+7,equal_frequency,162,16,10044,0,0
+7,learned,162,16,10044,0,0
+8,equal_frequency,907,21,56234,0,0
+8,learned,907,21,56234,0,0
+34,equal_frequency,810,24,50220,0,0
+34,learned,810,24,50220,0,0

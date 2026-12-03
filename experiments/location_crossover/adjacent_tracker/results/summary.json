@@ -1,0 +1,344 @@
+{
+  "recordings": [
+    {
+      "scenario": 2,
+      "encoder": "equal_frequency",
+      "passes": 9,
+      "sweeps": 778,
+      "adjacent": 535,
+      "selected_rf": 336,
+      "zero_bit_menu": 286,
+      "guided_tracker": 266,
+      "guided_pair": 265,
+      "one_probe": 299,
+      "fixed": 448,
+      "menu_to_guided_tracker_pass_signs": {
+        "wins": 7,
+        "ties": 2,
+        "losses": 0
+      }
+    },
+    {
+      "scenario": 3,
+      "encoder": "equal_frequency",
+      "passes": 13,
+      "sweeps": 369,
+      "adjacent": 170,
+      "selected_rf": 89,
+      "zero_bit_menu": 94,
+      "guided_tracker": 90,
+      "guided_pair": 86,
+      "one_probe": 110,
+      "fixed": 110,
+      "menu_to_guided_tracker_pass_signs": {
+        "wins": 3,
+        "ties": 10,
+        "losses": 0
+      }
+    },
+    {
+      "scenario": 4,
+      "encoder": "equal_frequency",
+      "passes": 18,
+      "sweeps": 403,
+      "adjacent": 188,
+      "selected_rf": 112,
+      "zero_bit_menu": 118,
+      "guided_tracker": 77,
+      "guided_pair": 86,
+      "one_probe": 141,
+      "fixed": 127,
+      "menu_to_guided_tracker_pass_signs": {
+        "wins": 13,
+        "ties": 4,
+        "losses": 1
+      }
+    },
+    {
+      "scenario": 5,
+      "encoder": "equal_frequency",
+      "passes": 8,
+      "sweeps": 544,
+      "adjacent": 229,
+      "selected_rf": 248,
+      "zero_bit_menu": 235,
+      "guided_tracker": 222,
+      "guided_pair": 232,
+      "one_probe": 264,
+      "fixed": 311,
+      "menu_to_guided_tracker_pass_signs": {
+        "wins": 5,
+        "ties": 2,
+        "losses": 1
+      }
+    },
+    {
+      "scenario": 6,
+      "encoder": "equal_frequency",
+      "passes": 3,
+      "sweeps": 186,
+      "adjacent": 50,
+      "selected_rf": 81,
+      "zero_bit_menu": 56,
+      "guided_tracker": 50,
+      "guided_pair": 49,
+      "one_probe": 55,
+      "fixed": 76,
+      "menu_to_guided_tracker_pass_signs": {
+        "wins": 2,
+        "ties": 1,
+        "losses": 0
+      }
+    },
+    {
+      "scenario": 7,
+      "encoder": "equal_frequency",
+      "passes": 16,
+      "sweeps": 162,
+      "adjacent": 45,
+      "selected_rf": 32,
+      "zero_bit_menu": 29,
+      "guided_tracker": 25,
+      "guided_pair": 26,
+      "one_probe": 41,
+      "fixed": 32,
+      "menu_to_guided_tracker_pass_signs": {
+        "wins": 4,
+        "ties": 10,
+        "losses": 2
+      }
+    },
+    {
+      "scenario": 8,
+      "encoder": "equal_frequency",
+      "passes": 21,
+      "sweeps": 907,
+      "adjacent": 517,
+      "selected_rf": 367,
+      "zero_bit_menu": 301,
+      "guided_tracker": 250,
+      "guided_pair": 251,
+      "one_probe": 350,
+      "fixed": 367,
+      "menu_to_guided_tracker_pass_signs": {
+        "wins": 19,
+        "ties": 1,
+        "losses": 1
+      }
+    },
+    {
+      "scenario": 34,
+      "encoder": "equal_frequency",
+      "passes": 8,
+      "sweeps": 810,
+      "adjacent": 33,
+      "selected_rf": 63,
+      "zero_bit_menu": 46,
+      "guided_tracker": 59,
+      "guided_pair": 63,
+      "one_probe": 168,
+      "fixed": 75,
+      "menu_to_guided_tracker_pass_signs": {
+        "wins": 1,
+        "ties": 3,
+        "losses": 4
+      }
+    },
+    {
+      "scenario": 2,
+      "encoder": "learned",
+      "passes": 9,
+      "sweeps": 778,
+      "adjacent": 535,
+      "selected_rf": 336,
+      "zero_bit_menu": 269,
+      "guided_tracker": 251,
+      "guided_pair": 263,
+      "one_probe": 323,
+      "fixed": 448,
+      "menu_to_guided_tracker_pass_signs": {
+        "wins": 6,
+        "ties": 3,
+        "losses": 0
+      }
+    },
+    {
+      "scenario": 3,
+      "encoder": "learned",
+      "passes": 13,
+      "sweeps": 369,
+      "adjacent": 170,
+      "selected_rf": 89,
+      "zero_bit_menu": 94,
+      "guided_tracker": 73,
+      "guided_pair": 68,
+      "one_probe": 108,
+      "fixed": 110,
+      "menu_to_guided_tracker_pass_signs": {
+        "wins": 8,
+        "ties": 5,
+        "losses": 0
+      }
+    },
+    {
+      "scenario": 4,
+      "encoder": "learned",
+      "passes": 18,
+      "sweeps": 403,
+      "adjacent": 188,
+      "selected_rf": 112,
+      "zero_bit_menu": 118,
+      "guided_tracker": 76,
+      "guided_pair": 78,
+      "one_probe": 130,
+      "fixed": 127,
+      "menu_to_guided_tracker_pass_signs": {
+        "wins": 13,
+        "ties": 4,
+        "losses": 1
+      }
+    },
+    {
+      "scenario": 5,
+      "encoder": "learned",
+      "passes": 8,
+      "sweeps": 544,
+      "adjacent": 229,
+      "selected_rf": 248,
+      "zero_bit_menu": 222,
+      "guided_tracker": 200,
+      "guided_pair": 204,
+      "one_probe": 249,
+      "fixed": 311,
+      "menu_to_guided_tracker_pass_signs": {
+        "wins": 6,
+        "ties": 2,
+        "losses": 0
+      }
+    },
+    {
+      "scenario": 6,
+      "encoder": "learned",
+      "passes": 3,
+      "sweeps": 186,
+      "adjacent": 50,
+      "selected_rf": 81,
+      "zero_bit_menu": 55,
+      "guided_tracker": 45,
+      "guided_pair": 45,
+      "one_probe": 46,
+      "fixed": 76,
+      "menu_to_guided_tracker_pass_signs": {
+        "wins": 3,
+        "ties": 0,
+        "losses": 0
+      }
+    },
+    {
+      "scenario": 7,
+      "encoder": "learned",
+      "passes": 16,
+      "sweeps": 162,
+      "adjacent": 45,
+      "selected_rf": 32,
+      "zero_bit_menu": 22,
+      "guided_tracker": 21,
+      "guided_pair": 22,
+      "one_probe": 38,
+      "fixed": 32,
+      "menu_to_guided_tracker_pass_signs": {
+        "wins": 3,
+        "ties": 11,
+        "losses": 2
+      }
+    },
+    {
+      "scenario": 8,
+      "encoder": "learned",
+      "passes": 21,
+      "sweeps": 907,
+      "adjacent": 517,
+      "selected_rf": 367,
+      "zero_bit_menu": 301,
+      "guided_tracker": 238,
+      "guided_pair": 249,
+      "one_probe": 358,
+      "fixed": 367,
+      "menu_to_guided_tracker_pass_signs": {
+        "wins": 20,
+        "ties": 1,
+        "losses": 0
+      }
+    },
+    {
+      "scenario": 34,
+      "encoder": "learned",
+      "passes": 8,
+      "sweeps": 810,
+      "adjacent": 33,
+      "selected_rf": 63,
+      "zero_bit_menu": 49,
+      "guided_tracker": 51,
+      "guided_pair": 51,
+      "one_probe": 162,
+      "fixed": 75,
+      "menu_to_guided_tracker_pass_signs": {
+        "wins": 3,
+        "ties": 3,
+        "losses": 2
+      }
+    }
+  ],
+  "equal_recording_weight": {
+    "equal_frequency": {
+      "rf_to_menu_savings_pp": 3.830100975,
+      "menu_to_guided_tracker_savings_pp": 3.241380601,
+      "rf_to_guided_tracker_savings_pp": 7.071481576,
+      "guided_pair_to_guided_tracker_savings_pp": 0.442833832,
+      "adjacent_to_guided_tracker_savings_pp": 15.457468812,
+      "menu_to_guided_tracker_pass_signs": {
+        "wins": 54,
+        "ties": 33,
+        "losses": 9
+      }
+    },
+    "learned": {
+      "rf_to_menu_savings_pp": 4.962981918,
+      "menu_to_guided_tracker_savings_pp": 4.395415708,
+      "rf_to_guided_tracker_savings_pp": 9.358397626,
+      "guided_pair_to_guided_tracker_savings_pp": 0.406131038,
+      "adjacent_to_guided_tracker_savings_pp": 17.744384863,
+      "menu_to_guided_tracker_pass_signs": {
+        "wins": 62,
+        "ties": 29,
+        "losses": 5
+      }
+    }
+  },
+  "exact_sign_tests": {
+    "scenario_2_equal_frequency_one_probe_vs_fixed": {
+      "wins": 9,
+      "ties": 0,
+      "losses": 0,
+      "two_sided_exact_p": 0.00390625
+    },
+    "scenario_34_equal_frequency_one_probe_vs_fixed": {
+      "wins": 1,
+      "ties": 0,
+      "losses": 7,
+      "two_sided_exact_p": 0.0703125
+    },
+    "scenario_2_learned_one_probe_vs_fixed": {
+      "wins": 9,
+      "ties": 0,
+      "losses": 0,
+      "two_sided_exact_p": 0.00390625
+    },
+    "scenario_34_learned_one_probe_vs_fixed": {
+      "wins": 2,
+      "ties": 0,
+      "losses": 6,
+      "two_sided_exact_p": 0.2890625
+    }
+  }
+}

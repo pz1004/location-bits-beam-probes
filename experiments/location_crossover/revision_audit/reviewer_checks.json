@@ -1,0 +1,385 @@
+{
+  "tracker": {
+    "per_recording": [
+      {
+        "scenario": 2,
+        "encoder": "equal_frequency",
+        "selected_mode": "3",
+        "sweeps": 778,
+        "selected_misses": 286,
+        "depth3_misses": 286,
+        "guided_misses": 266,
+        "selected_minus_guided": 20,
+        "depth3_minus_guided": 20,
+        "selected_minus_guided_pass_signs": {
+          "wins": 7,
+          "ties": 2,
+          "losses": 0
+        }
+      },
+      {
+        "scenario": 2,
+        "encoder": "learned",
+        "selected_mode": "3",
+        "sweeps": 778,
+        "selected_misses": 269,
+        "depth3_misses": 269,
+        "guided_misses": 251,
+        "selected_minus_guided": 18,
+        "depth3_minus_guided": 18,
+        "selected_minus_guided_pass_signs": {
+          "wins": 6,
+          "ties": 3,
+          "losses": 0
+        }
+      },
+      {
+        "scenario": 3,
+        "encoder": "equal_frequency",
+        "selected_mode": "2",
+        "sweeps": 369,
+        "selected_misses": 94,
+        "depth3_misses": 100,
+        "guided_misses": 90,
+        "selected_minus_guided": 4,
+        "depth3_minus_guided": 10,
+        "selected_minus_guided_pass_signs": {
+          "wins": 3,
+          "ties": 10,
+          "losses": 0
+        }
+      },
+      {
+        "scenario": 3,
+        "encoder": "learned",
+        "selected_mode": "2",
+        "sweeps": 369,
+        "selected_misses": 94,
+        "depth3_misses": 86,
+        "guided_misses": 73,
+        "selected_minus_guided": 21,
+        "depth3_minus_guided": 13,
+        "selected_minus_guided_pass_signs": {
+          "wins": 8,
+          "ties": 5,
+          "losses": 0
+        }
+      },
+      {
+        "scenario": 4,
+        "encoder": "equal_frequency",
+        "selected_mode": "ordered",
+        "sweeps": 403,
+        "selected_misses": 118,
+        "depth3_misses": 113,
+        "guided_misses": 77,
+        "selected_minus_guided": 41,
+        "depth3_minus_guided": 36,
+        "selected_minus_guided_pass_signs": {
+          "wins": 13,
+          "ties": 4,
+          "losses": 1
+        }
+      },
+      {
+        "scenario": 4,
+        "encoder": "learned",
+        "selected_mode": "ordered",
+        "sweeps": 403,
+        "selected_misses": 118,
+        "depth3_misses": 109,
+        "guided_misses": 76,
+        "selected_minus_guided": 42,
+        "depth3_minus_guided": 33,
+        "selected_minus_guided_pass_signs": {
+          "wins": 13,
+          "ties": 4,
+          "losses": 1
+        }
+      },
+      {
+        "scenario": 5,
+        "encoder": "equal_frequency",
+        "selected_mode": "3",
+        "sweeps": 544,
+        "selected_misses": 235,
+        "depth3_misses": 235,
+        "guided_misses": 222,
+        "selected_minus_guided": 13,
+        "depth3_minus_guided": 13,
+        "selected_minus_guided_pass_signs": {
+          "wins": 5,
+          "ties": 2,
+          "losses": 1
+        }
+      },
+      {
+        "scenario": 5,
+        "encoder": "learned",
+        "selected_mode": "3",
+        "sweeps": 544,
+        "selected_misses": 222,
+        "depth3_misses": 222,
+        "guided_misses": 200,
+        "selected_minus_guided": 22,
+        "depth3_minus_guided": 22,
+        "selected_minus_guided_pass_signs": {
+          "wins": 6,
+          "ties": 2,
+          "losses": 0
+        }
+      },
+      {
+        "scenario": 6,
+        "encoder": "equal_frequency",
+        "selected_mode": "3",
+        "sweeps": 186,
+        "selected_misses": 56,
+        "depth3_misses": 56,
+        "guided_misses": 50,
+        "selected_minus_guided": 6,
+        "depth3_minus_guided": 6,
+        "selected_minus_guided_pass_signs": {
+          "wins": 2,
+          "ties": 1,
+          "losses": 0
+        }
+      },
+      {
+        "scenario": 6,
+        "encoder": "learned",
+        "selected_mode": "3",
+        "sweeps": 186,
+        "selected_misses": 55,
+        "depth3_misses": 55,
+        "guided_misses": 45,
+        "selected_minus_guided": 10,
+        "depth3_minus_guided": 10,
+        "selected_minus_guided_pass_signs": {
+          "wins": 3,
+          "ties": 0,
+          "losses": 0
+        }
+      },
+      {
+        "scenario": 7,
+        "encoder": "equal_frequency",
+        "selected_mode": "2",
+        "sweeps": 162,
+        "selected_misses": 29,
+        "depth3_misses": 29,
+        "guided_misses": 25,
+        "selected_minus_guided": 4,
+        "depth3_minus_guided": 4,
+        "selected_minus_guided_pass_signs": {
+          "wins": 4,
+          "ties": 10,
+          "losses": 2
+        }
+      },
+      {
+        "scenario": 7,
+        "encoder": "learned",
+        "selected_mode": "1",
+        "sweeps": 162,
+        "selected_misses": 22,
+        "depth3_misses": 32,
+        "guided_misses": 21,
+        "selected_minus_guided": 1,
+        "depth3_minus_guided": 11,
+        "selected_minus_guided_pass_signs": {
+          "wins": 3,
+          "ties": 11,
+          "losses": 2
+        }
+      },
+      {
+        "scenario": 8,
+        "encoder": "equal_frequency",
+        "selected_mode": "3",
+        "sweeps": 907,
+        "selected_misses": 301,
+        "depth3_misses": 301,
+        "guided_misses": 250,
+        "selected_minus_guided": 51,
+        "depth3_minus_guided": 51,
+        "selected_minus_guided_pass_signs": {
+          "wins": 19,
+          "ties": 1,
+          "losses": 1
+        }
+      },
+      {
+        "scenario": 8,
+        "encoder": "learned",
+        "selected_mode": "3",
+        "sweeps": 907,
+        "selected_misses": 301,
+        "depth3_misses": 301,
+        "guided_misses": 238,
+        "selected_minus_guided": 63,
+        "depth3_minus_guided": 63,
+        "selected_minus_guided_pass_signs": {
+          "wins": 20,
+          "ties": 1,
+          "losses": 0
+        }
+      },
+      {
+        "scenario": 34,
+        "encoder": "equal_frequency",
+        "selected_mode": "3",
+        "sweeps": 810,
+        "selected_misses": 46,
+        "depth3_misses": 46,
+        "guided_misses": 59,
+        "selected_minus_guided": -13,
+        "depth3_minus_guided": -13,
+        "selected_minus_guided_pass_signs": {
+          "wins": 1,
+          "ties": 3,
+          "losses": 4
+        }
+      },
+      {
+        "scenario": 34,
+        "encoder": "learned",
+        "selected_mode": "3",
+        "sweeps": 810,
+        "selected_misses": 49,
+        "depth3_misses": 49,
+        "guided_misses": 51,
+        "selected_minus_guided": -2,
+        "depth3_minus_guided": -2,
+        "selected_minus_guided_pass_signs": {
+          "wins": 3,
+          "ties": 3,
+          "losses": 2
+        }
+      }
+    ],
+    "equal_recording_weight": {
+      "equal_frequency": {
+        "selected_minus_guided_pp": 3.241380601,
+        "depth3_minus_guided_pp": 3.289545785,
+        "selected_minus_guided_pass_signs": {
+          "wins": 54,
+          "ties": 33,
+          "losses": 9
+        }
+      },
+      "learned": {
+        "selected_minus_guided_pp": 4.395415708,
+        "depth3_minus_guided_pp": 4.616861609,
+        "selected_minus_guided_pass_signs": {
+          "wins": 62,
+          "ties": 29,
+          "losses": 5
+        }
+      }
+    }
+  },
+  "scenario34_payload": {
+    "all": {
+      "sweeps": 810,
+      "passes": 8,
+      "geographic_2": 50,
+      "geographic_3": 44,
+      "neural_2": 38,
+      "neural_3": 23,
+      "selected_rf": 63
+    },
+    "ge6": {
+      "sweeps": 537,
+      "passes": 8,
+      "geographic_2": 32,
+      "geographic_3": 29,
+      "neural_2": 27,
+      "neural_3": 15,
+      "selected_rf": 20
+    },
+    "ge6_by_pass": {
+      "28": {
+        "sweeps": 44,
+        "passes": 1,
+        "geographic_2": 3,
+        "geographic_3": 3,
+        "neural_2": 1,
+        "neural_3": 1,
+        "selected_rf": 0
+      },
+      "29": {
+        "sweeps": 59,
+        "passes": 1,
+        "geographic_2": 11,
+        "geographic_3": 9,
+        "neural_2": 6,
+        "neural_3": 1,
+        "selected_rf": 13
+      },
+      "30": {
+        "sweeps": 42,
+        "passes": 1,
+        "geographic_2": 4,
+        "geographic_3": 7,
+        "neural_2": 10,
+        "neural_3": 7,
+        "selected_rf": 4
+      },
+      "31": {
+        "sweeps": 103,
+        "passes": 1,
+        "geographic_2": 8,
+        "geographic_3": 1,
+        "neural_2": 0,
+        "neural_3": 0,
+        "selected_rf": 0
+      },
+      "32": {
+        "sweeps": 63,
+        "passes": 1,
+        "geographic_2": 4,
+        "geographic_3": 7,
+        "neural_2": 6,
+        "neural_3": 2,
+        "selected_rf": 3
+      },
+      "33": {
+        "sweeps": 52,
+        "passes": 1,
+        "geographic_2": 0,
+        "geographic_3": 2,
+        "neural_2": 2,
+        "neural_3": 0,
+        "selected_rf": 0
+      },
+      "34": {
+        "sweeps": 111,
+        "passes": 1,
+        "geographic_2": 2,
+        "geographic_3": 0,
+        "neural_2": 2,
+        "neural_3": 4,
+        "selected_rf": 0
+      },
+      "35": {
+        "sweeps": 63,
+        "passes": 1,
+        "geographic_2": 0,
+        "geographic_3": 0,
+        "neural_2": 0,
+        "neural_3": 0,
+        "selected_rf": 0
+      }
+    },
+    "ge6_excluding_pass_29": {
+      "sweeps": 478,
+      "passes": 7,
+      "geographic_2": 21,
+      "geographic_3": 20,
+      "neural_2": 21,
+      "neural_3": 14,
+      "selected_rf": 7
+    }
+  }
+}
